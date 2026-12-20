@@ -1,0 +1,196 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+    tags: ["v*"]
+  pull_request:
+    branches: [master]
+  schedule:
+    # Weekly sweep catches newly published Hex advisories and newest-dep breaks.
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  MIX_ENV: test
+  # The floor mix.exs admits (elixir: "~> 1.18").
+  ELIXIR_VERSION: "1.18.3"
+  OTP_VERSION: "27.2"
+
+jobs:
+  test:
+    name: Tests (Elixir ${{ matrix.elixir }} / OTP ${{ matrix.otp }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # The floor, the newest OTP that floor runs on, and the newest
+          # stable pair.
+          - elixir: "1.18.3"
+            otp: "27.2"
+          - elixir: "1.18"
+            otp: "28"
+          - elixir: "1.20"
+            otp: "29"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          elixir-version: ${{ matrix.elixir }}
+          otp-version: ${{ matrix.otp }}
+
+      - name: Cache deps & build
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: |
+            deps
+            _build
+          key: ${{ runner.os }}-mix-${{ matrix.elixir }}-${{ matrix.otp }}-${{ hashFiles('mix.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-mix-${{ matrix.elixir }}-${{ matrix.otp }}-
+
+      - run: mix deps.get
+      - name: Compile with warnings as errors
+        run: mix compile --warnings-as-errors
+      - run: mix test
+
+  test_preview:
+    name: Elixir preview
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          elixir-version: "1.21.0-rc.0"
+          otp-version: "29"
+      - run: mix deps.get
+      - run: mix compile --warnings-as-errors
+      - run: mix test
+
+  # The suite against the NEWEST versions mix.exs admits, not the lock. A
+  # consumer's resolver picks those, and this package's failure mode lives
+  # there: a newer `googleapis`/`protobuf` that starts shipping a module
+  # generated here is a duplicate-module collision in every consuming app.
+  # No cache: a restored deps/_build would be built against the locked versions.
+  test_newest_deps:
+    name: Tests (newest admitted deps)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          elixir-version: ${{ env.ELIXIR_VERSION }}
+          otp-version: ${{ env.OTP_VERSION }}
+
+      - run: mix deps.unlock --all
+      - run: mix deps.get
+      - name: Resolved versions
+        run: mix deps | grep -A1 -E '^\* (protobuf|grpc|grpc_core|googleapis) '
+      - run: mix compile --warnings-as-errors
+      - run: mix test
+
+  format:
+    name: Formatting
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          elixir-version: ${{ env.ELIXIR_VERSION }}
+          otp-version: ${{ env.OTP_VERSION }}
+
+      - run: mix deps.get
+      - run: mix format --check-formatted
+      # Fail if mix.lock carries entries no longer referenced by mix.exs —
+      # stale locks silently pin (and block updates of) transitive deps.
+      - run: mix deps.unlock --check-unused
+
+  deps_audit:
+    name: Deps Audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          elixir-version: ${{ env.ELIXIR_VERSION }}
+          otp-version: ${{ env.OTP_VERSION }}
+
+      - run: mix deps.get
+      # Check both package retirements and security advisories from Hex.
+      - run: mix hex.audit
+
+  docs:
+    name: Docs & Hex package
+    runs-on: ubuntu-latest
+    env:
+      # ex_doc only runs in :dev, and :dev is what the publish job uses.
+      MIX_ENV: dev
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          elixir-version: ${{ env.ELIXIR_VERSION }}
+          otp-version: ${{ env.OTP_VERSION }}
+
+      - name: Cache deps & build
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: |
+            deps
+            _build
+          key: ${{ runner.os }}-mix-docs-${{ env.ELIXIR_VERSION }}-${{ env.OTP_VERSION }}-${{ hashFiles('mix.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-mix-docs-${{ env.ELIXIR_VERSION }}-${{ env.OTP_VERSION }}-
+
+      - run: mix deps.get
+
+      # `--warnings-as-errors` (ex_doc >= 0.34) turns autolink drift into a
+      # build failure, e.g. an `extras:` entry pointing at a file that moved.
+      - name: Build docs with warnings as errors
+        run: mix docs --warnings-as-errors
+
+      # Rehearse the archive `mix hex.publish` uploads, so bad package
+      # metadata fails on the pull request and not on the release tag.
+      - name: Build the Hex package
+        run: mix hex.build
+
+  publish:
+    name: Publish to Hex
+    runs-on: ubuntu-latest
+    needs: [test, test_newest_deps, format, deps_audit, docs]
+    if: startsWith(github.ref, 'refs/tags/v')
+    # HEX_API_KEY lives in the `hex` environment, not in repo secrets, so only
+    # this job can read it.
+    environment: hex
+    # This job holds the Hex key: actions are pinned to commit SHAs (a moved
+    # tag cannot inject code here) and checkout leaves no token in .git.
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          elixir-version: ${{ env.ELIXIR_VERSION }}
+          otp-version: ${{ env.OTP_VERSION }}
+
+      - name: Check release version against tag
+        run: |
+          elixir -e 'Mix.start(); Mix.Project.in_project(:googleapis_proto_ex, ".", fn _ -> [tag] = System.argv(); ^tag = "v" <> Mix.Project.config()[:version] end)' "$GITHUB_REF_NAME"
+      - run: MIX_ENV=dev mix deps.get --check-locked
+      - run: MIX_ENV=dev mix compile --warnings-as-errors
+      - name: Publish GoogleapisProtoEx
+        env:
+          MIX_ENV: dev
+          HEX_API_KEY: ${{ secrets.HEX_API_KEY }}
+        run: mix hex.publish --yes
