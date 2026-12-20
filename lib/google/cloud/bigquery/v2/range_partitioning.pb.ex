@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.V2.RangePartitioning.Range do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.RangePartitioning.Range",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start, 1, type: :string, deprecated: false
@@ -16,7 +16,7 @@ defmodule Google.Cloud.Bigquery.V2.RangePartitioning do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.RangePartitioning",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :field, 1, type: :string, deprecated: false

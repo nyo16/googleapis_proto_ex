@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.CachedContent.UsageMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.CachedContent.UsageMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :total_token_count, 1, type: :int32, json_name: "totalTokenCount"
@@ -14,7 +14,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.CachedContent do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.CachedContent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :expiration, 0

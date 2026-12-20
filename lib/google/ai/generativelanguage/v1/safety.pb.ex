@@ -4,7 +4,7 @@ defmodule Google.Ai.Generativelanguage.V1.HarmCategory do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1.HarmCategory",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :HARM_CATEGORY_UNSPECIFIED, 0
@@ -27,7 +27,7 @@ defmodule Google.Ai.Generativelanguage.V1.SafetyRating.HarmProbability do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1.SafetyRating.HarmProbability",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :HARM_PROBABILITY_UNSPECIFIED, 0
@@ -43,7 +43,7 @@ defmodule Google.Ai.Generativelanguage.V1.SafetySetting.HarmBlockThreshold do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1.SafetySetting.HarmBlockThreshold",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :HARM_BLOCK_THRESHOLD_UNSPECIFIED, 0
@@ -59,7 +59,7 @@ defmodule Google.Ai.Generativelanguage.V1.SafetyRating do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1.SafetyRating",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :category, 3,
@@ -80,7 +80,7 @@ defmodule Google.Ai.Generativelanguage.V1.SafetySetting do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1.SafetySetting",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :category, 3,

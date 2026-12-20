@@ -4,7 +4,7 @@ defmodule Google.Logging.V2.LogEntry.LabelsEntry do
   use Protobuf,
     full_name: "google.logging.v2.LogEntry.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -16,7 +16,7 @@ defmodule Google.Logging.V2.LogEntry do
 
   use Protobuf,
     full_name: "google.logging.v2.LogEntry",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :payload, 0
@@ -65,7 +65,7 @@ defmodule Google.Logging.V2.LogEntryOperation do
 
   use Protobuf,
     full_name: "google.logging.v2.LogEntryOperation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :id, 1, type: :string, deprecated: false
@@ -79,7 +79,7 @@ defmodule Google.Logging.V2.LogEntrySourceLocation do
 
   use Protobuf,
     full_name: "google.logging.v2.LogEntrySourceLocation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :file, 1, type: :string, deprecated: false
@@ -92,7 +92,7 @@ defmodule Google.Logging.V2.LogSplit do
 
   use Protobuf,
     full_name: "google.logging.v2.LogSplit",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :uid, 1, type: :string

@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.GenerateTextRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.GenerateTextRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -27,7 +27,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.GenerateTextResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.GenerateTextResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidates, 1, repeated: true, type: Google.Ai.Generativelanguage.V1beta2.TextCompletion
@@ -44,7 +44,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.TextPrompt do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.TextPrompt",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :text, 1, type: :string, deprecated: false
@@ -55,7 +55,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.TextCompletion do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.TextCompletion",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :output, 1, type: :string, deprecated: false
@@ -77,7 +77,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.EmbedTextRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.EmbedTextRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -89,7 +89,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.EmbedTextResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.EmbedTextResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :embedding, 1,
@@ -103,7 +103,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.Embedding do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.Embedding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :value, 1, repeated: true, type: :float
@@ -114,7 +114,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.TextService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1beta2.TextService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GenerateText,
       Google.Ai.Generativelanguage.V1beta2.GenerateTextRequest,

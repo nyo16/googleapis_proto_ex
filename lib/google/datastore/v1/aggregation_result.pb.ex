@@ -4,7 +4,7 @@ defmodule Google.Datastore.V1.AggregationResult.AggregatePropertiesEntry do
   use Protobuf,
     full_name: "google.datastore.v1.AggregationResult.AggregatePropertiesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -16,7 +16,7 @@ defmodule Google.Datastore.V1.AggregationResult do
 
   use Protobuf,
     full_name: "google.datastore.v1.AggregationResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :aggregate_properties, 2,
@@ -31,7 +31,7 @@ defmodule Google.Datastore.V1.AggregationResultBatch do
 
   use Protobuf,
     full_name: "google.datastore.v1.AggregationResultBatch",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :aggregation_results, 1,

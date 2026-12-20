@@ -4,7 +4,7 @@ defmodule Google.Storage.V1.Bucket.IamConfiguration.PublicAccessPrevention do
   use Protobuf,
     enum: true,
     full_name: "google.storage.v1.Bucket.IamConfiguration.PublicAccessPrevention",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PUBLIC_ACCESS_PREVENTION_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Storage.V1.CommonEnums.Projection do
   use Protobuf,
     enum: true,
     full_name: "google.storage.v1.CommonEnums.Projection",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PROJECTION_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Storage.V1.CommonEnums.PredefinedBucketAcl do
   use Protobuf,
     enum: true,
     full_name: "google.storage.v1.CommonEnums.PredefinedBucketAcl",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PREDEFINED_BUCKET_ACL_UNSPECIFIED, 0
@@ -49,7 +49,7 @@ defmodule Google.Storage.V1.CommonEnums.PredefinedObjectAcl do
   use Protobuf,
     enum: true,
     full_name: "google.storage.v1.CommonEnums.PredefinedObjectAcl",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PREDEFINED_OBJECT_ACL_UNSPECIFIED, 0
@@ -66,7 +66,7 @@ defmodule Google.Storage.V1.Bucket.Billing do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Billing",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :requester_pays, 1, type: :bool, json_name: "requesterPays"
@@ -77,7 +77,7 @@ defmodule Google.Storage.V1.Bucket.Cors do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Cors",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :origin, 1, repeated: true, type: :string
@@ -91,7 +91,7 @@ defmodule Google.Storage.V1.Bucket.Encryption do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Encryption",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :default_kms_key_name, 1, type: :string, json_name: "defaultKmsKeyName"
@@ -102,7 +102,7 @@ defmodule Google.Storage.V1.Bucket.IamConfiguration.UniformBucketLevelAccess do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.IamConfiguration.UniformBucketLevelAccess",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enabled, 1, type: :bool
@@ -114,7 +114,7 @@ defmodule Google.Storage.V1.Bucket.IamConfiguration do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.IamConfiguration",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :uniform_bucket_level_access, 1,
@@ -132,7 +132,7 @@ defmodule Google.Storage.V1.Bucket.Lifecycle.Rule.Action do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Lifecycle.Rule.Action",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 1, type: :string
@@ -144,7 +144,7 @@ defmodule Google.Storage.V1.Bucket.Lifecycle.Rule.Condition do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Lifecycle.Rule.Condition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :age, 1, type: :int32
@@ -170,7 +170,7 @@ defmodule Google.Storage.V1.Bucket.Lifecycle.Rule do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Lifecycle.Rule",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :action, 1, type: Google.Storage.V1.Bucket.Lifecycle.Rule.Action
@@ -182,7 +182,7 @@ defmodule Google.Storage.V1.Bucket.Lifecycle do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Lifecycle",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :rule, 1, repeated: true, type: Google.Storage.V1.Bucket.Lifecycle.Rule
@@ -193,7 +193,7 @@ defmodule Google.Storage.V1.Bucket.Logging do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Logging",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_bucket, 1, type: :string, json_name: "logBucket"
@@ -205,7 +205,7 @@ defmodule Google.Storage.V1.Bucket.RetentionPolicy do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.RetentionPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :effective_time, 1, type: Google.Protobuf.Timestamp, json_name: "effectiveTime"
@@ -218,7 +218,7 @@ defmodule Google.Storage.V1.Bucket.Versioning do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Versioning",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enabled, 1, type: :bool
@@ -229,7 +229,7 @@ defmodule Google.Storage.V1.Bucket.Website do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Website",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :main_page_suffix, 1, type: :string, json_name: "mainPageSuffix"
@@ -241,7 +241,7 @@ defmodule Google.Storage.V1.Bucket.Autoclass do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket.Autoclass",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enabled, 1, type: :bool
@@ -254,7 +254,7 @@ defmodule Google.Storage.V1.Bucket.LabelsEntry do
   use Protobuf,
     full_name: "google.storage.v1.Bucket.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -266,7 +266,7 @@ defmodule Google.Storage.V1.Bucket do
 
   use Protobuf,
     full_name: "google.storage.v1.Bucket",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :acl, 1, repeated: true, type: Google.Storage.V1.BucketAccessControl
@@ -321,7 +321,7 @@ defmodule Google.Storage.V1.BucketAccessControl do
 
   use Protobuf,
     full_name: "google.storage.v1.BucketAccessControl",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :role, 1, type: :string
@@ -340,7 +340,7 @@ defmodule Google.Storage.V1.ListBucketAccessControlsResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.ListBucketAccessControlsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :items, 1, repeated: true, type: Google.Storage.V1.BucketAccessControl
@@ -351,7 +351,7 @@ defmodule Google.Storage.V1.ListBucketsResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.ListBucketsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :items, 1, repeated: true, type: Google.Storage.V1.Bucket
@@ -364,7 +364,7 @@ defmodule Google.Storage.V1.Channel.ParamsEntry do
   use Protobuf,
     full_name: "google.storage.v1.Channel.ParamsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -376,7 +376,7 @@ defmodule Google.Storage.V1.Channel do
 
   use Protobuf,
     full_name: "google.storage.v1.Channel",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :id, 1, type: :string
@@ -395,7 +395,7 @@ defmodule Google.Storage.V1.ListChannelsResponse.Items do
 
   use Protobuf,
     full_name: "google.storage.v1.ListChannelsResponse.Items",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :channel_id, 1, type: :string, json_name: "channelId"
@@ -410,7 +410,7 @@ defmodule Google.Storage.V1.ListChannelsResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.ListChannelsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :items, 1, repeated: true, type: Google.Storage.V1.ListChannelsResponse.Items
@@ -421,7 +421,7 @@ defmodule Google.Storage.V1.ChecksummedData do
 
   use Protobuf,
     full_name: "google.storage.v1.ChecksummedData",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :content, 1, type: :bytes
@@ -433,7 +433,7 @@ defmodule Google.Storage.V1.ObjectChecksums do
 
   use Protobuf,
     full_name: "google.storage.v1.ObjectChecksums",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :crc32c, 1, type: Google.Protobuf.UInt32Value
@@ -445,7 +445,7 @@ defmodule Google.Storage.V1.CommonEnums do
 
   use Protobuf,
     full_name: "google.storage.v1.CommonEnums",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -454,7 +454,7 @@ defmodule Google.Storage.V1.ContentRange do
 
   use Protobuf,
     full_name: "google.storage.v1.ContentRange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start, 1, type: :int64
@@ -467,7 +467,7 @@ defmodule Google.Storage.V1.HmacKeyMetadata do
 
   use Protobuf,
     full_name: "google.storage.v1.HmacKeyMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :id, 1, type: :string
@@ -486,7 +486,7 @@ defmodule Google.Storage.V1.Notification.CustomAttributesEntry do
   use Protobuf,
     full_name: "google.storage.v1.Notification.CustomAttributesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -498,7 +498,7 @@ defmodule Google.Storage.V1.Notification do
 
   use Protobuf,
     full_name: "google.storage.v1.Notification",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topic, 1, type: :string
@@ -521,7 +521,7 @@ defmodule Google.Storage.V1.ListNotificationsResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.ListNotificationsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :items, 1, repeated: true, type: Google.Storage.V1.Notification
@@ -532,7 +532,7 @@ defmodule Google.Storage.V1.Object.CustomerEncryption do
 
   use Protobuf,
     full_name: "google.storage.v1.Object.CustomerEncryption",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :encryption_algorithm, 1, type: :string, json_name: "encryptionAlgorithm"
@@ -545,7 +545,7 @@ defmodule Google.Storage.V1.Object.MetadataEntry do
   use Protobuf,
     full_name: "google.storage.v1.Object.MetadataEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -557,7 +557,7 @@ defmodule Google.Storage.V1.Object do
 
   use Protobuf,
     full_name: "google.storage.v1.Object",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :content_encoding, 1, type: :string, json_name: "contentEncoding"
@@ -608,7 +608,7 @@ defmodule Google.Storage.V1.ObjectAccessControl do
 
   use Protobuf,
     full_name: "google.storage.v1.ObjectAccessControl",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :role, 1, type: :string
@@ -629,7 +629,7 @@ defmodule Google.Storage.V1.ListObjectAccessControlsResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.ListObjectAccessControlsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :items, 1, repeated: true, type: Google.Storage.V1.ObjectAccessControl
@@ -640,7 +640,7 @@ defmodule Google.Storage.V1.ListObjectsResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.ListObjectsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :prefixes, 1, repeated: true, type: :string
@@ -653,7 +653,7 @@ defmodule Google.Storage.V1.ProjectTeam do
 
   use Protobuf,
     full_name: "google.storage.v1.ProjectTeam",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_number, 1, type: :string, json_name: "projectNumber"
@@ -665,7 +665,7 @@ defmodule Google.Storage.V1.ServiceAccount do
 
   use Protobuf,
     full_name: "google.storage.v1.ServiceAccount",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :email_address, 1, type: :string, json_name: "emailAddress"
@@ -676,7 +676,7 @@ defmodule Google.Storage.V1.Owner do
 
   use Protobuf,
     full_name: "google.storage.v1.Owner",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :entity, 1, type: :string

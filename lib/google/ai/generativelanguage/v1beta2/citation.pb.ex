@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.CitationMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.CitationMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :citation_sources, 1,
@@ -17,7 +17,7 @@ defmodule Google.Ai.Generativelanguage.V1beta2.CitationSource do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta2.CitationSource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_index, 1,

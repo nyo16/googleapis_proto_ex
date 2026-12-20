@@ -3,7 +3,7 @@ defmodule Google.Api.Distribution.Range do
 
   use Protobuf,
     full_name: "google.api.Distribution.Range",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :min, 1, type: :double
@@ -15,7 +15,7 @@ defmodule Google.Api.Distribution.BucketOptions.Linear do
 
   use Protobuf,
     full_name: "google.api.Distribution.BucketOptions.Linear",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :num_finite_buckets, 1, type: :int32, json_name: "numFiniteBuckets"
@@ -28,7 +28,7 @@ defmodule Google.Api.Distribution.BucketOptions.Exponential do
 
   use Protobuf,
     full_name: "google.api.Distribution.BucketOptions.Exponential",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :num_finite_buckets, 1, type: :int32, json_name: "numFiniteBuckets"
@@ -41,7 +41,7 @@ defmodule Google.Api.Distribution.BucketOptions.Explicit do
 
   use Protobuf,
     full_name: "google.api.Distribution.BucketOptions.Explicit",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bounds, 1, repeated: true, type: :double
@@ -52,7 +52,7 @@ defmodule Google.Api.Distribution.BucketOptions do
 
   use Protobuf,
     full_name: "google.api.Distribution.BucketOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :options, 0
@@ -78,7 +78,7 @@ defmodule Google.Api.Distribution.Exemplar do
 
   use Protobuf,
     full_name: "google.api.Distribution.Exemplar",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :value, 1, type: :double
@@ -91,7 +91,7 @@ defmodule Google.Api.Distribution do
 
   use Protobuf,
     full_name: "google.api.Distribution",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :count, 1, type: :int64

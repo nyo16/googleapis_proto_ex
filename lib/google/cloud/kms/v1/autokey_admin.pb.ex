@@ -4,7 +4,7 @@ defmodule Google.Cloud.Kms.V1.AutokeyConfig.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.AutokeyConfig.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -20,7 +20,7 @@ defmodule Google.Cloud.Kms.V1.AutokeyConfig.KeyProjectResolutionMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.AutokeyConfig.KeyProjectResolutionMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :KEY_PROJECT_RESOLUTION_MODE_UNSPECIFIED, 0
@@ -34,7 +34,7 @@ defmodule Google.Cloud.Kms.V1.UpdateAutokeyConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.UpdateAutokeyConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :autokey_config, 1,
@@ -53,7 +53,7 @@ defmodule Google.Cloud.Kms.V1.GetAutokeyConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetAutokeyConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -64,7 +64,7 @@ defmodule Google.Cloud.Kms.V1.AutokeyConfig do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.AutokeyConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -84,7 +84,7 @@ defmodule Google.Cloud.Kms.V1.ShowEffectiveAutokeyConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ShowEffectiveAutokeyConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -95,7 +95,7 @@ defmodule Google.Cloud.Kms.V1.ShowEffectiveAutokeyConfigResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ShowEffectiveAutokeyConfigResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key_project, 1, type: :string, json_name: "keyProject"
@@ -104,7 +104,7 @@ end
 defmodule Google.Cloud.Kms.V1.AutokeyAdmin.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.cloud.kms.v1.AutokeyAdmin", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.cloud.kms.v1.AutokeyAdmin", protoc_gen_elixir_version: "0.17.1"
 
   rpc :UpdateAutokeyConfig,
       Google.Cloud.Kms.V1.UpdateAutokeyConfigRequest,

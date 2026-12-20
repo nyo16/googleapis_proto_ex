@@ -4,7 +4,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Type do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1alpha.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -22,7 +22,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ExecutableCode.Language do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1alpha.ExecutableCode.Language",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :LANGUAGE_UNSPECIFIED, 0
@@ -35,7 +35,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CodeExecutionResult.Outcome do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1alpha.CodeExecutionResult.Outcome",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OUTCOME_UNSPECIFIED, 0
@@ -50,7 +50,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.DynamicRetrievalConfig.Mode do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1alpha.DynamicRetrievalConfig.Mode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODE_UNSPECIFIED, 0
@@ -63,7 +63,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.FunctionCallingConfig.Mode do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1alpha.FunctionCallingConfig.Mode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODE_UNSPECIFIED, 0
@@ -77,7 +77,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Content do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Content",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parts, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.Part
@@ -89,7 +89,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Part do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Part",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :data, 0
@@ -132,7 +132,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Blob do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Blob",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mime_type, 1, type: :string, json_name: "mimeType"
@@ -144,7 +144,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.FileData do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.FileData",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mime_type, 1, type: :string, json_name: "mimeType", deprecated: false
@@ -156,7 +156,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ExecutableCode do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ExecutableCode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :language, 1,
@@ -172,7 +172,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CodeExecutionResult do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CodeExecutionResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :outcome, 1,
@@ -188,7 +188,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Tool.GoogleSearch do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Tool.GoogleSearch",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -197,7 +197,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Tool do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Tool",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :function_declarations, 1,
@@ -227,7 +227,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GoogleSearchRetrieval do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GoogleSearchRetrieval",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dynamic_retrieval_config, 1,
@@ -240,7 +240,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.DynamicRetrievalConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.DynamicRetrievalConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mode, 1,
@@ -255,7 +255,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CodeExecution do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CodeExecution",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -264,7 +264,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ToolConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ToolConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :function_calling_config, 1,
@@ -278,7 +278,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.FunctionCallingConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.FunctionCallingConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mode, 1,
@@ -298,7 +298,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.FunctionDeclaration do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.FunctionDeclaration",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -320,7 +320,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.FunctionCall do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.FunctionCall",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :id, 3, type: :string, deprecated: false
@@ -333,7 +333,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.FunctionResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.FunctionResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :id, 3, type: :string, deprecated: false
@@ -347,7 +347,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Schema.PropertiesEntry do
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Schema.PropertiesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -359,7 +359,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Schema do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Schema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 1, type: Google.Ai.Generativelanguage.V1alpha.Type, enum: true, deprecated: false
@@ -390,7 +390,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GroundingPassage do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GroundingPassage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :id, 1, type: :string
@@ -402,7 +402,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GroundingPassages do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GroundingPassages",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :passages, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.GroundingPassage

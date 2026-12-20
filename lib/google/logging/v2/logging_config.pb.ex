@@ -4,7 +4,7 @@ defmodule Google.Logging.V2.OperationState do
   use Protobuf,
     enum: true,
     full_name: "google.logging.v2.OperationState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OPERATION_STATE_UNSPECIFIED, 0
@@ -22,7 +22,7 @@ defmodule Google.Logging.V2.LifecycleState do
   use Protobuf,
     enum: true,
     full_name: "google.logging.v2.LifecycleState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :LIFECYCLE_STATE_UNSPECIFIED, 0
@@ -39,7 +39,7 @@ defmodule Google.Logging.V2.IndexType do
   use Protobuf,
     enum: true,
     full_name: "google.logging.v2.IndexType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :INDEX_TYPE_UNSPECIFIED, 0
@@ -53,7 +53,7 @@ defmodule Google.Logging.V2.LogSink.VersionFormat do
   use Protobuf,
     enum: true,
     full_name: "google.logging.v2.LogSink.VersionFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :VERSION_FORMAT_UNSPECIFIED, 0
@@ -66,7 +66,7 @@ defmodule Google.Logging.V2.IndexConfig do
 
   use Protobuf,
     full_name: "google.logging.v2.IndexConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :field_path, 1, type: :string, json_name: "fieldPath", deprecated: false
@@ -83,7 +83,7 @@ defmodule Google.Logging.V2.LogBucket do
 
   use Protobuf,
     full_name: "google.logging.v2.LogBucket",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -124,7 +124,7 @@ defmodule Google.Logging.V2.LogView do
 
   use Protobuf,
     full_name: "google.logging.v2.LogView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -148,7 +148,7 @@ defmodule Google.Logging.V2.LogSink do
 
   use Protobuf,
     full_name: "google.logging.v2.LogSink",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :options, 0
@@ -191,7 +191,7 @@ defmodule Google.Logging.V2.BigQueryDataset do
 
   use Protobuf,
     full_name: "google.logging.v2.BigQueryDataset",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset_id, 1, type: :string, json_name: "datasetId", deprecated: false
@@ -202,7 +202,7 @@ defmodule Google.Logging.V2.Link do
 
   use Protobuf,
     full_name: "google.logging.v2.Link",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -229,7 +229,7 @@ defmodule Google.Logging.V2.BigQueryOptions do
 
   use Protobuf,
     full_name: "google.logging.v2.BigQueryOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :use_partitioned_tables, 1,
@@ -248,7 +248,7 @@ defmodule Google.Logging.V2.ListBucketsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListBucketsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -261,7 +261,7 @@ defmodule Google.Logging.V2.ListBucketsResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListBucketsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :buckets, 1, repeated: true, type: Google.Logging.V2.LogBucket
@@ -273,7 +273,7 @@ defmodule Google.Logging.V2.CreateBucketRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.CreateBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -286,7 +286,7 @@ defmodule Google.Logging.V2.UpdateBucketRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.UpdateBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -303,7 +303,7 @@ defmodule Google.Logging.V2.GetBucketRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.GetBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -314,7 +314,7 @@ defmodule Google.Logging.V2.DeleteBucketRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.DeleteBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -325,7 +325,7 @@ defmodule Google.Logging.V2.UndeleteBucketRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.UndeleteBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -336,7 +336,7 @@ defmodule Google.Logging.V2.ListViewsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListViewsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -349,7 +349,7 @@ defmodule Google.Logging.V2.ListViewsResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListViewsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :views, 1, repeated: true, type: Google.Logging.V2.LogView
@@ -361,7 +361,7 @@ defmodule Google.Logging.V2.CreateViewRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.CreateViewRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -374,7 +374,7 @@ defmodule Google.Logging.V2.UpdateViewRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.UpdateViewRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -391,7 +391,7 @@ defmodule Google.Logging.V2.GetViewRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.GetViewRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -402,7 +402,7 @@ defmodule Google.Logging.V2.DeleteViewRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.DeleteViewRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -413,7 +413,7 @@ defmodule Google.Logging.V2.ListSinksRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListSinksRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -426,7 +426,7 @@ defmodule Google.Logging.V2.ListSinksResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListSinksResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :sinks, 1, repeated: true, type: Google.Logging.V2.LogSink
@@ -438,7 +438,7 @@ defmodule Google.Logging.V2.GetSinkRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.GetSinkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :sink_name, 1, type: :string, json_name: "sinkName", deprecated: false
@@ -449,7 +449,7 @@ defmodule Google.Logging.V2.CreateSinkRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.CreateSinkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -466,7 +466,7 @@ defmodule Google.Logging.V2.UpdateSinkRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.UpdateSinkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :sink_name, 1, type: :string, json_name: "sinkName", deprecated: false
@@ -488,7 +488,7 @@ defmodule Google.Logging.V2.DeleteSinkRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.DeleteSinkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :sink_name, 1, type: :string, json_name: "sinkName", deprecated: false
@@ -499,7 +499,7 @@ defmodule Google.Logging.V2.CreateLinkRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.CreateLinkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -512,7 +512,7 @@ defmodule Google.Logging.V2.DeleteLinkRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.DeleteLinkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -523,7 +523,7 @@ defmodule Google.Logging.V2.ListLinksRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListLinksRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -536,7 +536,7 @@ defmodule Google.Logging.V2.ListLinksResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListLinksResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :links, 1, repeated: true, type: Google.Logging.V2.Link
@@ -548,7 +548,7 @@ defmodule Google.Logging.V2.GetLinkRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.GetLinkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -559,7 +559,7 @@ defmodule Google.Logging.V2.LogExclusion do
 
   use Protobuf,
     full_name: "google.logging.v2.LogExclusion",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -583,7 +583,7 @@ defmodule Google.Logging.V2.ListExclusionsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListExclusionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -596,7 +596,7 @@ defmodule Google.Logging.V2.ListExclusionsResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListExclusionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :exclusions, 1, repeated: true, type: Google.Logging.V2.LogExclusion
@@ -608,7 +608,7 @@ defmodule Google.Logging.V2.GetExclusionRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.GetExclusionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -619,7 +619,7 @@ defmodule Google.Logging.V2.CreateExclusionRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.CreateExclusionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -631,7 +631,7 @@ defmodule Google.Logging.V2.UpdateExclusionRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.UpdateExclusionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -648,7 +648,7 @@ defmodule Google.Logging.V2.DeleteExclusionRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.DeleteExclusionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -659,7 +659,7 @@ defmodule Google.Logging.V2.GetCmekSettingsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.GetCmekSettingsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -670,7 +670,7 @@ defmodule Google.Logging.V2.UpdateCmekSettingsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.UpdateCmekSettingsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -691,7 +691,7 @@ defmodule Google.Logging.V2.CmekSettings do
 
   use Protobuf,
     full_name: "google.logging.v2.CmekSettings",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -705,7 +705,7 @@ defmodule Google.Logging.V2.GetSettingsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.GetSettingsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -716,7 +716,7 @@ defmodule Google.Logging.V2.UpdateSettingsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.UpdateSettingsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -733,7 +733,7 @@ defmodule Google.Logging.V2.Settings do
 
   use Protobuf,
     full_name: "google.logging.v2.Settings",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -753,7 +753,7 @@ defmodule Google.Logging.V2.CopyLogEntriesRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.CopyLogEntriesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -766,7 +766,7 @@ defmodule Google.Logging.V2.CopyLogEntriesMetadata do
 
   use Protobuf,
     full_name: "google.logging.v2.CopyLogEntriesMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_time, 1, type: Google.Protobuf.Timestamp, json_name: "startTime"
@@ -783,7 +783,7 @@ defmodule Google.Logging.V2.CopyLogEntriesResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.CopyLogEntriesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_entries_copied_count, 1, type: :int64, json_name: "logEntriesCopiedCount"
@@ -794,7 +794,7 @@ defmodule Google.Logging.V2.BucketMetadata do
 
   use Protobuf,
     full_name: "google.logging.v2.BucketMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :request, 0
@@ -819,7 +819,7 @@ defmodule Google.Logging.V2.LinkMetadata do
 
   use Protobuf,
     full_name: "google.logging.v2.LinkMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :request, 0
@@ -844,7 +844,7 @@ defmodule Google.Logging.V2.LocationMetadata do
 
   use Protobuf,
     full_name: "google.logging.v2.LocationMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_analytics_enabled, 1, type: :bool, json_name: "logAnalyticsEnabled"
@@ -853,7 +853,7 @@ end
 defmodule Google.Logging.V2.ConfigServiceV2.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.logging.v2.ConfigServiceV2", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.logging.v2.ConfigServiceV2", protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListBuckets, Google.Logging.V2.ListBucketsRequest, Google.Logging.V2.ListBucketsResponse
 

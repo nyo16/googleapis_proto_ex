@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.DataFormat do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1beta2.DataFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATA_FORMAT_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.WriteStream.Type do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1beta2.WriteStream.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ReadSession.TableModifiers do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ReadSession.TableModifiers",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshot_time, 1, type: Google.Protobuf.Timestamp, json_name: "snapshotTime"
@@ -43,7 +43,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ReadSession.TableReadOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ReadSession.TableReadOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :selected_fields, 1, repeated: true, type: :string, json_name: "selectedFields"
@@ -60,7 +60,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ReadSession do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ReadSession",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :schema, 0
@@ -113,7 +113,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ReadStream do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ReadStream",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -124,7 +124,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.WriteStream do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.WriteStream",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

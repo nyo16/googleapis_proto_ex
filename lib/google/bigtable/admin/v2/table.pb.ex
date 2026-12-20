@@ -4,7 +4,7 @@ defmodule Google.Bigtable.Admin.V2.RestoreSourceType do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.RestoreSourceType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :RESTORE_SOURCE_TYPE_UNSPECIFIED, 0
@@ -17,11 +17,12 @@ defmodule Google.Bigtable.Admin.V2.Table.TimestampGranularity do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Table.TimestampGranularity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TIMESTAMP_GRANULARITY_UNSPECIFIED, 0
   field :MILLIS, 1
+  field :MICROS, 2
 end
 
 defmodule Google.Bigtable.Admin.V2.Table.View do
@@ -30,7 +31,7 @@ defmodule Google.Bigtable.Admin.V2.Table.View do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Table.View",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :VIEW_UNSPECIFIED, 0
@@ -47,7 +48,7 @@ defmodule Google.Bigtable.Admin.V2.Table.ClusterState.ReplicationState do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Table.ClusterState.ReplicationState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_NOT_KNOWN, 0
@@ -64,7 +65,7 @@ defmodule Google.Bigtable.Admin.V2.AuthorizedView.ResponseView do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.AuthorizedView.ResponseView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :RESPONSE_VIEW_UNSPECIFIED, 0
@@ -79,7 +80,7 @@ defmodule Google.Bigtable.Admin.V2.EncryptionInfo.EncryptionType do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.EncryptionInfo.EncryptionType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ENCRYPTION_TYPE_UNSPECIFIED, 0
@@ -93,7 +94,7 @@ defmodule Google.Bigtable.Admin.V2.Snapshot.State do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Snapshot.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_NOT_KNOWN, 0
@@ -107,7 +108,7 @@ defmodule Google.Bigtable.Admin.V2.Backup.State do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Backup.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -121,7 +122,7 @@ defmodule Google.Bigtable.Admin.V2.Backup.BackupType do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Backup.BackupType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :BACKUP_TYPE_UNSPECIFIED, 0
@@ -134,7 +135,7 @@ defmodule Google.Bigtable.Admin.V2.RestoreInfo do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.RestoreInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source_info, 0
@@ -155,7 +156,7 @@ defmodule Google.Bigtable.Admin.V2.ChangeStreamConfig do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ChangeStreamConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :retention_period, 1, type: Google.Protobuf.Duration, json_name: "retentionPeriod"
@@ -166,7 +167,7 @@ defmodule Google.Bigtable.Admin.V2.Table.ClusterState do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Table.ClusterState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :replication_state, 1,
@@ -187,7 +188,7 @@ defmodule Google.Bigtable.Admin.V2.Table.AutomatedBackupPolicy do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Table.AutomatedBackupPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :retention_period, 1,
@@ -197,6 +198,13 @@ defmodule Google.Bigtable.Admin.V2.Table.AutomatedBackupPolicy do
 
   field :frequency, 2, type: Google.Protobuf.Duration
   field :locations, 3, repeated: true, type: :string, deprecated: false
+
+  field :keep_hot_duration, 4,
+    type: Google.Protobuf.Duration,
+    json_name: "keepHotDuration",
+    deprecated: false
+
+  field :disabled, 5, type: :bool, deprecated: false
 end
 
 defmodule Google.Bigtable.Admin.V2.Table.ClusterStatesEntry do
@@ -205,7 +213,7 @@ defmodule Google.Bigtable.Admin.V2.Table.ClusterStatesEntry do
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Table.ClusterStatesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -218,7 +226,7 @@ defmodule Google.Bigtable.Admin.V2.Table.ColumnFamiliesEntry do
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Table.ColumnFamiliesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -230,7 +238,7 @@ defmodule Google.Bigtable.Admin.V2.Table do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Table",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :automated_backup_config, 0
@@ -271,6 +279,11 @@ defmodule Google.Bigtable.Admin.V2.Table do
     json_name: "automatedBackupPolicy",
     oneof: 0
 
+  field :effective_automated_backup_policy, 19,
+    type: Google.Bigtable.Admin.V2.Table.AutomatedBackupPolicy,
+    json_name: "effectiveAutomatedBackupPolicy",
+    deprecated: false
+
   field :tiered_storage_config, 14,
     type: Google.Bigtable.Admin.V2.TieredStorageConfig,
     json_name: "tieredStorageConfig"
@@ -283,7 +296,7 @@ defmodule Google.Bigtable.Admin.V2.AuthorizedView.FamilySubsets do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AuthorizedView.FamilySubsets",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :qualifiers, 1, repeated: true, type: :bytes
@@ -296,7 +309,7 @@ defmodule Google.Bigtable.Admin.V2.AuthorizedView.SubsetView.FamilySubsetsEntry 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AuthorizedView.SubsetView.FamilySubsetsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -308,7 +321,7 @@ defmodule Google.Bigtable.Admin.V2.AuthorizedView.SubsetView do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AuthorizedView.SubsetView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_prefixes, 1, repeated: true, type: :bytes, json_name: "rowPrefixes"
@@ -325,7 +338,7 @@ defmodule Google.Bigtable.Admin.V2.AuthorizedView do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AuthorizedView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :authorized_view, 0
@@ -346,7 +359,7 @@ defmodule Google.Bigtable.Admin.V2.ColumnFamily do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ColumnFamily",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :gc_rule, 1, type: Google.Bigtable.Admin.V2.GcRule, json_name: "gcRule"
@@ -358,7 +371,7 @@ defmodule Google.Bigtable.Admin.V2.GcRule.Intersection do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GcRule.Intersection",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :rules, 1, repeated: true, type: Google.Bigtable.Admin.V2.GcRule
@@ -369,7 +382,7 @@ defmodule Google.Bigtable.Admin.V2.GcRule.Union do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GcRule.Union",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :rules, 1, repeated: true, type: Google.Bigtable.Admin.V2.GcRule
@@ -380,7 +393,7 @@ defmodule Google.Bigtable.Admin.V2.GcRule do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GcRule",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rule, 0
@@ -396,7 +409,7 @@ defmodule Google.Bigtable.Admin.V2.EncryptionInfo do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.EncryptionInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :encryption_type, 3,
@@ -418,7 +431,7 @@ defmodule Google.Bigtable.Admin.V2.Snapshot do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Snapshot",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -445,7 +458,7 @@ defmodule Google.Bigtable.Admin.V2.Backup do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Backup",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -480,7 +493,7 @@ defmodule Google.Bigtable.Admin.V2.BackupInfo do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.BackupInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :backup, 1, type: :string, deprecated: false
@@ -495,7 +508,7 @@ defmodule Google.Bigtable.Admin.V2.TieredStorageConfig do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.TieredStorageConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :infrequent_access, 1,
@@ -508,7 +521,7 @@ defmodule Google.Bigtable.Admin.V2.TieredStorageRule do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.TieredStorageRule",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rule, 0
@@ -524,10 +537,25 @@ defmodule Google.Bigtable.Admin.V2.ProtoSchema do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ProtoSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :proto_descriptors, 2, type: :bytes, json_name: "protoDescriptors", deprecated: false
+end
+
+defmodule Google.Bigtable.Admin.V2.AvroSchema do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.bigtable.admin.v2.AvroSchema",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :json_schemas, 1,
+    repeated: true,
+    type: :string,
+    json_name: "jsonSchemas",
+    deprecated: false
 end
 
 defmodule Google.Bigtable.Admin.V2.SchemaBundle do
@@ -535,7 +563,7 @@ defmodule Google.Bigtable.Admin.V2.SchemaBundle do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.SchemaBundle",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :type, 0
@@ -546,6 +574,12 @@ defmodule Google.Bigtable.Admin.V2.SchemaBundle do
     type: Google.Bigtable.Admin.V2.ProtoSchema,
     json_name: "protoSchema",
     oneof: 0
+
+  field :avro_schema, 6,
+    type: Google.Bigtable.Admin.V2.AvroSchema,
+    json_name: "avroSchema",
+    oneof: 0,
+    deprecated: false
 
   field :etag, 3, type: :string, deprecated: false
 end

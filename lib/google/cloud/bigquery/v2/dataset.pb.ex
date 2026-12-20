@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.DatasetAccessEntry.TargetType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.DatasetAccessEntry.TargetType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TARGET_TYPE_UNSPECIFIED, 0
@@ -18,12 +18,29 @@ defmodule Google.Cloud.Bigquery.V2.Dataset.StorageBillingModel do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Dataset.StorageBillingModel",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STORAGE_BILLING_MODEL_UNSPECIFIED, 0
   field :LOGICAL, 1
   field :PHYSICAL, 2
+end
+
+defmodule Google.Cloud.Bigquery.V2.Replica.ReplicaState do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.cloud.bigquery.v2.Replica.ReplicaState",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :REPLICA_STATE_UNSPECIFIED, 0
+  field :PRIMARY, 1
+  field :SECONDARY, 2
+  field :ASSIGNED_PRIMARY, 3
+  field :PREVIOUSLY_ASSIGNED_PRIMARY, 4
+  field :BACKFILLING, 5
 end
 
 defmodule Google.Cloud.Bigquery.V2.LinkedDatasetMetadata.LinkState do
@@ -32,7 +49,7 @@ defmodule Google.Cloud.Bigquery.V2.LinkedDatasetMetadata.LinkState do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.LinkedDatasetMetadata.LinkState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :LINK_STATE_UNSPECIFIED, 0
@@ -46,13 +63,15 @@ defmodule Google.Cloud.Bigquery.V2.GetDatasetRequest.DatasetView do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.GetDatasetRequest.DatasetView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATASET_VIEW_UNSPECIFIED, 0
   field :METADATA, 1
   field :ACL, 2
   field :FULL, 3
+  field :BASIC, 4
+  field :BASIC_REPLICA_METADATA_VIEW, 5
 end
 
 defmodule Google.Cloud.Bigquery.V2.UpdateOrPatchDatasetRequest.UpdateMode do
@@ -61,7 +80,7 @@ defmodule Google.Cloud.Bigquery.V2.UpdateOrPatchDatasetRequest.UpdateMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.UpdateOrPatchDatasetRequest.UpdateMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :UPDATE_MODE_UNSPECIFIED, 0
@@ -75,7 +94,7 @@ defmodule Google.Cloud.Bigquery.V2.DatasetAccessEntry do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DatasetAccessEntry",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset, 1, type: Google.Cloud.Bigquery.V2.DatasetReference
@@ -92,7 +111,7 @@ defmodule Google.Cloud.Bigquery.V2.Access do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Access",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :role, 1, type: :string
@@ -113,7 +132,7 @@ defmodule Google.Cloud.Bigquery.V2.Dataset.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Dataset.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -126,7 +145,7 @@ defmodule Google.Cloud.Bigquery.V2.Dataset.ResourceTagsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Dataset.ResourceTagsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -138,7 +157,7 @@ defmodule Google.Cloud.Bigquery.V2.Dataset do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Dataset",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string, deprecated: false
@@ -176,6 +195,14 @@ defmodule Google.Cloud.Bigquery.V2.Dataset do
   field :default_encryption_configuration, 16,
     type: Google.Cloud.Bigquery.V2.EncryptionConfiguration,
     json_name: "defaultEncryptionConfiguration"
+
+  field :replicas, 36, repeated: true, type: Google.Cloud.Bigquery.V2.Replica, deprecated: false
+
+  field :failover_reservation_id, 38,
+    proto3_optional: true,
+    type: :string,
+    json_name: "failoverReservationId",
+    deprecated: false
 
   field :satisfies_pzs, 17,
     type: Google.Protobuf.BoolValue,
@@ -259,7 +286,7 @@ defmodule Google.Cloud.Bigquery.V2.GcpTag do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GcpTag",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tag_key, 1, type: :string, json_name: "tagKey", deprecated: false
@@ -271,7 +298,7 @@ defmodule Google.Cloud.Bigquery.V2.LinkedDatasetSource do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.LinkedDatasetSource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_dataset, 1,
@@ -279,12 +306,81 @@ defmodule Google.Cloud.Bigquery.V2.LinkedDatasetSource do
     json_name: "sourceDataset"
 end
 
+defmodule Google.Cloud.Bigquery.V2.Replica.ReplicaOptions do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.bigquery.v2.Replica.ReplicaOptions",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :default_kms_key_name, 1,
+    proto3_optional: true,
+    type: :string,
+    json_name: "defaultKmsKeyName",
+    deprecated: false
+end
+
+defmodule Google.Cloud.Bigquery.V2.Replica do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.bigquery.v2.Replica",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :id, 1, proto3_optional: true, type: :string, deprecated: false
+  field :location, 2, proto3_optional: true, type: :string, deprecated: false
+
+  field :primary_assignment_time, 3,
+    proto3_optional: true,
+    type: Google.Protobuf.Timestamp,
+    json_name: "primaryAssignmentTime",
+    deprecated: false
+
+  field :primary_assignment_completion_time, 4,
+    proto3_optional: true,
+    type: Google.Protobuf.Timestamp,
+    json_name: "primaryAssignmentCompletionTime",
+    deprecated: false
+
+  field :replica_state, 12,
+    proto3_optional: true,
+    type: Google.Cloud.Bigquery.V2.Replica.ReplicaState,
+    json_name: "replicaState",
+    enum: true,
+    deprecated: false
+
+  field :creation_time, 5,
+    proto3_optional: true,
+    type: Google.Protobuf.Timestamp,
+    json_name: "creationTime",
+    deprecated: false
+
+  field :backfill_completion_time, 6,
+    proto3_optional: true,
+    type: Google.Protobuf.Timestamp,
+    json_name: "backfillCompletionTime",
+    deprecated: false
+
+  field :failover_reservation_uri, 7,
+    proto3_optional: true,
+    type: :string,
+    json_name: "failoverReservationUri",
+    deprecated: false
+
+  field :replica_options, 8,
+    proto3_optional: true,
+    type: Google.Cloud.Bigquery.V2.Replica.ReplicaOptions,
+    json_name: "replicaOptions"
+end
+
 defmodule Google.Cloud.Bigquery.V2.LinkedDatasetMetadata do
   @moduledoc false
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.LinkedDatasetMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :link_state, 1,
@@ -299,7 +395,7 @@ defmodule Google.Cloud.Bigquery.V2.GetDatasetRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetDatasetRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -322,7 +418,7 @@ defmodule Google.Cloud.Bigquery.V2.InsertDatasetRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.InsertDatasetRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -339,7 +435,7 @@ defmodule Google.Cloud.Bigquery.V2.UpdateOrPatchDatasetRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.UpdateOrPatchDatasetRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -363,7 +459,7 @@ defmodule Google.Cloud.Bigquery.V2.DeleteDatasetRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DeleteDatasetRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -376,7 +472,7 @@ defmodule Google.Cloud.Bigquery.V2.ListDatasetsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListDatasetsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -392,7 +488,7 @@ defmodule Google.Cloud.Bigquery.V2.ListFormatDataset.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListFormatDataset.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -404,7 +500,7 @@ defmodule Google.Cloud.Bigquery.V2.ListFormatDataset do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListFormatDataset",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string
@@ -440,7 +536,7 @@ defmodule Google.Cloud.Bigquery.V2.DatasetList do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DatasetList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string, deprecated: false
@@ -455,7 +551,7 @@ defmodule Google.Cloud.Bigquery.V2.UndeleteDatasetRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.UndeleteDatasetRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -472,7 +568,7 @@ defmodule Google.Cloud.Bigquery.V2.DatasetService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.v2.DatasetService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GetDataset, Google.Cloud.Bigquery.V2.GetDatasetRequest, Google.Cloud.Bigquery.V2.Dataset
 

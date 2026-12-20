@@ -3,7 +3,7 @@ defmodule Google.Cloud.Kms.V1.ListKeyRingsRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListKeyRingsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Kms.V1.ListCryptoKeysRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListCryptoKeysRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -39,7 +39,7 @@ defmodule Google.Cloud.Kms.V1.ListCryptoKeyVersionsRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListCryptoKeyVersionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -55,7 +55,7 @@ defmodule Google.Cloud.Kms.V1.ListImportJobsRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListImportJobsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -70,7 +70,7 @@ defmodule Google.Cloud.Kms.V1.ListRetiredResourcesRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListRetiredResourcesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -83,7 +83,7 @@ defmodule Google.Cloud.Kms.V1.ListKeyRingsResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListKeyRingsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key_rings, 1, repeated: true, type: Google.Cloud.Kms.V1.KeyRing, json_name: "keyRings"
@@ -96,7 +96,7 @@ defmodule Google.Cloud.Kms.V1.ListCryptoKeysResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListCryptoKeysResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :crypto_keys, 1,
@@ -113,7 +113,7 @@ defmodule Google.Cloud.Kms.V1.ListCryptoKeyVersionsResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListCryptoKeyVersionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :crypto_key_versions, 1,
@@ -130,7 +130,7 @@ defmodule Google.Cloud.Kms.V1.ListImportJobsResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListImportJobsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :import_jobs, 1,
@@ -147,7 +147,7 @@ defmodule Google.Cloud.Kms.V1.ListRetiredResourcesResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListRetiredResourcesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :retired_resources, 1,
@@ -164,7 +164,7 @@ defmodule Google.Cloud.Kms.V1.GetKeyRingRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetKeyRingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -175,7 +175,7 @@ defmodule Google.Cloud.Kms.V1.GetCryptoKeyRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetCryptoKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -186,7 +186,7 @@ defmodule Google.Cloud.Kms.V1.GetCryptoKeyVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetCryptoKeyVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -197,7 +197,7 @@ defmodule Google.Cloud.Kms.V1.GetPublicKeyRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetPublicKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -214,10 +214,16 @@ defmodule Google.Cloud.Kms.V1.GetImportJobRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetImportJobRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
+
+  field :public_key_format, 2,
+    type: Google.Cloud.Kms.V1.PublicKey.PublicKeyFormat,
+    json_name: "publicKeyFormat",
+    enum: true,
+    deprecated: false
 end
 
 defmodule Google.Cloud.Kms.V1.GetRetiredResourceRequest do
@@ -225,7 +231,7 @@ defmodule Google.Cloud.Kms.V1.GetRetiredResourceRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetRetiredResourceRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -236,7 +242,7 @@ defmodule Google.Cloud.Kms.V1.CreateKeyRingRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateKeyRingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -249,7 +255,7 @@ defmodule Google.Cloud.Kms.V1.CreateCryptoKeyRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateCryptoKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -261,6 +267,11 @@ defmodule Google.Cloud.Kms.V1.CreateCryptoKeyRequest do
     deprecated: false
 
   field :skip_initial_version_creation, 5, type: :bool, json_name: "skipInitialVersionCreation"
+
+  field :trusted_wrapping_enabled, 6,
+    type: :bool,
+    json_name: "trustedWrappingEnabled",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Kms.V1.CreateCryptoKeyVersionRequest do
@@ -268,7 +279,7 @@ defmodule Google.Cloud.Kms.V1.CreateCryptoKeyVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateCryptoKeyVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -284,7 +295,7 @@ defmodule Google.Cloud.Kms.V1.DeleteCryptoKeyRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DeleteCryptoKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -295,7 +306,7 @@ defmodule Google.Cloud.Kms.V1.DeleteCryptoKeyVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DeleteCryptoKeyVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -306,7 +317,7 @@ defmodule Google.Cloud.Kms.V1.ImportCryptoKeyVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ImportCryptoKeyVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :wrapped_key_material, 0
@@ -327,6 +338,54 @@ defmodule Google.Cloud.Kms.V1.ImportCryptoKeyVersionRequest do
     json_name: "rsaAesWrappedKey",
     oneof: 0,
     deprecated: false
+
+  field :trusted_wrapping_enabled, 9,
+    type: :bool,
+    json_name: "trustedWrappingEnabled",
+    deprecated: false
+end
+
+defmodule Google.Cloud.Kms.V1.ImportTrustedKeyWrappedCryptoKeyVersionRequest do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.kms.v1.ImportTrustedKeyWrappedCryptoKeyVersionRequest",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :parent, 1, type: :string, deprecated: false
+  field :importing_key, 2, type: :string, json_name: "importingKey", deprecated: false
+  field :crypto_key_version, 3, type: :string, json_name: "cryptoKeyVersion", deprecated: false
+  field :wrapped_key, 4, type: :bytes, json_name: "wrappedKey", deprecated: false
+
+  field :algorithm, 5,
+    type: Google.Cloud.Kms.V1.CryptoKeyVersion.CryptoKeyVersionAlgorithm,
+    enum: true,
+    deprecated: false
+end
+
+defmodule Google.Cloud.Kms.V1.ExportTrustedKeyWrappedCryptoKeyVersionRequest do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.kms.v1.ExportTrustedKeyWrappedCryptoKeyVersionRequest",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :name, 1, type: :string, deprecated: false
+  field :wrapping_key, 2, type: :string, json_name: "wrappingKey", deprecated: false
+end
+
+defmodule Google.Cloud.Kms.V1.ExportTrustedKeyWrappedCryptoKeyVersionResponse do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.kms.v1.ExportTrustedKeyWrappedCryptoKeyVersionResponse",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :wrapped_key, 1, type: :bytes, json_name: "wrappedKey"
+  field :wrapped_key_crc32c, 2, type: Google.Protobuf.Int64Value, json_name: "wrappedKeyCrc32c"
 end
 
 defmodule Google.Cloud.Kms.V1.CreateImportJobRequest do
@@ -334,7 +393,7 @@ defmodule Google.Cloud.Kms.V1.CreateImportJobRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateImportJobRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -351,7 +410,7 @@ defmodule Google.Cloud.Kms.V1.UpdateCryptoKeyRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.UpdateCryptoKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :crypto_key, 1,
@@ -370,7 +429,7 @@ defmodule Google.Cloud.Kms.V1.UpdateCryptoKeyVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.UpdateCryptoKeyVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :crypto_key_version, 1,
@@ -389,7 +448,7 @@ defmodule Google.Cloud.Kms.V1.UpdateCryptoKeyPrimaryVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.UpdateCryptoKeyPrimaryVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -405,7 +464,7 @@ defmodule Google.Cloud.Kms.V1.DestroyCryptoKeyVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DestroyCryptoKeyVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -416,7 +475,7 @@ defmodule Google.Cloud.Kms.V1.RestoreCryptoKeyVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.RestoreCryptoKeyVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -427,7 +486,7 @@ defmodule Google.Cloud.Kms.V1.EncryptRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.EncryptRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -454,7 +513,7 @@ defmodule Google.Cloud.Kms.V1.DecryptRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DecryptRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -481,7 +540,7 @@ defmodule Google.Cloud.Kms.V1.RawEncryptRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.RawEncryptRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -518,7 +577,7 @@ defmodule Google.Cloud.Kms.V1.RawDecryptRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.RawDecryptRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -557,7 +616,7 @@ defmodule Google.Cloud.Kms.V1.AsymmetricSignRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.AsymmetricSignRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -581,7 +640,7 @@ defmodule Google.Cloud.Kms.V1.AsymmetricDecryptRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.AsymmetricDecryptRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -598,7 +657,7 @@ defmodule Google.Cloud.Kms.V1.MacSignRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.MacSignRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -615,7 +674,7 @@ defmodule Google.Cloud.Kms.V1.MacVerifyRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.MacVerifyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -639,7 +698,7 @@ defmodule Google.Cloud.Kms.V1.DecapsulateRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DecapsulateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -656,7 +715,7 @@ defmodule Google.Cloud.Kms.V1.GenerateRandomBytesRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GenerateRandomBytesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location, 1, type: :string
@@ -673,7 +732,7 @@ defmodule Google.Cloud.Kms.V1.EncryptResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.EncryptResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -696,7 +755,7 @@ defmodule Google.Cloud.Kms.V1.DecryptResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DecryptResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :plaintext, 1, type: :bytes
@@ -714,7 +773,7 @@ defmodule Google.Cloud.Kms.V1.RawEncryptResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.RawEncryptResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ciphertext, 1, type: :bytes
@@ -749,7 +808,7 @@ defmodule Google.Cloud.Kms.V1.RawDecryptResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.RawDecryptResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :plaintext, 1, type: :bytes
@@ -776,7 +835,7 @@ defmodule Google.Cloud.Kms.V1.AsymmetricSignResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.AsymmetricSignResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :signature, 1, type: :bytes
@@ -796,7 +855,7 @@ defmodule Google.Cloud.Kms.V1.AsymmetricDecryptResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.AsymmetricDecryptResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :plaintext, 1, type: :bytes
@@ -814,7 +873,7 @@ defmodule Google.Cloud.Kms.V1.MacSignResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.MacSignResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -833,7 +892,7 @@ defmodule Google.Cloud.Kms.V1.MacVerifyResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.MacVerifyResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -853,7 +912,7 @@ defmodule Google.Cloud.Kms.V1.DecapsulateResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DecapsulateResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -877,7 +936,7 @@ defmodule Google.Cloud.Kms.V1.GenerateRandomBytesResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GenerateRandomBytesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data, 1, type: :bytes
@@ -889,7 +948,7 @@ defmodule Google.Cloud.Kms.V1.Digest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.Digest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :digest, 0
@@ -905,7 +964,7 @@ defmodule Google.Cloud.Kms.V1.LocationMetadata do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.LocationMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :hsm_available, 1, type: :bool, json_name: "hsmAvailable"
@@ -918,7 +977,7 @@ defmodule Google.Cloud.Kms.V1.DeleteCryptoKeyMetadata do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DeleteCryptoKeyMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :retired_resource, 1, type: :string, json_name: "retiredResource", deprecated: false
@@ -929,7 +988,7 @@ defmodule Google.Cloud.Kms.V1.DeleteCryptoKeyVersionMetadata do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DeleteCryptoKeyVersionMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -938,7 +997,7 @@ defmodule Google.Cloud.Kms.V1.KeyManagementService.Service do
 
   use GRPC.Service,
     name: "google.cloud.kms.v1.KeyManagementService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListKeyRings,
       Google.Cloud.Kms.V1.ListKeyRingsRequest,
@@ -993,6 +1052,14 @@ defmodule Google.Cloud.Kms.V1.KeyManagementService.Service do
   rpc :ImportCryptoKeyVersion,
       Google.Cloud.Kms.V1.ImportCryptoKeyVersionRequest,
       Google.Cloud.Kms.V1.CryptoKeyVersion
+
+  rpc :ImportTrustedKeyWrappedCryptoKeyVersion,
+      Google.Cloud.Kms.V1.ImportTrustedKeyWrappedCryptoKeyVersionRequest,
+      Google.Cloud.Kms.V1.CryptoKeyVersion
+
+  rpc :ExportTrustedKeyWrappedCryptoKeyVersion,
+      Google.Cloud.Kms.V1.ExportTrustedKeyWrappedCryptoKeyVersionRequest,
+      Google.Cloud.Kms.V1.ExportTrustedKeyWrappedCryptoKeyVersionResponse
 
   rpc :CreateImportJob, Google.Cloud.Kms.V1.CreateImportJobRequest, Google.Cloud.Kms.V1.ImportJob
 

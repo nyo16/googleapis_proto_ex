@@ -5,7 +5,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TranslateQueryRequest.SqlTrans
     enum: true,
     full_name:
       "google.cloud.bigquery.migration.v2alpha.TranslateQueryRequest.SqlTranslationSourceDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SQL_TRANSLATION_SOURCE_DIALECT_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.SqlTranslationError.SqlTransla
     enum: true,
     full_name:
       "google.cloud.bigquery.migration.v2alpha.SqlTranslationError.SqlTranslationErrorType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SQL_TRANSLATION_ERROR_TYPE_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TranslateQueryRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.TranslateQueryRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -52,7 +52,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TranslateQueryResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.TranslateQueryResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :translation_job, 4, type: :string, json_name: "translationJob", deprecated: false
@@ -72,7 +72,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.SqlTranslationErrorDetail do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.SqlTranslationErrorDetail",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row, 1, type: :int64
@@ -85,7 +85,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.SqlTranslationError do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.SqlTranslationError",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :error_type, 1,
@@ -103,7 +103,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.SqlTranslationWarning do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.SqlTranslationWarning",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :warning_detail, 1,
@@ -116,7 +116,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.SqlTranslationService.Service 
 
   use GRPC.Service,
     name: "google.cloud.bigquery.migration.v2alpha.SqlTranslationService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :TranslateQuery,
       Google.Cloud.Bigquery.Migration.V2alpha.TranslateQueryRequest,

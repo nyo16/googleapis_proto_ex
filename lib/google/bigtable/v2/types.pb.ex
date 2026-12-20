@@ -3,7 +3,7 @@ defmodule Google.Bigtable.V2.Type.Bytes.Encoding.Raw do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Bytes.Encoding.Raw",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :escape_nulls, 1, type: :bool, json_name: "escapeNulls"
@@ -14,7 +14,7 @@ defmodule Google.Bigtable.V2.Type.Bytes.Encoding do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Bytes.Encoding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :encoding, 0
@@ -27,7 +27,7 @@ defmodule Google.Bigtable.V2.Type.Bytes do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Bytes",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :encoding, 1, type: Google.Bigtable.V2.Type.Bytes.Encoding
@@ -39,7 +39,7 @@ defmodule Google.Bigtable.V2.Type.String.Encoding.Utf8Raw do
   use Protobuf,
     deprecated: true,
     full_name: "google.bigtable.v2.Type.String.Encoding.Utf8Raw",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -48,7 +48,7 @@ defmodule Google.Bigtable.V2.Type.String.Encoding.Utf8Bytes do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.String.Encoding.Utf8Bytes",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :null_escape_char, 1, type: :string, json_name: "nullEscapeChar"
@@ -59,7 +59,7 @@ defmodule Google.Bigtable.V2.Type.String.Encoding do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.String.Encoding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :encoding, 0
@@ -81,7 +81,7 @@ defmodule Google.Bigtable.V2.Type.String do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.String",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :encoding, 1, type: Google.Bigtable.V2.Type.String.Encoding
@@ -92,7 +92,7 @@ defmodule Google.Bigtable.V2.Type.Int64.Encoding.BigEndianBytes do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Int64.Encoding.BigEndianBytes",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bytes_type, 1,
@@ -106,7 +106,7 @@ defmodule Google.Bigtable.V2.Type.Int64.Encoding.OrderedCodeBytes do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Int64.Encoding.OrderedCodeBytes",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -115,7 +115,7 @@ defmodule Google.Bigtable.V2.Type.Int64.Encoding do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Int64.Encoding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :encoding, 0
@@ -136,7 +136,7 @@ defmodule Google.Bigtable.V2.Type.Int64 do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Int64",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :encoding, 1, type: Google.Bigtable.V2.Type.Int64.Encoding
@@ -147,7 +147,7 @@ defmodule Google.Bigtable.V2.Type.Bool do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Bool",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -156,7 +156,7 @@ defmodule Google.Bigtable.V2.Type.Float32 do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Float32",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -165,7 +165,7 @@ defmodule Google.Bigtable.V2.Type.Float64 do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Float64",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -174,7 +174,7 @@ defmodule Google.Bigtable.V2.Type.Timestamp.Encoding do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Timestamp.Encoding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :encoding, 0
@@ -190,7 +190,7 @@ defmodule Google.Bigtable.V2.Type.Timestamp do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Timestamp",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :encoding, 1, type: Google.Bigtable.V2.Type.Timestamp.Encoding
@@ -201,7 +201,7 @@ defmodule Google.Bigtable.V2.Type.Date do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Date",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -210,7 +210,7 @@ defmodule Google.Bigtable.V2.Type.Struct.Field do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Struct.Field",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :field_name, 1, type: :string, json_name: "fieldName"
@@ -222,7 +222,7 @@ defmodule Google.Bigtable.V2.Type.Struct.Encoding.Singleton do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Struct.Encoding.Singleton",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -231,7 +231,7 @@ defmodule Google.Bigtable.V2.Type.Struct.Encoding.DelimitedBytes do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Struct.Encoding.DelimitedBytes",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :delimiter, 1, type: :bytes
@@ -242,7 +242,7 @@ defmodule Google.Bigtable.V2.Type.Struct.Encoding.OrderedCodeBytes do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Struct.Encoding.OrderedCodeBytes",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -251,7 +251,7 @@ defmodule Google.Bigtable.V2.Type.Struct.Encoding do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Struct.Encoding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :encoding, 0
@@ -274,7 +274,7 @@ defmodule Google.Bigtable.V2.Type.Struct do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Struct",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :fields, 1, repeated: true, type: Google.Bigtable.V2.Type.Struct.Field
@@ -286,7 +286,7 @@ defmodule Google.Bigtable.V2.Type.Proto do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Proto",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schema_bundle_id, 1, type: :string, json_name: "schemaBundleId"
@@ -298,7 +298,7 @@ defmodule Google.Bigtable.V2.Type.Enum do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Enum",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schema_bundle_id, 1, type: :string, json_name: "schemaBundleId"
@@ -310,7 +310,7 @@ defmodule Google.Bigtable.V2.Type.Array do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Array",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :element_type, 1, type: Google.Bigtable.V2.Type, json_name: "elementType"
@@ -321,7 +321,7 @@ defmodule Google.Bigtable.V2.Type.Map do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Map",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key_type, 1, type: Google.Bigtable.V2.Type, json_name: "keyType"
@@ -333,7 +333,7 @@ defmodule Google.Bigtable.V2.Type.Aggregate.Sum do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Aggregate.Sum",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -342,7 +342,7 @@ defmodule Google.Bigtable.V2.Type.Aggregate.Max do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Aggregate.Max",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -351,7 +351,7 @@ defmodule Google.Bigtable.V2.Type.Aggregate.Min do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Aggregate.Min",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -360,7 +360,7 @@ defmodule Google.Bigtable.V2.Type.Aggregate.HyperLogLogPlusPlusUniqueCount do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Aggregate.HyperLogLogPlusPlusUniqueCount",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -369,7 +369,7 @@ defmodule Google.Bigtable.V2.Type.Aggregate do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type.Aggregate",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :aggregator, 0
@@ -392,7 +392,7 @@ defmodule Google.Bigtable.V2.Type do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :kind, 0

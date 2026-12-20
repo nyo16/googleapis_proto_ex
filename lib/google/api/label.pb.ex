@@ -4,7 +4,7 @@ defmodule Google.Api.LabelDescriptor.ValueType do
   use Protobuf,
     enum: true,
     full_name: "google.api.LabelDescriptor.ValueType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STRING, 0
@@ -17,7 +17,7 @@ defmodule Google.Api.LabelDescriptor do
 
   use Protobuf,
     full_name: "google.api.LabelDescriptor",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string

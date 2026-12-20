@@ -4,7 +4,7 @@ defmodule Google.Logging.V2.TailLogEntriesResponse.SuppressionInfo.Reason do
   use Protobuf,
     enum: true,
     full_name: "google.logging.v2.TailLogEntriesResponse.SuppressionInfo.Reason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :REASON_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Logging.V2.DeleteLogRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.DeleteLogRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_name, 1, type: :string, json_name: "logName", deprecated: false
@@ -29,7 +29,7 @@ defmodule Google.Logging.V2.WriteLogEntriesRequest.LabelsEntry do
   use Protobuf,
     full_name: "google.logging.v2.WriteLogEntriesRequest.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -41,7 +41,7 @@ defmodule Google.Logging.V2.WriteLogEntriesRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.WriteLogEntriesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_name, 1, type: :string, json_name: "logName", deprecated: false
@@ -63,7 +63,7 @@ defmodule Google.Logging.V2.WriteLogEntriesResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.WriteLogEntriesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -73,7 +73,7 @@ defmodule Google.Logging.V2.WriteLogEntriesPartialErrors.LogEntryErrorsEntry do
   use Protobuf,
     full_name: "google.logging.v2.WriteLogEntriesPartialErrors.LogEntryErrorsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :int32
@@ -85,7 +85,7 @@ defmodule Google.Logging.V2.WriteLogEntriesPartialErrors do
 
   use Protobuf,
     full_name: "google.logging.v2.WriteLogEntriesPartialErrors",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_entry_errors, 1,
@@ -100,7 +100,7 @@ defmodule Google.Logging.V2.ListLogEntriesRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListLogEntriesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource_names, 8,
@@ -120,7 +120,7 @@ defmodule Google.Logging.V2.ListLogEntriesResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListLogEntriesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :entries, 1, repeated: true, type: Google.Logging.V2.LogEntry
@@ -132,7 +132,7 @@ defmodule Google.Logging.V2.ListMonitoredResourceDescriptorsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListMonitoredResourceDescriptorsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :page_size, 1, type: :int32, json_name: "pageSize", deprecated: false
@@ -144,7 +144,7 @@ defmodule Google.Logging.V2.ListMonitoredResourceDescriptorsResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListMonitoredResourceDescriptorsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource_descriptors, 1,
@@ -160,7 +160,7 @@ defmodule Google.Logging.V2.ListLogsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListLogsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -180,7 +180,7 @@ defmodule Google.Logging.V2.ListLogsResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListLogsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_names, 3, repeated: true, type: :string, json_name: "logNames"
@@ -192,7 +192,7 @@ defmodule Google.Logging.V2.TailLogEntriesRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.TailLogEntriesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource_names, 1,
@@ -214,7 +214,7 @@ defmodule Google.Logging.V2.TailLogEntriesResponse.SuppressionInfo do
 
   use Protobuf,
     full_name: "google.logging.v2.TailLogEntriesResponse.SuppressionInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :reason, 1,
@@ -229,7 +229,7 @@ defmodule Google.Logging.V2.TailLogEntriesResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.TailLogEntriesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :entries, 1, repeated: true, type: Google.Logging.V2.LogEntry
@@ -245,7 +245,7 @@ defmodule Google.Logging.V2.LoggingServiceV2.Service do
 
   use GRPC.Service,
     name: "google.logging.v2.LoggingServiceV2",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :DeleteLog, Google.Logging.V2.DeleteLogRequest, Google.Protobuf.Empty
 

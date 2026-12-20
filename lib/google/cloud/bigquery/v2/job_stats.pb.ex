@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.ReservationEdition do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ReservationEdition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :RESERVATION_EDITION_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.V2.ExplainQueryStage.ComputeMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ExplainQueryStage.ComputeMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :COMPUTE_MODE_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Cloud.Bigquery.V2.BiEngineReason.Code do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.BiEngineReason.Code",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CODE_UNSPECIFIED, 0
@@ -51,7 +51,7 @@ defmodule Google.Cloud.Bigquery.V2.BiEngineStatistics.BiEngineMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.BiEngineStatistics.BiEngineMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ACCELERATION_MODE_UNSPECIFIED, 0
@@ -66,7 +66,7 @@ defmodule Google.Cloud.Bigquery.V2.BiEngineStatistics.BiEngineAccelerationMode d
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.BiEngineStatistics.BiEngineAccelerationMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :BI_ENGINE_ACCELERATION_MODE_UNSPECIFIED, 0
@@ -82,7 +82,7 @@ defmodule Google.Cloud.Bigquery.V2.IndexUnusedReason.Code do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.IndexUnusedReason.Code",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CODE_UNSPECIFIED, 0
@@ -115,7 +115,7 @@ defmodule Google.Cloud.Bigquery.V2.StoredColumnsUsage.StoredColumnsUnusedReason.
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.StoredColumnsUsage.StoredColumnsUnusedReason.Code",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CODE_UNSPECIFIED, 0
@@ -133,7 +133,7 @@ defmodule Google.Cloud.Bigquery.V2.SearchStatistics.IndexUsageMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.SearchStatistics.IndexUsageMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :INDEX_USAGE_MODE_UNSPECIFIED, 0
@@ -148,7 +148,7 @@ defmodule Google.Cloud.Bigquery.V2.VectorSearchStatistics.IndexUsageMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.VectorSearchStatistics.IndexUsageMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :INDEX_USAGE_MODE_UNSPECIFIED, 0
@@ -163,12 +163,27 @@ defmodule Google.Cloud.Bigquery.V2.IncrementalResultStats.DisabledReason do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.IncrementalResultStats.DisabledReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DISABLED_REASON_UNSPECIFIED, 0
   field :OTHER, 1
   field :UNSUPPORTED_OPERATOR, 2
+end
+
+defmodule Google.Cloud.Bigquery.V2.ObjectStorageStats.CloudProvider do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.cloud.bigquery.v2.ObjectStorageStats.CloudProvider",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :CLOUD_PROVIDER_UNSPECIFIED, 0
+  field :GCP, 1
+  field :AWS, 2
+  field :AZURE, 3
 end
 
 defmodule Google.Cloud.Bigquery.V2.MlStatistics.TrainingType do
@@ -177,7 +192,7 @@ defmodule Google.Cloud.Bigquery.V2.MlStatistics.TrainingType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.MlStatistics.TrainingType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TRAINING_TYPE_UNSPECIFIED, 0
@@ -191,7 +206,7 @@ defmodule Google.Cloud.Bigquery.V2.ScriptStatistics.EvaluationKind do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ScriptStatistics.EvaluationKind",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :EVALUATION_KIND_UNSPECIFIED, 0
@@ -205,7 +220,7 @@ defmodule Google.Cloud.Bigquery.V2.DmlStats.DmlMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.DmlStats.DmlMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DML_MODE_UNSPECIFIED, 0
@@ -219,7 +234,7 @@ defmodule Google.Cloud.Bigquery.V2.DmlStats.FineGrainedDmlUnusedReason do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.DmlStats.FineGrainedDmlUnusedReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :FINE_GRAINED_DML_UNUSED_REASON_UNSPECIFIED, 0
@@ -234,7 +249,7 @@ defmodule Google.Cloud.Bigquery.V2.MaterializedView.RejectedReason do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.MaterializedView.RejectedReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :REJECTED_REASON_UNSPECIFIED, 0
@@ -257,7 +272,7 @@ defmodule Google.Cloud.Bigquery.V2.TableMetadataCacheUsage.UnusedReason do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.TableMetadataCacheUsage.UnusedReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :UNUSED_REASON_UNSPECIFIED, 0
@@ -271,7 +286,7 @@ defmodule Google.Cloud.Bigquery.V2.ExplainQueryStep do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ExplainQueryStep",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string
@@ -283,7 +298,7 @@ defmodule Google.Cloud.Bigquery.V2.ExplainQueryStage do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ExplainQueryStage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -340,7 +355,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryTimelineSample do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryTimelineSample",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :elapsed_ms, 1, type: Google.Protobuf.Int64Value, json_name: "elapsedMs"
@@ -363,7 +378,7 @@ defmodule Google.Cloud.Bigquery.V2.ExternalServiceCost do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ExternalServiceCost",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :external_service, 1, type: :string, json_name: "externalService"
@@ -379,7 +394,7 @@ defmodule Google.Cloud.Bigquery.V2.ExportDataStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ExportDataStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :file_count, 1, type: Google.Protobuf.Int64Value, json_name: "fileCount"
@@ -391,7 +406,7 @@ defmodule Google.Cloud.Bigquery.V2.BiEngineReason do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.BiEngineReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :code, 1,
@@ -407,7 +422,7 @@ defmodule Google.Cloud.Bigquery.V2.BiEngineStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.BiEngineStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bi_engine_mode, 1,
@@ -433,7 +448,7 @@ defmodule Google.Cloud.Bigquery.V2.IndexUnusedReason do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.IndexUnusedReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :code, 1,
@@ -456,7 +471,7 @@ defmodule Google.Cloud.Bigquery.V2.IndexPruningStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.IndexPruningStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :base_table, 1,
@@ -482,7 +497,7 @@ defmodule Google.Cloud.Bigquery.V2.StoredColumnsUsage.StoredColumnsUnusedReason 
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.StoredColumnsUsage.StoredColumnsUnusedReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :code, 1,
@@ -499,7 +514,7 @@ defmodule Google.Cloud.Bigquery.V2.StoredColumnsUsage do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.StoredColumnsUsage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :is_query_accelerated, 1,
@@ -523,7 +538,7 @@ defmodule Google.Cloud.Bigquery.V2.SearchStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SearchStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :index_usage_mode, 1,
@@ -547,7 +562,7 @@ defmodule Google.Cloud.Bigquery.V2.VectorSearchStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.VectorSearchStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :index_usage_mode, 1,
@@ -571,7 +586,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :optimization_details, 2,
@@ -585,7 +600,7 @@ defmodule Google.Cloud.Bigquery.V2.LoadQueryStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.LoadQueryStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :input_files, 1,
@@ -619,7 +634,7 @@ defmodule Google.Cloud.Bigquery.V2.IncrementalResultStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.IncrementalResultStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :disabled_reason, 1,
@@ -665,7 +680,7 @@ defmodule Google.Cloud.Bigquery.V2.JobStatistics2 do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobStatistics2",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query_plan, 1,
@@ -885,6 +900,34 @@ defmodule Google.Cloud.Bigquery.V2.JobStatistics2 do
     type: Google.Cloud.Bigquery.V2.GenAiStats,
     json_name: "genAiStats",
     deprecated: false
+
+  field :object_storage_stats, 58,
+    repeated: true,
+    type: Google.Cloud.Bigquery.V2.ObjectStorageStats,
+    json_name: "objectStorageStats",
+    deprecated: false
+end
+
+defmodule Google.Cloud.Bigquery.V2.ObjectStorageStats do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.bigquery.v2.ObjectStorageStats",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :cloud_provider, 1,
+    proto3_optional: true,
+    type: Google.Cloud.Bigquery.V2.ObjectStorageStats.CloudProvider,
+    json_name: "cloudProvider",
+    enum: true
+
+  field :object_storage_bytes_read, 2,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "objectStorageBytesRead"
+
+  field :cache_bytes_read, 3, proto3_optional: true, type: :int64, json_name: "cacheBytesRead"
 end
 
 defmodule Google.Cloud.Bigquery.V2.JobStatistics3 do
@@ -892,7 +935,7 @@ defmodule Google.Cloud.Bigquery.V2.JobStatistics3 do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobStatistics3",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :input_files, 1,
@@ -931,7 +974,7 @@ defmodule Google.Cloud.Bigquery.V2.JobStatistics4 do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobStatistics4",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :destination_uri_file_counts, 1,
@@ -956,7 +999,7 @@ defmodule Google.Cloud.Bigquery.V2.CopyJobStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.CopyJobStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :copied_rows, 1,
@@ -968,6 +1011,11 @@ defmodule Google.Cloud.Bigquery.V2.CopyJobStatistics do
     type: Google.Protobuf.Int64Value,
     json_name: "copiedLogicalBytes",
     deprecated: false
+
+  field :remote_destination_region, 3,
+    type: :string,
+    json_name: "remoteDestinationRegion",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.V2.MlStatistics do
@@ -975,7 +1023,7 @@ defmodule Google.Cloud.Bigquery.V2.MlStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.MlStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :max_iterations, 1, type: :int64, json_name: "maxIterations", deprecated: false
@@ -1009,7 +1057,7 @@ defmodule Google.Cloud.Bigquery.V2.ScriptStatistics.ScriptStackFrame do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ScriptStatistics.ScriptStackFrame",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_line, 1, type: :int32, json_name: "startLine", deprecated: false
@@ -1025,7 +1073,7 @@ defmodule Google.Cloud.Bigquery.V2.ScriptStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ScriptStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :evaluation_kind, 1,
@@ -1044,7 +1092,7 @@ defmodule Google.Cloud.Bigquery.V2.RowLevelSecurityStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.RowLevelSecurityStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_level_security_applied, 1, type: :bool, json_name: "rowLevelSecurityApplied"
@@ -1055,7 +1103,7 @@ defmodule Google.Cloud.Bigquery.V2.DataMaskingStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DataMaskingStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_masking_applied, 1, type: :bool, json_name: "dataMaskingApplied"
@@ -1066,7 +1114,7 @@ defmodule Google.Cloud.Bigquery.V2.JobStatistics.TransactionInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobStatistics.TransactionInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :transaction_id, 1, type: :string, json_name: "transactionId", deprecated: false
@@ -1077,7 +1125,7 @@ defmodule Google.Cloud.Bigquery.V2.JobStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :creation_time, 1, type: :int64, json_name: "creationTime", deprecated: false
@@ -1154,6 +1202,17 @@ defmodule Google.Cloud.Bigquery.V2.JobStatistics do
     type: :string,
     json_name: "reservationGroupPath",
     deprecated: false
+
+  field :global_query_remote_regions, 27,
+    repeated: true,
+    type: :string,
+    json_name: "globalQueryRemoteRegions",
+    deprecated: false
+
+  field :parent_global_query_job, 28,
+    type: Google.Cloud.Bigquery.V2.JobReference,
+    json_name: "parentGlobalQueryJob",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.V2.DmlStats do
@@ -1161,7 +1220,7 @@ defmodule Google.Cloud.Bigquery.V2.DmlStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DmlStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :inserted_row_count, 1,
@@ -1197,7 +1256,7 @@ defmodule Google.Cloud.Bigquery.V2.PerformanceInsights do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PerformanceInsights",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :avg_previous_execution_ms, 1,
@@ -1229,7 +1288,7 @@ defmodule Google.Cloud.Bigquery.V2.StagePerformanceChangeInsight do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.StagePerformanceChangeInsight",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :stage_id, 1, type: :int64, json_name: "stageId", deprecated: false
@@ -1246,7 +1305,7 @@ defmodule Google.Cloud.Bigquery.V2.InputDataChange do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.InputDataChange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :records_read_diff_percentage, 1,
@@ -1260,7 +1319,7 @@ defmodule Google.Cloud.Bigquery.V2.StagePerformanceStandaloneInsight do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.StagePerformanceStandaloneInsight",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :stage_id, 1, type: :int64, json_name: "stageId", deprecated: false
@@ -1301,7 +1360,7 @@ defmodule Google.Cloud.Bigquery.V2.HighCardinalityJoin do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.HighCardinalityJoin",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :left_rows, 1, type: :int64, json_name: "leftRows", deprecated: false
@@ -1315,10 +1374,13 @@ defmodule Google.Cloud.Bigquery.V2.PartitionSkew.SkewSource do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PartitionSkew.SkewSource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :stage_id, 1, type: :int64, json_name: "stageId", deprecated: false
+  field :output_bytes_median, 2, type: :int64, json_name: "outputBytesMedian", deprecated: false
+  field :output_bytes_p95, 3, type: :int64, json_name: "outputBytesP95", deprecated: false
+  field :output_bytes_max, 4, type: :int64, json_name: "outputBytesMax", deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.V2.PartitionSkew do
@@ -1326,7 +1388,7 @@ defmodule Google.Cloud.Bigquery.V2.PartitionSkew do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PartitionSkew",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :skew_sources, 1,
@@ -1341,7 +1403,7 @@ defmodule Google.Cloud.Bigquery.V2.TableChangeInsight do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableChangeInsight",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_reference, 1,
@@ -1367,7 +1429,7 @@ defmodule Google.Cloud.Bigquery.V2.MetadataCacheStalenessInsight do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.MetadataCacheStalenessInsight",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :avg_previous_staleness_ms, 1,
@@ -1386,7 +1448,7 @@ defmodule Google.Cloud.Bigquery.V2.SparkStatistics.LoggingInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SparkStatistics.LoggingInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource_type, 1, type: :string, json_name: "resourceType", deprecated: false
@@ -1399,7 +1461,7 @@ defmodule Google.Cloud.Bigquery.V2.SparkStatistics.EndpointsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SparkStatistics.EndpointsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -1411,7 +1473,7 @@ defmodule Google.Cloud.Bigquery.V2.SparkStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SparkStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :spark_job_id, 1,
@@ -1456,7 +1518,7 @@ defmodule Google.Cloud.Bigquery.V2.MaterializedViewStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.MaterializedViewStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :materialized_view, 1,
@@ -1470,7 +1532,7 @@ defmodule Google.Cloud.Bigquery.V2.MaterializedView do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.MaterializedView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_reference, 1,
@@ -1497,7 +1559,7 @@ defmodule Google.Cloud.Bigquery.V2.PruningStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PruningStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :post_cmeta_pruning_partition_count, 1,
@@ -1521,7 +1583,7 @@ defmodule Google.Cloud.Bigquery.V2.TableMetadataCacheUsage do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableMetadataCacheUsage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_reference, 1,
@@ -1550,7 +1612,7 @@ defmodule Google.Cloud.Bigquery.V2.MetadataCacheStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.MetadataCacheStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_metadata_cache_usage, 1,

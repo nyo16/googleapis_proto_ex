@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.StorageError.StorageErrorCode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1beta2.StorageError.StorageErrorCode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STORAGE_ERROR_CODE_UNSPECIFIED, 0
@@ -21,7 +21,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.CreateReadSessionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.CreateReadSessionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -39,7 +39,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ReadRowsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ReadRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :read_stream, 1, type: :string, json_name: "readStream", deprecated: false
@@ -51,7 +51,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ThrottleState do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ThrottleState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :throttle_percent, 1, type: :int32, json_name: "throttlePercent"
@@ -62,7 +62,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.StreamStats.Progress do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.StreamStats.Progress",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :at_response_start, 1, type: :double, json_name: "atResponseStart"
@@ -74,7 +74,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.StreamStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.StreamStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :progress, 2, type: Google.Cloud.Bigquery.Storage.V1beta2.StreamStats.Progress
@@ -85,7 +85,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ReadRowsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ReadRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rows, 0
@@ -127,7 +127,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.SplitReadStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.SplitReadStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -139,7 +139,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.SplitReadStreamResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.SplitReadStreamResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :primary_stream, 1,
@@ -156,7 +156,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.CreateWriteStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.CreateWriteStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -172,7 +172,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.AppendRowsRequest.ProtoData do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.AppendRowsRequest.ProtoData",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :writer_schema, 1,
@@ -187,7 +187,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.AppendRowsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.AppendRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rows, 0
@@ -208,7 +208,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.AppendRowsResponse.AppendResult 
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.AppendRowsResponse.AppendResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :offset, 1, type: Google.Protobuf.Int64Value
@@ -219,7 +219,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.AppendRowsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.AppendRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :response, 0
@@ -241,7 +241,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.GetWriteStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.GetWriteStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -252,7 +252,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.BatchCommitWriteStreamsRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.BatchCommitWriteStreamsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -269,7 +269,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.BatchCommitWriteStreamsResponse 
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.BatchCommitWriteStreamsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :commit_time, 1, type: Google.Protobuf.Timestamp, json_name: "commitTime"
@@ -285,7 +285,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.FinalizeWriteStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.FinalizeWriteStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -296,7 +296,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.FinalizeWriteStreamResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.FinalizeWriteStreamResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_count, 1, type: :int64, json_name: "rowCount"
@@ -307,7 +307,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.FlushRowsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.FlushRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :write_stream, 1, type: :string, json_name: "writeStream", deprecated: false
@@ -319,7 +319,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.FlushRowsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.FlushRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :offset, 1, type: :int64
@@ -330,7 +330,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.StorageError do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.StorageError",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :code, 1,
@@ -346,7 +346,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.BigQueryRead.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.storage.v1beta2.BigQueryRead",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateReadSession,
       Google.Cloud.Bigquery.Storage.V1beta2.CreateReadSessionRequest,
@@ -372,7 +372,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.BigQueryWrite.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.storage.v1beta2.BigQueryWrite",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateWriteStream,
       Google.Cloud.Bigquery.Storage.V1beta2.CreateWriteStreamRequest,

@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TranslationReportRecord.Severity do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2.TranslationReportRecord.Severity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SEVERITY_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TranslationReportRecord do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.TranslationReportRecord",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :severity, 1,

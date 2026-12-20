@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.CreateMigrationWorkflowRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.CreateMigrationWorkflowRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.GetMigrationWorkflowRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.GetMigrationWorkflowRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ListMigrationWorkflowsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ListMigrationWorkflowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -45,7 +45,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ListMigrationWorkflowsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ListMigrationWorkflowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :migration_workflows, 1,
@@ -61,7 +61,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.DeleteMigrationWorkflowRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.DeleteMigrationWorkflowRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -72,7 +72,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.StartMigrationWorkflowRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.StartMigrationWorkflowRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -83,7 +83,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.GetMigrationSubtaskRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.GetMigrationSubtaskRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -95,7 +95,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ListMigrationSubtasksRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ListMigrationSubtasksRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -110,7 +110,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ListMigrationSubtasksResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ListMigrationSubtasksResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :migration_subtasks, 1,
@@ -126,7 +126,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.MigrationService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.migration.v2.MigrationService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateMigrationWorkflow,
       Google.Cloud.Bigquery.Migration.V2.CreateMigrationWorkflowRequest,

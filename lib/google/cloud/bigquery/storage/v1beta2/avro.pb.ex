@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.AvroSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.AvroSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schema, 1, type: :string
@@ -14,7 +14,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.AvroRows do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.AvroRows",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :serialized_binary_rows, 1, type: :bytes, json_name: "serializedBinaryRows"

@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TeradataDialect.Mode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2.TeradataDialect.Mode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.NameMappingKey.Type do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2.NameMappingKey.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -36,7 +36,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TranslationConfigDetails do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.TranslationConfigDetails",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source_location, 0
@@ -71,7 +71,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.Dialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.Dialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :dialect_value, 0
@@ -167,7 +167,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.BigQueryDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.BigQueryDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -176,7 +176,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.HiveQLDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.HiveQLDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -185,7 +185,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.RedshiftDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.RedshiftDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -194,7 +194,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TeradataDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.TeradataDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mode, 1, type: Google.Cloud.Bigquery.Migration.V2.TeradataDialect.Mode, enum: true
@@ -205,7 +205,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.OracleDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.OracleDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -214,7 +214,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SparkSQLDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SparkSQLDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -223,7 +223,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SnowflakeDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SnowflakeDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -232,7 +232,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.NetezzaDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.NetezzaDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -241,7 +241,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.AzureSynapseDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.AzureSynapseDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -250,7 +250,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.VerticaDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.VerticaDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -259,7 +259,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SQLServerDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SQLServerDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -268,7 +268,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.PostgresqlDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.PostgresqlDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -277,7 +277,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.PrestoDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.PrestoDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -286,7 +286,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.MySQLDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.MySQLDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -295,7 +295,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.DB2Dialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.DB2Dialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -304,7 +304,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SQLiteDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SQLiteDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -313,7 +313,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.GreenplumDialect do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.GreenplumDialect",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -322,7 +322,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ObjectNameMappingList do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ObjectNameMappingList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name_map, 1,
@@ -336,7 +336,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ObjectNameMapping do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ObjectNameMapping",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source, 1, type: Google.Cloud.Bigquery.Migration.V2.NameMappingKey
@@ -348,7 +348,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.NameMappingKey do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.NameMappingKey",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 1, type: Google.Cloud.Bigquery.Migration.V2.NameMappingKey.Type, enum: true
@@ -363,7 +363,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.NameMappingValue do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.NameMappingValue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :database, 1, type: :string
@@ -377,7 +377,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SourceEnv do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SourceEnv",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :default_database, 1, type: :string, json_name: "defaultDatabase"

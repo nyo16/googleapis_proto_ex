@@ -3,7 +3,7 @@ defmodule Google.Datastore.V1.PartitionId do
 
   use Protobuf,
     full_name: "google.datastore.v1.PartitionId",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 2, type: :string, json_name: "projectId"
@@ -16,7 +16,7 @@ defmodule Google.Datastore.V1.Key.PathElement do
 
   use Protobuf,
     full_name: "google.datastore.v1.Key.PathElement",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :id_type, 0
@@ -31,7 +31,7 @@ defmodule Google.Datastore.V1.Key do
 
   use Protobuf,
     full_name: "google.datastore.v1.Key",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :partition_id, 1, type: Google.Datastore.V1.PartitionId, json_name: "partitionId"
@@ -43,7 +43,7 @@ defmodule Google.Datastore.V1.ArrayValue do
 
   use Protobuf,
     full_name: "google.datastore.v1.ArrayValue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :values, 1, repeated: true, type: Google.Datastore.V1.Value
@@ -54,7 +54,7 @@ defmodule Google.Datastore.V1.Value do
 
   use Protobuf,
     full_name: "google.datastore.v1.Value",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :value_type, 0
@@ -90,7 +90,7 @@ defmodule Google.Datastore.V1.Entity.PropertiesEntry do
   use Protobuf,
     full_name: "google.datastore.v1.Entity.PropertiesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -102,7 +102,7 @@ defmodule Google.Datastore.V1.Entity do
 
   use Protobuf,
     full_name: "google.datastore.v1.Entity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: Google.Datastore.V1.Key

@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Model do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.Model",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

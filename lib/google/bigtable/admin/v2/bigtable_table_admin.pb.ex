@@ -3,7 +3,7 @@ defmodule Google.Bigtable.Admin.V2.RestoreTableRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.RestoreTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source, 0
@@ -11,6 +11,12 @@ defmodule Google.Bigtable.Admin.V2.RestoreTableRequest do
   field :parent, 1, type: :string, deprecated: false
   field :table_id, 2, type: :string, json_name: "tableId", deprecated: false
   field :backup, 3, type: :string, oneof: 0, deprecated: false
+  field :table, 5, type: Google.Bigtable.Admin.V2.Table, deprecated: false
+
+  field :update_mask, 6,
+    type: Google.Protobuf.FieldMask,
+    json_name: "updateMask",
+    deprecated: false
 end
 
 defmodule Google.Bigtable.Admin.V2.RestoreTableMetadata do
@@ -18,7 +24,7 @@ defmodule Google.Bigtable.Admin.V2.RestoreTableMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.RestoreTableMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source_info, 0
@@ -44,7 +50,7 @@ defmodule Google.Bigtable.Admin.V2.OptimizeRestoredTableMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.OptimizeRestoredTableMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -56,7 +62,7 @@ defmodule Google.Bigtable.Admin.V2.CreateTableRequest.Split do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateTableRequest.Split",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :bytes
@@ -67,7 +73,7 @@ defmodule Google.Bigtable.Admin.V2.CreateTableRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -85,7 +91,7 @@ defmodule Google.Bigtable.Admin.V2.CreateTableFromSnapshotRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateTableFromSnapshotRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -98,7 +104,7 @@ defmodule Google.Bigtable.Admin.V2.DropRowRangeRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.DropRowRangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :target, 0
@@ -113,7 +119,7 @@ defmodule Google.Bigtable.Admin.V2.ListTablesRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListTablesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -127,7 +133,7 @@ defmodule Google.Bigtable.Admin.V2.ListTablesResponse do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListTablesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tables, 1, repeated: true, type: Google.Bigtable.Admin.V2.Table
@@ -139,7 +145,7 @@ defmodule Google.Bigtable.Admin.V2.GetTableRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GetTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -151,7 +157,7 @@ defmodule Google.Bigtable.Admin.V2.UpdateTableRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UpdateTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table, 1, type: Google.Bigtable.Admin.V2.Table, deprecated: false
@@ -169,7 +175,7 @@ defmodule Google.Bigtable.Admin.V2.UpdateTableMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UpdateTableMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -182,7 +188,7 @@ defmodule Google.Bigtable.Admin.V2.DeleteTableRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.DeleteTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -193,7 +199,7 @@ defmodule Google.Bigtable.Admin.V2.UndeleteTableRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UndeleteTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -204,7 +210,7 @@ defmodule Google.Bigtable.Admin.V2.UndeleteTableMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UndeleteTableMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -217,7 +223,7 @@ defmodule Google.Bigtable.Admin.V2.ModifyColumnFamiliesRequest.Modification do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ModifyColumnFamiliesRequest.Modification",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :mod, 0
@@ -238,7 +244,7 @@ defmodule Google.Bigtable.Admin.V2.ModifyColumnFamiliesRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ModifyColumnFamiliesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -256,7 +262,7 @@ defmodule Google.Bigtable.Admin.V2.GenerateConsistencyTokenRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GenerateConsistencyTokenRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -267,7 +273,7 @@ defmodule Google.Bigtable.Admin.V2.GenerateConsistencyTokenResponse do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GenerateConsistencyTokenResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :consistency_token, 1, type: :string, json_name: "consistencyToken"
@@ -278,7 +284,7 @@ defmodule Google.Bigtable.Admin.V2.CheckConsistencyRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CheckConsistencyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :mode, 0
@@ -302,7 +308,7 @@ defmodule Google.Bigtable.Admin.V2.StandardReadRemoteWrites do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.StandardReadRemoteWrites",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -311,7 +317,7 @@ defmodule Google.Bigtable.Admin.V2.DataBoostReadLocalWrites do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.DataBoostReadLocalWrites",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -320,7 +326,7 @@ defmodule Google.Bigtable.Admin.V2.CheckConsistencyResponse do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CheckConsistencyResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :consistent, 1, type: :bool
@@ -331,7 +337,7 @@ defmodule Google.Bigtable.Admin.V2.SnapshotTableRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.SnapshotTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -346,7 +352,7 @@ defmodule Google.Bigtable.Admin.V2.GetSnapshotRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GetSnapshotRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -357,7 +363,7 @@ defmodule Google.Bigtable.Admin.V2.ListSnapshotsRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListSnapshotsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -370,7 +376,7 @@ defmodule Google.Bigtable.Admin.V2.ListSnapshotsResponse do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListSnapshotsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshots, 1, repeated: true, type: Google.Bigtable.Admin.V2.Snapshot
@@ -382,7 +388,7 @@ defmodule Google.Bigtable.Admin.V2.DeleteSnapshotRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.DeleteSnapshotRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -393,7 +399,7 @@ defmodule Google.Bigtable.Admin.V2.SnapshotTableMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.SnapshotTableMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :original_request, 1,
@@ -409,7 +415,7 @@ defmodule Google.Bigtable.Admin.V2.CreateTableFromSnapshotMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateTableFromSnapshotMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :original_request, 1,
@@ -425,7 +431,7 @@ defmodule Google.Bigtable.Admin.V2.CreateBackupRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateBackupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -438,7 +444,7 @@ defmodule Google.Bigtable.Admin.V2.CreateBackupMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateBackupMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -452,7 +458,7 @@ defmodule Google.Bigtable.Admin.V2.UpdateBackupRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UpdateBackupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :backup, 1, type: Google.Bigtable.Admin.V2.Backup, deprecated: false
@@ -468,7 +474,7 @@ defmodule Google.Bigtable.Admin.V2.GetBackupRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GetBackupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -479,7 +485,7 @@ defmodule Google.Bigtable.Admin.V2.DeleteBackupRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.DeleteBackupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -490,7 +496,7 @@ defmodule Google.Bigtable.Admin.V2.ListBackupsRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListBackupsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -505,7 +511,7 @@ defmodule Google.Bigtable.Admin.V2.ListBackupsResponse do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListBackupsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :backups, 1, repeated: true, type: Google.Bigtable.Admin.V2.Backup
@@ -517,7 +523,7 @@ defmodule Google.Bigtable.Admin.V2.CopyBackupRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CopyBackupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -535,7 +541,7 @@ defmodule Google.Bigtable.Admin.V2.CopyBackupMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CopyBackupMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -552,7 +558,7 @@ defmodule Google.Bigtable.Admin.V2.CreateAuthorizedViewRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateAuthorizedViewRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -569,7 +575,7 @@ defmodule Google.Bigtable.Admin.V2.CreateAuthorizedViewMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateAuthorizedViewMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :original_request, 1,
@@ -585,7 +591,7 @@ defmodule Google.Bigtable.Admin.V2.ListAuthorizedViewsRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListAuthorizedViewsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -603,7 +609,7 @@ defmodule Google.Bigtable.Admin.V2.ListAuthorizedViewsResponse do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListAuthorizedViewsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :authorized_views, 1,
@@ -619,7 +625,7 @@ defmodule Google.Bigtable.Admin.V2.GetAuthorizedViewRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GetAuthorizedViewRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -635,7 +641,7 @@ defmodule Google.Bigtable.Admin.V2.UpdateAuthorizedViewRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UpdateAuthorizedViewRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :authorized_view, 1,
@@ -656,7 +662,7 @@ defmodule Google.Bigtable.Admin.V2.UpdateAuthorizedViewMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UpdateAuthorizedViewMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :original_request, 1,
@@ -672,7 +678,7 @@ defmodule Google.Bigtable.Admin.V2.DeleteAuthorizedViewRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.DeleteAuthorizedViewRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -684,7 +690,7 @@ defmodule Google.Bigtable.Admin.V2.CreateSchemaBundleRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateSchemaBundleRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -701,7 +707,7 @@ defmodule Google.Bigtable.Admin.V2.CreateSchemaBundleMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.CreateSchemaBundleMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -714,7 +720,7 @@ defmodule Google.Bigtable.Admin.V2.UpdateSchemaBundleRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UpdateSchemaBundleRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schema_bundle, 1,
@@ -735,7 +741,7 @@ defmodule Google.Bigtable.Admin.V2.UpdateSchemaBundleMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.UpdateSchemaBundleMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -748,7 +754,7 @@ defmodule Google.Bigtable.Admin.V2.GetSchemaBundleRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.GetSchemaBundleRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -759,7 +765,7 @@ defmodule Google.Bigtable.Admin.V2.ListSchemaBundlesRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListSchemaBundlesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -772,7 +778,7 @@ defmodule Google.Bigtable.Admin.V2.ListSchemaBundlesResponse do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.ListSchemaBundlesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schema_bundles, 1,
@@ -788,7 +794,7 @@ defmodule Google.Bigtable.Admin.V2.DeleteSchemaBundleRequest do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.DeleteSchemaBundleRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -800,7 +806,7 @@ defmodule Google.Bigtable.Admin.V2.BigtableTableAdmin.Service do
 
   use GRPC.Service,
     name: "google.bigtable.admin.v2.BigtableTableAdmin",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateTable, Google.Bigtable.Admin.V2.CreateTableRequest, Google.Bigtable.Admin.V2.Table
 

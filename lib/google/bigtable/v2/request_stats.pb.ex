@@ -3,7 +3,7 @@ defmodule Google.Bigtable.V2.ReadIterationStats do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadIterationStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :rows_seen_count, 1, type: :int64, json_name: "rowsSeenCount"
@@ -17,7 +17,7 @@ defmodule Google.Bigtable.V2.RequestLatencyStats do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RequestLatencyStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :frontend_server_latency, 1,
@@ -30,7 +30,7 @@ defmodule Google.Bigtable.V2.FullReadStatsView do
 
   use Protobuf,
     full_name: "google.bigtable.v2.FullReadStatsView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :read_iteration_stats, 1,
@@ -47,7 +47,7 @@ defmodule Google.Bigtable.V2.RequestStats do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RequestStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :stats_view, 0

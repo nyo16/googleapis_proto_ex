@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.TableFieldSchema.Type do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.TableFieldSchema.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.TableFieldSchema.Mode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.TableFieldSchema.Mode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODE_UNSPECIFIED, 0
@@ -46,7 +46,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.TableSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.TableSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :fields, 1, repeated: true, type: Google.Cloud.Bigquery.Storage.V1.TableFieldSchema
@@ -57,7 +57,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.TableFieldSchema.FieldElementType do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.TableFieldSchema.FieldElementType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 1,
@@ -71,7 +71,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.TableFieldSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.TableFieldSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

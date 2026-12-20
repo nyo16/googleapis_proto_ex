@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Edition do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.reservation.v1.Edition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :EDITION_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.FailoverMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.reservation.v1.FailoverMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :FAILOVER_MODE_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Reservation.ScalingMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.reservation.v1.Reservation.ScalingMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SCALING_MODE_UNSPECIFIED, 0
@@ -48,7 +48,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.CapacityCommitment.CommitmentPlan
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.reservation.v1.CapacityCommitment.CommitmentPlan",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :COMMITMENT_PLAN_UNSPECIFIED, 0
@@ -69,7 +69,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.CapacityCommitment.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.reservation.v1.CapacityCommitment.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -84,7 +84,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Assignment.JobType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.reservation.v1.Assignment.JobType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :JOB_TYPE_UNSPECIFIED, 0
@@ -96,6 +96,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Assignment.JobType do
   field :BACKGROUND_CHANGE_DATA_CAPTURE, 7
   field :BACKGROUND_COLUMN_METADATA_INDEX, 8
   field :BACKGROUND_SEARCH_INDEX_REFRESH, 9
+  field :AUTOMATIC_MATERIALIZED_VIEW_REFRESH, 10
 end
 
 defmodule Google.Cloud.Bigquery.Reservation.V1.Assignment.State do
@@ -104,7 +105,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Assignment.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.reservation.v1.Assignment.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -117,7 +118,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Reservation.Autoscale do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.Reservation.Autoscale",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :current_slots, 1, type: :int64, json_name: "currentSlots", deprecated: false
@@ -129,7 +130,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Reservation.ReplicationStatus do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.Reservation.ReplicationStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :error, 1, type: Google.Rpc.Status, deprecated: false
@@ -156,7 +157,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Reservation.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.Reservation.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -168,7 +169,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Reservation do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.Reservation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -238,6 +239,12 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Reservation do
     type: Google.Cloud.Bigquery.Reservation.V1.SchedulingPolicy,
     json_name: "schedulingPolicy",
     deprecated: false
+
+  field :reservation_group_path, 28,
+    repeated: true,
+    type: :string,
+    json_name: "reservationGroupPath",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.Reservation.V1.SchedulingPolicy do
@@ -245,7 +252,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.SchedulingPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.SchedulingPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :concurrency, 1, proto3_optional: true, type: :int64, deprecated: false
@@ -262,10 +269,21 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ReservationGroup do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ReservationGroup",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
+  field :parent_group, 2, type: :string, json_name: "parentGroup", deprecated: false
+
+  field :creation_time, 3,
+    type: Google.Protobuf.Timestamp,
+    json_name: "creationTime",
+    deprecated: false
+
+  field :update_time, 4,
+    type: Google.Protobuf.Timestamp,
+    json_name: "updateTime",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.Reservation.V1.CapacityCommitment do
@@ -273,7 +291,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.CapacityCommitment do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.CapacityCommitment",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -325,7 +343,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.CreateReservationRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.CreateReservationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -338,7 +356,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ListReservationsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ListReservationsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -351,7 +369,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ListReservationsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ListReservationsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :reservations, 1, repeated: true, type: Google.Cloud.Bigquery.Reservation.V1.Reservation
@@ -363,7 +381,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.GetReservationRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.GetReservationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -374,7 +392,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.DeleteReservationRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.DeleteReservationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -385,7 +403,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.UpdateReservationRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.UpdateReservationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :reservation, 1, type: Google.Cloud.Bigquery.Reservation.V1.Reservation
@@ -397,7 +415,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.FailoverReservationRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.FailoverReservationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -414,7 +432,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.CreateReservationGroupRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.CreateReservationGroupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -435,7 +453,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.GetReservationGroupRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.GetReservationGroupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -446,7 +464,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ListReservationGroupsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ListReservationGroupsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -459,7 +477,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ListReservationGroupsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ListReservationGroupsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :reservation_groups, 1,
@@ -475,10 +493,29 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.DeleteReservationGroupRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.DeleteReservationGroupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
+end
+
+defmodule Google.Cloud.Bigquery.Reservation.V1.UpdateReservationGroupRequest do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.bigquery.reservation.v1.UpdateReservationGroupRequest",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :reservation_group, 1,
+    type: Google.Cloud.Bigquery.Reservation.V1.ReservationGroup,
+    json_name: "reservationGroup",
+    deprecated: false
+
+  field :update_mask, 2,
+    type: Google.Protobuf.FieldMask,
+    json_name: "updateMask",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.Reservation.V1.CreateCapacityCommitmentRequest do
@@ -486,7 +523,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.CreateCapacityCommitmentRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.CreateCapacityCommitmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -507,7 +544,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ListCapacityCommitmentsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ListCapacityCommitmentsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -520,7 +557,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ListCapacityCommitmentsResponse d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ListCapacityCommitmentsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :capacity_commitments, 1,
@@ -536,7 +573,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.GetCapacityCommitmentRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.GetCapacityCommitmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -547,7 +584,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.DeleteCapacityCommitmentRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.DeleteCapacityCommitmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -559,7 +596,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.UpdateCapacityCommitmentRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.UpdateCapacityCommitmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :capacity_commitment, 1,
@@ -574,7 +611,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.SplitCapacityCommitmentRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.SplitCapacityCommitmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -586,7 +623,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.SplitCapacityCommitmentResponse d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.SplitCapacityCommitmentResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :first, 1, type: Google.Cloud.Bigquery.Reservation.V1.CapacityCommitment
@@ -598,7 +635,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.MergeCapacityCommitmentsRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.MergeCapacityCommitmentsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -619,7 +656,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Assignment do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.Assignment",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -647,6 +684,8 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.Assignment do
     deprecated: false
 
   field :principal, 12, type: :string, deprecated: false
+  field :precedence, 13, type: :int64, deprecated: false
+  field :condition, 14, type: Google.Type.Expr, deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.Reservation.V1.CreateAssignmentRequest do
@@ -654,7 +693,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.CreateAssignmentRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.CreateAssignmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -667,7 +706,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ListAssignmentsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ListAssignmentsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -680,7 +719,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ListAssignmentsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.ListAssignmentsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :assignments, 1, repeated: true, type: Google.Cloud.Bigquery.Reservation.V1.Assignment
@@ -692,7 +731,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.DeleteAssignmentRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.DeleteAssignmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -703,7 +742,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.SearchAssignmentsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.SearchAssignmentsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -717,7 +756,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.SearchAllAssignmentsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.SearchAllAssignmentsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -731,7 +770,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.SearchAssignmentsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.SearchAssignmentsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :assignments, 1, repeated: true, type: Google.Cloud.Bigquery.Reservation.V1.Assignment
@@ -743,7 +782,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.SearchAllAssignmentsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.SearchAllAssignmentsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :assignments, 1, repeated: true, type: Google.Cloud.Bigquery.Reservation.V1.Assignment
@@ -755,7 +794,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.MoveAssignmentRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.MoveAssignmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -768,7 +807,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.UpdateAssignmentRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.UpdateAssignmentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :assignment, 1, type: Google.Cloud.Bigquery.Reservation.V1.Assignment
@@ -780,7 +819,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.TableReference do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.TableReference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -793,7 +832,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.BiReservation do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.BiReservation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -817,7 +856,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.GetBiReservationRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.GetBiReservationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -828,7 +867,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.UpdateBiReservationRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.reservation.v1.UpdateBiReservationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bi_reservation, 1,
@@ -843,7 +882,7 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ReservationService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.reservation.v1.ReservationService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateReservation,
       Google.Cloud.Bigquery.Reservation.V1.CreateReservationRequest,
@@ -956,6 +995,10 @@ defmodule Google.Cloud.Bigquery.Reservation.V1.ReservationService.Service do
   rpc :ListReservationGroups,
       Google.Cloud.Bigquery.Reservation.V1.ListReservationGroupsRequest,
       Google.Cloud.Bigquery.Reservation.V1.ListReservationGroupsResponse
+
+  rpc :UpdateReservationGroup,
+      Google.Cloud.Bigquery.Reservation.V1.UpdateReservationGroupRequest,
+      Google.Cloud.Bigquery.Reservation.V1.ReservationGroup
 end
 
 defmodule Google.Cloud.Bigquery.Reservation.V1.ReservationService.Stub do

@@ -4,7 +4,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstance.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstance.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -24,7 +24,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -42,7 +42,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstance.QuorumAuth do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstance.QuorumAuth",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :total_approver_count, 1, type: :int32, json_name: "totalApproverCount", deprecated: false
@@ -64,7 +64,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstance do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstance",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -110,7 +110,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.QuorumParameters d
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.QuorumParameters",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :required_approver_count, 1,
@@ -133,7 +133,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.RequiredActionQuor
   use Protobuf,
     full_name:
       "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.RequiredActionQuorumParameters",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :required_challenges, 1,
@@ -165,7 +165,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.RegisterTwoFactorA
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.RegisterTwoFactorAuthKeys",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :required_approver_count, 1,
@@ -186,7 +186,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.DisableSingleTenan
   use Protobuf,
     full_name:
       "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.DisableSingleTenantHsmInstance",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -196,7 +196,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.EnableSingleTenant
   use Protobuf,
     full_name:
       "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.EnableSingleTenantHsmInstance",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -206,7 +206,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.DeleteSingleTenant
   use Protobuf,
     full_name:
       "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.DeleteSingleTenantHsmInstance",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -215,7 +215,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.AddQuorumMember do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.AddQuorumMember",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :two_factor_public_key_pem, 1,
@@ -229,7 +229,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.RemoveQuorumMember
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.RemoveQuorumMember",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :two_factor_public_key_pem, 1,
@@ -244,8 +244,24 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.RefreshSingleTenan
   use Protobuf,
     full_name:
       "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.RefreshSingleTenantHsmInstance",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
+end
+
+defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.UpgradeKeyTrust do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.kms.v1.SingleTenantHsmInstanceProposal.UpgradeKeyTrust",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :name, 1, type: :string, deprecated: false
+
+  field :two_factor_public_key_pem, 2,
+    type: :string,
+    json_name: "twoFactorPublicKeyPem",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal do
@@ -253,7 +269,7 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.SingleTenantHsmInstanceProposal",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :approval_parameters, 0
@@ -335,6 +351,11 @@ defmodule Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal do
     type: Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.RefreshSingleTenantHsmInstance,
     json_name: "refreshSingleTenantHsmInstance",
     oneof: 2
+
+  field :upgrade_key_trust, 18,
+    type: Google.Cloud.Kms.V1.SingleTenantHsmInstanceProposal.UpgradeKeyTrust,
+    json_name: "upgradeKeyTrust",
+    oneof: 2
 end
 
 defmodule Google.Cloud.Kms.V1.Challenge do
@@ -342,7 +363,7 @@ defmodule Google.Cloud.Kms.V1.Challenge do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.Challenge",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :challenge, 1, type: :bytes, deprecated: false
@@ -354,7 +375,7 @@ defmodule Google.Cloud.Kms.V1.ChallengeReply do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ChallengeReply",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :signed_challenge, 1, type: :bytes, json_name: "signedChallenge", deprecated: false
@@ -366,7 +387,7 @@ defmodule Google.Cloud.Kms.V1.ListSingleTenantHsmInstancesRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListSingleTenantHsmInstancesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -382,7 +403,7 @@ defmodule Google.Cloud.Kms.V1.ListSingleTenantHsmInstancesResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListSingleTenantHsmInstancesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :single_tenant_hsm_instances, 1,
@@ -399,7 +420,7 @@ defmodule Google.Cloud.Kms.V1.GetSingleTenantHsmInstanceRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetSingleTenantHsmInstanceRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -410,7 +431,7 @@ defmodule Google.Cloud.Kms.V1.CreateSingleTenantHsmInstanceRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateSingleTenantHsmInstanceRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -431,7 +452,7 @@ defmodule Google.Cloud.Kms.V1.CreateSingleTenantHsmInstanceMetadata do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateSingleTenantHsmInstanceMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -440,7 +461,7 @@ defmodule Google.Cloud.Kms.V1.CreateSingleTenantHsmInstanceProposalRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateSingleTenantHsmInstanceProposalRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -461,7 +482,7 @@ defmodule Google.Cloud.Kms.V1.CreateSingleTenantHsmInstanceProposalMetadata do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateSingleTenantHsmInstanceProposalMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -470,7 +491,7 @@ defmodule Google.Cloud.Kms.V1.GetSingleTenantHsmInstanceProposalRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetSingleTenantHsmInstanceProposalRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -481,7 +502,7 @@ defmodule Google.Cloud.Kms.V1.ApproveSingleTenantHsmInstanceProposalRequest.Quor
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ApproveSingleTenantHsmInstanceProposalRequest.QuorumReply",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :challenge_replies, 1,
@@ -497,7 +518,7 @@ defmodule Google.Cloud.Kms.V1.ApproveSingleTenantHsmInstanceProposalRequest.Requ
   use Protobuf,
     full_name:
       "google.cloud.kms.v1.ApproveSingleTenantHsmInstanceProposalRequest.RequiredActionQuorumReply",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :required_challenge_replies, 1,
@@ -518,7 +539,7 @@ defmodule Google.Cloud.Kms.V1.ApproveSingleTenantHsmInstanceProposalRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ApproveSingleTenantHsmInstanceProposalRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :approval_payload, 0
@@ -544,7 +565,7 @@ defmodule Google.Cloud.Kms.V1.ApproveSingleTenantHsmInstanceProposalResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ApproveSingleTenantHsmInstanceProposalResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -553,7 +574,7 @@ defmodule Google.Cloud.Kms.V1.ExecuteSingleTenantHsmInstanceProposalRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ExecuteSingleTenantHsmInstanceProposalRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -564,7 +585,7 @@ defmodule Google.Cloud.Kms.V1.ExecuteSingleTenantHsmInstanceProposalResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ExecuteSingleTenantHsmInstanceProposalResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -573,7 +594,7 @@ defmodule Google.Cloud.Kms.V1.ExecuteSingleTenantHsmInstanceProposalMetadata do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ExecuteSingleTenantHsmInstanceProposalMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -582,7 +603,7 @@ defmodule Google.Cloud.Kms.V1.ListSingleTenantHsmInstanceProposalsRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListSingleTenantHsmInstanceProposalsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -598,7 +619,7 @@ defmodule Google.Cloud.Kms.V1.ListSingleTenantHsmInstanceProposalsResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListSingleTenantHsmInstanceProposalsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :single_tenant_hsm_instance_proposals, 1,
@@ -615,7 +636,7 @@ defmodule Google.Cloud.Kms.V1.DeleteSingleTenantHsmInstanceProposalRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.DeleteSingleTenantHsmInstanceProposalRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -624,7 +645,7 @@ end
 defmodule Google.Cloud.Kms.V1.HsmManagement.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.cloud.kms.v1.HsmManagement", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.cloud.kms.v1.HsmManagement", protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListSingleTenantHsmInstances,
       Google.Cloud.Kms.V1.ListSingleTenantHsmInstancesRequest,

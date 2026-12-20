@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.V2.ListRowAccessPoliciesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListRowAccessPoliciesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.V2.ListRowAccessPoliciesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListRowAccessPoliciesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_access_policies, 1,
@@ -34,7 +34,7 @@ defmodule Google.Cloud.Bigquery.V2.GetRowAccessPolicyRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetRowAccessPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -48,7 +48,7 @@ defmodule Google.Cloud.Bigquery.V2.CreateRowAccessPolicyRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.CreateRowAccessPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -66,7 +66,7 @@ defmodule Google.Cloud.Bigquery.V2.UpdateRowAccessPolicyRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.UpdateRowAccessPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -85,7 +85,7 @@ defmodule Google.Cloud.Bigquery.V2.DeleteRowAccessPolicyRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DeleteRowAccessPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -100,7 +100,7 @@ defmodule Google.Cloud.Bigquery.V2.BatchDeleteRowAccessPoliciesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.BatchDeleteRowAccessPoliciesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -115,7 +115,7 @@ defmodule Google.Cloud.Bigquery.V2.RowAccessPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.RowAccessPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :etag, 1, type: :string, deprecated: false
@@ -145,7 +145,7 @@ defmodule Google.Cloud.Bigquery.V2.RowAccessPolicyService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.v2.RowAccessPolicyService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListRowAccessPolicies,
       Google.Cloud.Bigquery.V2.ListRowAccessPoliciesRequest,

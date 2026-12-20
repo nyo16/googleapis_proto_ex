@@ -4,7 +4,7 @@ defmodule Google.Pubsub.V1.SchemaView do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.SchemaView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SCHEMA_VIEW_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Pubsub.V1.Encoding do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.Encoding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ENCODING_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Pubsub.V1.Schema.Type do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.Schema.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -45,12 +45,21 @@ defmodule Google.Pubsub.V1.Schema do
 
   use Protobuf,
     full_name: "google.pubsub.v1.Schema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
+
+  oneof :configuration, 0
 
   field :name, 1, type: :string, deprecated: false
   field :type, 2, type: Google.Pubsub.V1.Schema.Type, enum: true
   field :definition, 3, type: :string
+
+  field :compiled_proto_schema, 8,
+    type: Google.Pubsub.V1.CompiledProtoSchema,
+    json_name: "compiledProtoSchema",
+    oneof: 0,
+    deprecated: false
+
   field :revision_id, 4, type: :string, json_name: "revisionId", deprecated: false
 
   field :revision_create_time, 6,
@@ -64,7 +73,7 @@ defmodule Google.Pubsub.V1.CreateSchemaRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.CreateSchemaRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -77,7 +86,7 @@ defmodule Google.Pubsub.V1.GetSchemaRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.GetSchemaRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -89,7 +98,7 @@ defmodule Google.Pubsub.V1.ListSchemasRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListSchemasRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -103,7 +112,7 @@ defmodule Google.Pubsub.V1.ListSchemasResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListSchemasResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schemas, 1, repeated: true, type: Google.Pubsub.V1.Schema
@@ -115,7 +124,7 @@ defmodule Google.Pubsub.V1.ListSchemaRevisionsRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListSchemaRevisionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -129,7 +138,7 @@ defmodule Google.Pubsub.V1.ListSchemaRevisionsResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListSchemaRevisionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schemas, 1, repeated: true, type: Google.Pubsub.V1.Schema
@@ -141,7 +150,7 @@ defmodule Google.Pubsub.V1.CommitSchemaRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.CommitSchemaRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -153,7 +162,7 @@ defmodule Google.Pubsub.V1.RollbackSchemaRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.RollbackSchemaRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -165,7 +174,7 @@ defmodule Google.Pubsub.V1.DeleteSchemaRevisionRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.DeleteSchemaRevisionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -177,7 +186,7 @@ defmodule Google.Pubsub.V1.DeleteSchemaRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.DeleteSchemaRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -188,7 +197,7 @@ defmodule Google.Pubsub.V1.ValidateSchemaRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ValidateSchemaRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -200,7 +209,7 @@ defmodule Google.Pubsub.V1.ValidateSchemaResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ValidateSchemaResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -209,7 +218,7 @@ defmodule Google.Pubsub.V1.ValidateMessageRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ValidateMessageRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :schema_spec, 0
@@ -226,14 +235,26 @@ defmodule Google.Pubsub.V1.ValidateMessageResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ValidateMessageResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
+end
+
+defmodule Google.Pubsub.V1.CompiledProtoSchema do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.pubsub.v1.CompiledProtoSchema",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :root_message, 1, type: :string, json_name: "rootMessage", deprecated: false
+  field :compiled_bytes, 2, type: :bytes, json_name: "compiledBytes", deprecated: false
 end
 
 defmodule Google.Pubsub.V1.SchemaService.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.pubsub.v1.SchemaService", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.pubsub.v1.SchemaService", protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateSchema, Google.Pubsub.V1.CreateSchemaRequest, Google.Pubsub.V1.Schema
 

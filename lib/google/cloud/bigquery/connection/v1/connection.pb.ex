@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.CloudSqlProperties.DatabaseType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.connection.v1.CloudSqlProperties.DatabaseType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATABASE_TYPE_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.CreateConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.CreateConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -30,7 +30,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.GetConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.GetConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -41,7 +41,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.ListConnectionsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.ListConnectionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -54,7 +54,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.ListConnectionsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.ListConnectionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :next_page_token, 1, type: :string, json_name: "nextPageToken"
@@ -66,7 +66,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.UpdateConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.UpdateConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -83,7 +83,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.DeleteConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.DeleteConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -94,7 +94,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.Connection do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.Connection",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :properties, 0
@@ -139,7 +139,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.CloudSqlProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.CloudSqlProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :instance_id, 1, type: :string, json_name: "instanceId"
@@ -161,7 +161,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.CloudSqlCredential do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.CloudSqlCredential",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :username, 1, type: :string
@@ -173,7 +173,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.CloudSpannerProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.CloudSpannerProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :database, 1, type: :string
@@ -189,7 +189,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.AwsProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.AwsProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :authentication_method, 0
@@ -211,7 +211,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.AwsCrossAccountRole do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.AwsCrossAccountRole",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :iam_role_id, 1, type: :string, json_name: "iamRoleId"
@@ -224,7 +224,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.AwsAccessRole do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.AwsAccessRole",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :iam_role_id, 1, type: :string, json_name: "iamRoleId"
@@ -236,7 +236,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.AzureProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.AzureProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :application, 1, type: :string, deprecated: false
@@ -257,7 +257,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.CloudResourceProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.CloudResourceProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service_account_id, 1, type: :string, json_name: "serviceAccountId", deprecated: false
@@ -268,7 +268,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.MetastoreServiceConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.MetastoreServiceConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metastore_service, 1, type: :string, json_name: "metastoreService", deprecated: false
@@ -279,7 +279,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.SparkHistoryServerConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.SparkHistoryServerConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataproc_cluster, 1, type: :string, json_name: "dataprocCluster", deprecated: false
@@ -290,7 +290,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.SparkProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.SparkProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service_account_id, 1, type: :string, json_name: "serviceAccountId", deprecated: false
@@ -311,7 +311,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.SalesforceDataCloudProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1.SalesforceDataCloudProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :instance_uri, 1, type: :string, json_name: "instanceUri"
@@ -324,7 +324,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1.ConnectionService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.connection.v1.ConnectionService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateConnection,
       Google.Cloud.Bigquery.Connection.V1.CreateConnectionRequest,

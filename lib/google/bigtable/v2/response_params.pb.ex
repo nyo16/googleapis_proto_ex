@@ -3,7 +3,7 @@ defmodule Google.Bigtable.V2.ResponseParams do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ResponseParams",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :zone_id, 1, proto3_optional: true, type: :string, json_name: "zoneId"

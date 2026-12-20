@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.DataFormat do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1beta1.DataFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATA_FORMAT_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.ShardingStrategy do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1beta1.ShardingStrategy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SHARDING_STRATEGY_UNSPECIFIED, 0
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.Stream do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.Stream",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -42,7 +42,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.StreamPosition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.StreamPosition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :stream, 1, type: Google.Cloud.Bigquery.Storage.V1beta1.Stream
@@ -54,7 +54,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.ReadSession do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.ReadSession",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :schema, 0
@@ -93,7 +93,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.CreateReadSessionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.CreateReadSessionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_reference, 1,
@@ -126,7 +126,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.ReadRowsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.ReadRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :read_position, 1,
@@ -140,7 +140,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.StreamStatus do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.StreamStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :estimated_row_count, 1, type: :int64, json_name: "estimatedRowCount"
@@ -154,7 +154,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.Progress do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.Progress",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :at_response_start, 1, type: :float, json_name: "atResponseStart"
@@ -166,7 +166,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.ThrottleStatus do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.ThrottleStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :throttle_percent, 1, type: :int32, json_name: "throttlePercent"
@@ -177,7 +177,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.ReadRowsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.ReadRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rows, 0
@@ -219,7 +219,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.BatchCreateReadSessionStreamsReq
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.BatchCreateReadSessionStreamsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :session, 1, type: Google.Cloud.Bigquery.Storage.V1beta1.ReadSession, deprecated: false
@@ -231,7 +231,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.BatchCreateReadSessionStreamsRes
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.BatchCreateReadSessionStreamsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :streams, 1, repeated: true, type: Google.Cloud.Bigquery.Storage.V1beta1.Stream
@@ -242,7 +242,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.FinalizeStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.FinalizeStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :stream, 2, type: Google.Cloud.Bigquery.Storage.V1beta1.Stream, deprecated: false
@@ -253,7 +253,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.SplitReadStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.SplitReadStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :original_stream, 1,
@@ -269,7 +269,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.SplitReadStreamResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.SplitReadStreamResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :primary_stream, 1,
@@ -286,7 +286,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.BigQueryStorage.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.storage.v1beta1.BigQueryStorage",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateReadSession,
       Google.Cloud.Bigquery.Storage.V1beta1.CreateReadSessionRequest,

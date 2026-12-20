@@ -4,7 +4,7 @@ defmodule Google.Iam.V1.AuditLogConfig.LogType do
   use Protobuf,
     enum: true,
     full_name: "google.iam.v1.AuditLogConfig.LogType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :LOG_TYPE_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Iam.V1.BindingDelta.Action do
   use Protobuf,
     enum: true,
     full_name: "google.iam.v1.BindingDelta.Action",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ACTION_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Iam.V1.AuditConfigDelta.Action do
   use Protobuf,
     enum: true,
     full_name: "google.iam.v1.AuditConfigDelta.Action",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ACTION_UNSPECIFIED, 0
@@ -46,7 +46,7 @@ defmodule Google.Iam.V1.Policy do
 
   use Protobuf,
     full_name: "google.iam.v1.Policy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :version, 1, type: :int32
@@ -65,7 +65,7 @@ defmodule Google.Iam.V1.Binding do
 
   use Protobuf,
     full_name: "google.iam.v1.Binding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :role, 1, type: :string
@@ -78,7 +78,7 @@ defmodule Google.Iam.V1.AuditConfig do
 
   use Protobuf,
     full_name: "google.iam.v1.AuditConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service, 1, type: :string
@@ -94,7 +94,7 @@ defmodule Google.Iam.V1.AuditLogConfig do
 
   use Protobuf,
     full_name: "google.iam.v1.AuditLogConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_type, 1, type: Google.Iam.V1.AuditLogConfig.LogType, json_name: "logType", enum: true
@@ -106,7 +106,7 @@ defmodule Google.Iam.V1.PolicyDelta do
 
   use Protobuf,
     full_name: "google.iam.v1.PolicyDelta",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :binding_deltas, 1,
@@ -125,7 +125,7 @@ defmodule Google.Iam.V1.BindingDelta do
 
   use Protobuf,
     full_name: "google.iam.v1.BindingDelta",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :action, 1, type: Google.Iam.V1.BindingDelta.Action, enum: true
@@ -139,7 +139,7 @@ defmodule Google.Iam.V1.AuditConfigDelta do
 
   use Protobuf,
     full_name: "google.iam.v1.AuditConfigDelta",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :action, 1, type: Google.Iam.V1.AuditConfigDelta.Action, enum: true

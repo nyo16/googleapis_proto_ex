@@ -5,7 +5,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AvroSerializationOptions.PicosTimesta
     enum: true,
     full_name:
       "google.cloud.bigquery.storage.v1.AvroSerializationOptions.PicosTimestampPrecision",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PICOS_TIMESTAMP_PRECISION_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AvroSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.AvroSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schema, 1, type: :string
@@ -30,7 +30,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AvroRows do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.AvroRows",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :serialized_binary_rows, 1, type: :bytes, json_name: "serializedBinaryRows"
@@ -42,7 +42,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AvroSerializationOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.AvroSerializationOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enable_display_name_attribute, 1, type: :bool, json_name: "enableDisplayNameAttribute"

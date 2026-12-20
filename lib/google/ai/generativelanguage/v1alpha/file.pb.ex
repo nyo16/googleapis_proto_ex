@@ -4,7 +4,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.File.State do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1alpha.File.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.File do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.File",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :metadata, 0
@@ -65,7 +65,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.VideoMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.VideoMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :video_duration, 1, type: Google.Protobuf.Duration, json_name: "videoDuration"

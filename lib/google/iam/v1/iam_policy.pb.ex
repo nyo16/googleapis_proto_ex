@@ -3,7 +3,7 @@ defmodule Google.Iam.V1.SetIamPolicyRequest do
 
   use Protobuf,
     full_name: "google.iam.v1.SetIamPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: :string, deprecated: false
@@ -16,7 +16,7 @@ defmodule Google.Iam.V1.GetIamPolicyRequest do
 
   use Protobuf,
     full_name: "google.iam.v1.GetIamPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: :string, deprecated: false
@@ -28,7 +28,7 @@ defmodule Google.Iam.V1.TestIamPermissionsRequest do
 
   use Protobuf,
     full_name: "google.iam.v1.TestIamPermissionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: :string, deprecated: false
@@ -40,7 +40,7 @@ defmodule Google.Iam.V1.TestIamPermissionsResponse do
 
   use Protobuf,
     full_name: "google.iam.v1.TestIamPermissionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :permissions, 1, repeated: true, type: :string
@@ -49,7 +49,7 @@ end
 defmodule Google.Iam.V1.IAMPolicy.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.iam.v1.IAMPolicy", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.iam.v1.IAMPolicy", protoc_gen_elixir_version: "0.17.1"
 
   rpc :SetIamPolicy, Google.Iam.V1.SetIamPolicyRequest, Google.Iam.V1.Policy
 

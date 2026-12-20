@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.PredictRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.PredictRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -16,7 +16,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.PredictResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.PredictResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :predictions, 1, repeated: true, type: Google.Protobuf.Value
@@ -27,7 +27,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.PredictionService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1alpha.PredictionService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :Predict,
       Google.Ai.Generativelanguage.V1alpha.PredictRequest,

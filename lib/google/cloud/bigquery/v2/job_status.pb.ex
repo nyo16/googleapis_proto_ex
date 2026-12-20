@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.V2.JobStatus do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :error_result, 1,

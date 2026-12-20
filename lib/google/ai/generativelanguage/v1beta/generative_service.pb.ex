@@ -4,7 +4,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.TaskType do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.TaskType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TASK_TYPE_UNSPECIFIED, 0
@@ -24,7 +24,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerationConfig.Modality do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.GenerationConfig.Modality",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODALITY_UNSPECIFIED, 0
@@ -39,7 +39,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerationConfig.MediaResolution d
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.GenerationConfig.MediaResolution",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MEDIA_RESOLUTION_UNSPECIFIED, 0
@@ -55,7 +55,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateContentResponse.PromptFeed
     enum: true,
     full_name:
       "google.ai.generativelanguage.v1beta.GenerateContentResponse.PromptFeedback.BlockReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :BLOCK_REASON_UNSPECIFIED, 0
@@ -72,7 +72,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Candidate.FinishReason do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.Candidate.FinishReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :FINISH_REASON_UNSPECIFIED, 0
@@ -101,7 +101,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.UrlMetadata.UrlRetrievalStatus do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.UrlMetadata.UrlRetrievalStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :URL_RETRIEVAL_STATUS_UNSPECIFIED, 0
@@ -117,7 +117,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateAnswerRequest.AnswerStyle 
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.GenerateAnswerRequest.AnswerStyle",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ANSWER_STYLE_UNSPECIFIED, 0
@@ -133,7 +133,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateAnswerResponse.InputFeedba
     enum: true,
     full_name:
       "google.ai.generativelanguage.v1beta.GenerateAnswerResponse.InputFeedback.BlockReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :BLOCK_REASON_UNSPECIFIED, 0
@@ -147,7 +147,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.RealtimeInputConfig.ActivityHandli
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.RealtimeInputConfig.ActivityHandling",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ACTIVITY_HANDLING_UNSPECIFIED, 0
@@ -161,7 +161,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.RealtimeInputConfig.TurnCoverage d
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.RealtimeInputConfig.TurnCoverage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TURN_COVERAGE_UNSPECIFIED, 0
@@ -176,7 +176,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.RealtimeInputConfig.AutomaticActiv
     enum: true,
     full_name:
       "google.ai.generativelanguage.v1beta.RealtimeInputConfig.AutomaticActivityDetection.StartSensitivity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :START_SENSITIVITY_UNSPECIFIED, 0
@@ -191,7 +191,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.RealtimeInputConfig.AutomaticActiv
     enum: true,
     full_name:
       "google.ai.generativelanguage.v1beta.RealtimeInputConfig.AutomaticActivityDetection.EndSensitivity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :END_SENSITIVITY_UNSPECIFIED, 0
@@ -204,7 +204,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateContentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateContentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -254,7 +254,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.PrebuiltVoiceConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.PrebuiltVoiceConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :voice_name, 1, proto3_optional: true, type: :string, json_name: "voiceName"
@@ -265,7 +265,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.VoiceConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.VoiceConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :voice_config, 0
@@ -281,7 +281,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.SpeakerVoiceConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.SpeakerVoiceConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :speaker, 1, type: :string, deprecated: false
@@ -297,7 +297,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.MultiSpeakerVoiceConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.MultiSpeakerVoiceConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :speaker_voice_configs, 2,
@@ -312,7 +312,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.SpeechConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.SpeechConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :voice_config, 1,
@@ -332,7 +332,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.ThinkingConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.ThinkingConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :include_thoughts, 1, proto3_optional: true, type: :bool, json_name: "includeThoughts"
@@ -344,7 +344,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.ImageConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.ImageConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :aspect_ratio, 1,
@@ -359,7 +359,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerationConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerationConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidate_count, 1,
@@ -465,7 +465,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.SemanticRetrieverConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.SemanticRetrieverConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source, 1, type: :string, deprecated: false
@@ -495,7 +495,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateContentResponse.PromptFeed
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateContentResponse.PromptFeedback",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :block_reason, 1,
@@ -515,7 +515,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateContentResponse.UsageMetad
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateContentResponse.UsageMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :prompt_token_count, 1, type: :int32, json_name: "promptTokenCount"
@@ -564,7 +564,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateContentResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateContentResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidates, 1, repeated: true, type: Google.Ai.Generativelanguage.V1beta.Candidate
@@ -587,7 +587,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Candidate do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.Candidate",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :index, 3, proto3_optional: true, type: :int32, deprecated: false
@@ -646,7 +646,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.UrlContextMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.UrlContextMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :url_metadata, 1,
@@ -660,7 +660,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.UrlMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.UrlMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :retrieved_url, 1, type: :string, json_name: "retrievedUrl"
@@ -676,7 +676,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.LogprobsResult.Candidate do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.LogprobsResult.Candidate",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :token, 1, proto3_optional: true, type: :string
@@ -689,7 +689,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.LogprobsResult.TopCandidates do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.LogprobsResult.TopCandidates",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidates, 1,
@@ -702,7 +702,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.LogprobsResult do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.LogprobsResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_probability_sum, 3,
@@ -726,7 +726,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.AttributionSourceId.GroundingPassa
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.AttributionSourceId.GroundingPassageId",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :passage_id, 1, type: :string, json_name: "passageId", deprecated: false
@@ -738,7 +738,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.AttributionSourceId.SemanticRetrie
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.AttributionSourceId.SemanticRetrieverChunk",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source, 1, type: :string, deprecated: false
@@ -750,7 +750,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.AttributionSourceId do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.AttributionSourceId",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source, 0
@@ -771,7 +771,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingAttribution do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GroundingAttribution",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_id, 3,
@@ -787,7 +787,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.RetrievalMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.RetrievalMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :google_search_dynamic_retrieval_score, 2,
@@ -801,7 +801,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GroundingMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :search_entry_point, 1,
@@ -839,7 +839,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.SearchEntryPoint do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.SearchEntryPoint",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :rendered_content, 1, type: :string, json_name: "renderedContent", deprecated: false
@@ -851,7 +851,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingChunk.Web do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GroundingChunk.Web",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :uri, 1, proto3_optional: true, type: :string
@@ -863,7 +863,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingChunk.RetrievedContext do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GroundingChunk.RetrievedContext",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :uri, 1, proto3_optional: true, type: :string, deprecated: false
@@ -877,7 +877,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingChunk.Maps.PlaceAnswerSou
   use Protobuf,
     full_name:
       "google.ai.generativelanguage.v1beta.GroundingChunk.Maps.PlaceAnswerSources.ReviewSnippet",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :review_id, 1, proto3_optional: true, type: :string, json_name: "reviewId"
@@ -890,7 +890,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingChunk.Maps.PlaceAnswerSou
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GroundingChunk.Maps.PlaceAnswerSources",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :review_snippets, 1,
@@ -905,7 +905,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingChunk.Maps do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GroundingChunk.Maps",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :uri, 1, proto3_optional: true, type: :string
@@ -924,7 +924,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingChunk do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GroundingChunk",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :chunk_type, 0
@@ -948,7 +948,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Segment do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.Segment",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :part_index, 1, type: :int32, json_name: "partIndex", deprecated: false
@@ -962,7 +962,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GroundingSupport do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GroundingSupport",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :segment, 1, proto3_optional: true, type: Google.Ai.Generativelanguage.V1beta.Segment
@@ -980,7 +980,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateAnswerRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateAnswerRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :grounding_source, 0
@@ -1022,7 +1022,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateAnswerResponse.InputFeedba
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateAnswerResponse.InputFeedback",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :block_reason, 1,
@@ -1043,7 +1043,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateAnswerResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateAnswerResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :answer, 1, type: Google.Ai.Generativelanguage.V1beta.Candidate
@@ -1066,7 +1066,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.EmbedContentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.EmbedContentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -1093,7 +1093,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.ContentEmbedding do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.ContentEmbedding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :values, 1, repeated: true, type: :float
@@ -1104,7 +1104,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.EmbedContentResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.EmbedContentResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :embedding, 1,
@@ -1117,7 +1117,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BatchEmbedContentsRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BatchEmbedContentsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -1133,7 +1133,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BatchEmbedContentsResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BatchEmbedContentsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :embeddings, 1,
@@ -1147,7 +1147,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.CountTokensRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.CountTokensRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -1168,7 +1168,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.CountTokensResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.CountTokensResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :total_tokens, 1, type: :int32, json_name: "totalTokens"
@@ -1193,7 +1193,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.RealtimeInputConfig.AutomaticActiv
   use Protobuf,
     full_name:
       "google.ai.generativelanguage.v1beta.RealtimeInputConfig.AutomaticActivityDetection",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :disabled, 2, proto3_optional: true, type: :bool, deprecated: false
@@ -1232,7 +1232,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.RealtimeInputConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.RealtimeInputConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :automatic_activity_detection, 1,
@@ -1260,7 +1260,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.SessionResumptionConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.SessionResumptionConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :handle, 1, proto3_optional: true, type: :string
@@ -1271,7 +1271,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.ContextWindowCompressionConfig.Sli
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.ContextWindowCompressionConfig.SlidingWindow",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :target_tokens, 1, proto3_optional: true, type: :int64, json_name: "targetTokens"
@@ -1282,7 +1282,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.ContextWindowCompressionConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.ContextWindowCompressionConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :compression_mechanism, 0
@@ -1300,7 +1300,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.AudioTranscriptionConfig do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.AudioTranscriptionConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -1309,7 +1309,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentSetup do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentSetup",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -1360,7 +1360,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentClientContent d
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentClientContent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :turns, 1,
@@ -1377,7 +1377,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentRealtimeInput.A
   use Protobuf,
     full_name:
       "google.ai.generativelanguage.v1beta.BidiGenerateContentRealtimeInput.ActivityStart",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -1386,7 +1386,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentRealtimeInput.A
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentRealtimeInput.ActivityEnd",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -1395,7 +1395,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentRealtimeInput d
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentRealtimeInput",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :media_chunks, 1,
@@ -1431,7 +1431,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentToolResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentToolResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :function_responses, 1,
@@ -1446,7 +1446,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentClientMessage d
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentClientMessage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :message_type, 0
@@ -1480,7 +1480,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentSetupComplete d
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentSetupComplete",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -1489,7 +1489,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentServerContent d
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentServerContent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model_turn, 1,
@@ -1530,7 +1530,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentToolCall do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentToolCall",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :function_calls, 2,
@@ -1545,7 +1545,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentToolCallCancell
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentToolCallCancellation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ids, 1, repeated: true, type: :string, deprecated: false
@@ -1556,7 +1556,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GoAway do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GoAway",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :time_left, 1, type: Google.Protobuf.Duration, json_name: "timeLeft"
@@ -1567,7 +1567,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.SessionResumptionUpdate do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.SessionResumptionUpdate",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :new_handle, 1, type: :string, json_name: "newHandle"
@@ -1579,7 +1579,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentTranscription d
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentTranscription",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :text, 1, type: :string
@@ -1590,7 +1590,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.BidiGenerateContentServerMessage d
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.BidiGenerateContentServerMessage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :message_type, 0
@@ -1642,7 +1642,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.UsageMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.UsageMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :prompt_token_count, 1, type: :int32, json_name: "promptTokenCount", deprecated: false
@@ -1691,7 +1691,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerativeService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1beta.GenerativeService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GenerateContent,
       Google.Ai.Generativelanguage.V1beta.GenerateContentRequest,

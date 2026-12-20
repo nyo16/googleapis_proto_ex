@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.TransferType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datatransfer.v1.TransferType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TRANSFER_TYPE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.TransferState do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datatransfer.v1.TransferState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TRANSFER_STATE_UNSPECIFIED, 0
@@ -35,7 +35,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.TransferMessage.MessageSeverity 
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datatransfer.v1.TransferMessage.MessageSeverity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MESSAGE_SEVERITY_UNSPECIFIED, 0
@@ -49,7 +49,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.EmailPreferences do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.EmailPreferences",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enable_failure_email, 1, type: :bool, json_name: "enableFailureEmail"
@@ -60,7 +60,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ScheduleOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ScheduleOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :disable_auto_scheduling, 3, type: :bool, json_name: "disableAutoScheduling"
@@ -73,7 +73,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ScheduleOptionsV2 do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ScheduleOptionsV2",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :schedule, 0
@@ -99,7 +99,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.TimeBasedSchedule do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.TimeBasedSchedule",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schedule, 1, type: :string
@@ -112,7 +112,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ManualSchedule do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ManualSchedule",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -121,7 +121,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.EventDrivenSchedule do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.EventDrivenSchedule",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :pubsub_subscription, 1, type: :string, json_name: "pubsubSubscription"
@@ -132,7 +132,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.UserInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.UserInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :email, 1, proto3_optional: true, type: :string
@@ -143,7 +143,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.TransferConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.TransferConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :destination, 0
@@ -207,7 +207,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.EncryptionConfiguration do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.EncryptionConfiguration",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kms_key_name, 1, type: Google.Protobuf.StringValue, json_name: "kmsKeyName"
@@ -218,7 +218,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.TransferRun do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.TransferRun",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :destination, 0
@@ -264,7 +264,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.TransferMessage do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.TransferMessage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :message_time, 1, type: Google.Protobuf.Timestamp, json_name: "messageTime"

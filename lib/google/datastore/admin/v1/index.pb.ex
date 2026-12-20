@@ -4,7 +4,7 @@ defmodule Google.Datastore.Admin.V1.Index.AncestorMode do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.admin.v1.Index.AncestorMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ANCESTOR_MODE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Datastore.Admin.V1.Index.Direction do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.admin.v1.Index.Direction",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DIRECTION_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Datastore.Admin.V1.Index.State do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.admin.v1.Index.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -47,7 +47,7 @@ defmodule Google.Datastore.Admin.V1.Index.IndexedProperty do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1.Index.IndexedProperty",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -63,7 +63,7 @@ defmodule Google.Datastore.Admin.V1.Index do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1.Index",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false

@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.JsonExtension do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.JsonExtension",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :JSON_EXTENSION_UNSPECIFIED, 0

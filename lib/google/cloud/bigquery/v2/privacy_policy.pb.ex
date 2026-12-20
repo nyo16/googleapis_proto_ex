@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.JoinRestrictionPolicy.JoinCondition do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.JoinRestrictionPolicy.JoinCondition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :JOIN_CONDITION_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.V2.AggregationThresholdPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.AggregationThresholdPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :threshold, 1, proto3_optional: true, type: :int64, deprecated: false
@@ -36,7 +36,7 @@ defmodule Google.Cloud.Bigquery.V2.DifferentialPrivacyPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DifferentialPrivacyPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :max_epsilon_per_query, 1,
@@ -93,7 +93,7 @@ defmodule Google.Cloud.Bigquery.V2.JoinRestrictionPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JoinRestrictionPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :join_condition, 1,
@@ -115,7 +115,7 @@ defmodule Google.Cloud.Bigquery.V2.PrivacyPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PrivacyPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :privacy_policy, 0

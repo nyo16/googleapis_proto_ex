@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.V2.PrimaryKey do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PrimaryKey",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :columns, 1, repeated: true, type: :string, deprecated: false
@@ -14,7 +14,7 @@ defmodule Google.Cloud.Bigquery.V2.ColumnReference do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ColumnReference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :referencing_column, 1, type: :string, json_name: "referencingColumn", deprecated: false
@@ -26,7 +26,7 @@ defmodule Google.Cloud.Bigquery.V2.ForeignKey do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ForeignKey",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -48,7 +48,7 @@ defmodule Google.Cloud.Bigquery.V2.TableConstraints do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableConstraints",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :primary_key, 1,

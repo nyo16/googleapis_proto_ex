@@ -4,7 +4,7 @@ defmodule Google.Cloud.Kms.V1.EkmConnection.KeyManagementMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.EkmConnection.KeyManagementMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :KEY_MANAGEMENT_MODE_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Kms.V1.ListEkmConnectionsRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListEkmConnectionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -32,7 +32,7 @@ defmodule Google.Cloud.Kms.V1.ListEkmConnectionsResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListEkmConnectionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ekm_connections, 1,
@@ -49,7 +49,7 @@ defmodule Google.Cloud.Kms.V1.GetEkmConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetEkmConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -60,7 +60,7 @@ defmodule Google.Cloud.Kms.V1.CreateEkmConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateEkmConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -77,7 +77,7 @@ defmodule Google.Cloud.Kms.V1.UpdateEkmConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.UpdateEkmConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ekm_connection, 1,
@@ -96,7 +96,7 @@ defmodule Google.Cloud.Kms.V1.GetEkmConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetEkmConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -107,7 +107,7 @@ defmodule Google.Cloud.Kms.V1.UpdateEkmConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.UpdateEkmConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ekm_config, 1,
@@ -126,7 +126,7 @@ defmodule Google.Cloud.Kms.V1.Certificate do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.Certificate",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :raw_der, 1, type: :bytes, json_name: "rawDer", deprecated: false
@@ -159,7 +159,7 @@ defmodule Google.Cloud.Kms.V1.EkmConnection.ServiceResolver do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.EkmConnection.ServiceResolver",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service_directory_service, 1,
@@ -182,7 +182,7 @@ defmodule Google.Cloud.Kms.V1.EkmConnection do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.EkmConnection",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -214,7 +214,7 @@ defmodule Google.Cloud.Kms.V1.EkmConfig do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.EkmConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -230,7 +230,7 @@ defmodule Google.Cloud.Kms.V1.VerifyConnectivityRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.VerifyConnectivityRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -241,14 +241,14 @@ defmodule Google.Cloud.Kms.V1.VerifyConnectivityResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.VerifyConnectivityResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
 defmodule Google.Cloud.Kms.V1.EkmService.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.cloud.kms.v1.EkmService", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.cloud.kms.v1.EkmService", protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListEkmConnections,
       Google.Cloud.Kms.V1.ListEkmConnectionsRequest,

@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ArrowSerializationOptions.Compression
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.ArrowSerializationOptions.CompressionCodec",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :COMPRESSION_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ArrowSerializationOptions.PicosTimest
     enum: true,
     full_name:
       "google.cloud.bigquery.storage.v1.ArrowSerializationOptions.PicosTimestampPrecision",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PICOS_TIMESTAMP_PRECISION_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ArrowSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ArrowSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :serialized_schema, 1, type: :bytes, json_name: "serializedSchema"
@@ -44,7 +44,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ArrowRecordBatch do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ArrowRecordBatch",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :serialized_record_batch, 1, type: :bytes, json_name: "serializedRecordBatch"
@@ -56,7 +56,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ArrowSerializationOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ArrowSerializationOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :buffer_compression, 2,

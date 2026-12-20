@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.ScriptOptions.KeyResultStatementKind do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ScriptOptions.KeyResultStatementKind",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :KEY_RESULT_STATEMENT_KIND_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationLoad.ColumnNameCharacterMap d
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.JobConfigurationLoad.ColumnNameCharacterMap",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :COLUMN_NAME_CHARACTER_MAP_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationLoad.SourceColumnMatch do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.JobConfigurationLoad.SourceColumnMatch",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SOURCE_COLUMN_MATCH_UNSPECIFIED, 0
@@ -47,7 +47,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationTableCopy.OperationType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.JobConfigurationTableCopy.OperationType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OPERATION_TYPE_UNSPECIFIED, 0
@@ -63,7 +63,7 @@ defmodule Google.Cloud.Bigquery.V2.DestinationTableProperties.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DestinationTableProperties.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -75,7 +75,7 @@ defmodule Google.Cloud.Bigquery.V2.DestinationTableProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DestinationTableProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :friendly_name, 1,
@@ -97,7 +97,7 @@ defmodule Google.Cloud.Bigquery.V2.ConnectionProperty do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ConnectionProperty",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -110,7 +110,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationQuery.ExternalTableDefinition
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobConfigurationQuery.ExternalTableDefinitionsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -122,7 +122,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationQuery do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobConfigurationQuery",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query, 1, type: :string
@@ -233,7 +233,7 @@ defmodule Google.Cloud.Bigquery.V2.ScriptOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ScriptOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :statement_timeout_ms, 1,
@@ -255,7 +255,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationLoad do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobConfigurationLoad",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_uris, 1, repeated: true, type: :string, json_name: "sourceUris"
@@ -449,7 +449,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationTableCopy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobConfigurationTableCopy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_table, 1, type: Google.Cloud.Bigquery.V2.TableReference, json_name: "sourceTable"
@@ -487,7 +487,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationExtract.ModelExtractOptions d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobConfigurationExtract.ModelExtractOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :trial_id, 1, type: Google.Protobuf.Int64Value, json_name: "trialId"
@@ -498,7 +498,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfigurationExtract do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobConfigurationExtract",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source, 0
@@ -540,7 +540,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfiguration.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobConfiguration.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -552,7 +552,7 @@ defmodule Google.Cloud.Bigquery.V2.JobConfiguration do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobConfiguration",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :job_type, 8, type: :string, json_name: "jobType"

@@ -4,7 +4,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Permission.GranteeType do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.Permission.GranteeType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :GRANTEE_TYPE_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Permission.Role do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta.Permission.Role",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ROLE_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Permission do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.Permission",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

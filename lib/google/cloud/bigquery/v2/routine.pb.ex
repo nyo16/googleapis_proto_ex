@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.RoutineType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Routine.RoutineType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ROUTINE_TYPE_UNSPECIFIED, 0
@@ -20,7 +20,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.Language do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Routine.Language",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :LANGUAGE_UNSPECIFIED, 0
@@ -37,7 +37,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.DeterminismLevel do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Routine.DeterminismLevel",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DETERMINISM_LEVEL_UNSPECIFIED, 0
@@ -51,7 +51,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.SecurityMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Routine.SecurityMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SECURITY_MODE_UNSPECIFIED, 0
@@ -65,7 +65,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.DataGovernanceType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Routine.DataGovernanceType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATA_GOVERNANCE_TYPE_UNSPECIFIED, 0
@@ -78,12 +78,14 @@ defmodule Google.Cloud.Bigquery.V2.Routine.Argument.ArgumentKind do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Routine.Argument.ArgumentKind",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ARGUMENT_KIND_UNSPECIFIED, 0
   field :FIXED_TYPE, 1
   field :ANY_TYPE, 2
+  field :FIXED_TABLE, 3
+  field :ANY_TABLE, 4
 end
 
 defmodule Google.Cloud.Bigquery.V2.Routine.Argument.Mode do
@@ -92,7 +94,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.Argument.Mode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Routine.Argument.Mode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODE_UNSPECIFIED, 0
@@ -107,7 +109,7 @@ defmodule Google.Cloud.Bigquery.V2.RoutineBuildStatus.BuildState do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.RoutineBuildStatus.BuildState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :BUILD_STATE_UNSPECIFIED, 0
@@ -121,7 +123,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.Argument do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Routine.Argument",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -135,6 +137,11 @@ defmodule Google.Cloud.Bigquery.V2.Routine.Argument do
   field :mode, 3, type: Google.Cloud.Bigquery.V2.Routine.Argument.Mode, enum: true
   field :data_type, 4, type: Google.Cloud.Bigquery.V2.StandardSqlDataType, json_name: "dataType"
 
+  field :table_type, 7,
+    type: Google.Cloud.Bigquery.V2.StandardSqlTableType,
+    json_name: "tableType",
+    deprecated: false
+
   field :is_aggregate, 6,
     type: Google.Protobuf.BoolValue,
     json_name: "isAggregate",
@@ -147,7 +154,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.RemoteFunctionOptions.UserDefinedCont
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Routine.RemoteFunctionOptions.UserDefinedContextEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -159,7 +166,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine.RemoteFunctionOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Routine.RemoteFunctionOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :endpoint, 1, type: :string
@@ -179,7 +186,7 @@ defmodule Google.Cloud.Bigquery.V2.Routine do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Routine",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :etag, 1, type: :string, deprecated: false
@@ -272,7 +279,7 @@ defmodule Google.Cloud.Bigquery.V2.PythonOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PythonOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :entry_point, 1, type: :string, json_name: "entryPoint", deprecated: false
@@ -284,7 +291,7 @@ defmodule Google.Cloud.Bigquery.V2.ExternalRuntimeOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ExternalRuntimeOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :container_memory, 1, type: :string, json_name: "containerMemory", deprecated: false
@@ -305,7 +312,7 @@ defmodule Google.Cloud.Bigquery.V2.SparkOptions.PropertiesEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SparkOptions.PropertiesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -317,7 +324,7 @@ defmodule Google.Cloud.Bigquery.V2.SparkOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SparkOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :connection, 1, type: :string
@@ -342,7 +349,7 @@ defmodule Google.Cloud.Bigquery.V2.RoutineBuildStatus do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.RoutineBuildStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :build_state, 1,
@@ -374,7 +381,7 @@ defmodule Google.Cloud.Bigquery.V2.GetRoutineRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetRoutineRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -387,7 +394,7 @@ defmodule Google.Cloud.Bigquery.V2.InsertRoutineRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.InsertRoutineRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -400,7 +407,7 @@ defmodule Google.Cloud.Bigquery.V2.UpdateRoutineRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.UpdateRoutineRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -414,7 +421,7 @@ defmodule Google.Cloud.Bigquery.V2.DeleteRoutineRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DeleteRoutineRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -427,7 +434,7 @@ defmodule Google.Cloud.Bigquery.V2.ListRoutinesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListRoutinesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -442,7 +449,7 @@ defmodule Google.Cloud.Bigquery.V2.ListRoutinesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListRoutinesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :routines, 1, repeated: true, type: Google.Cloud.Bigquery.V2.Routine
@@ -454,7 +461,7 @@ defmodule Google.Cloud.Bigquery.V2.RoutineService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.v2.RoutineService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GetRoutine, Google.Cloud.Bigquery.V2.GetRoutineRequest, Google.Cloud.Bigquery.V2.Routine
 

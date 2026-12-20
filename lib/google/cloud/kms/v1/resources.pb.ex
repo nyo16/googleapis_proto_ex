@@ -4,7 +4,7 @@ defmodule Google.Cloud.Kms.V1.ProtectionLevel do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.ProtectionLevel",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PROTECTION_LEVEL_UNSPECIFIED, 0
@@ -21,7 +21,7 @@ defmodule Google.Cloud.Kms.V1.AccessReason do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.AccessReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :REASON_UNSPECIFIED, 0
@@ -44,7 +44,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKey.CryptoKeyPurpose do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.CryptoKey.CryptoKeyPurpose",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CRYPTO_KEY_PURPOSE_UNSPECIFIED, 0
@@ -54,6 +54,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKey.CryptoKeyPurpose do
   field :RAW_ENCRYPT_DECRYPT, 7
   field :MAC, 9
   field :KEY_ENCAPSULATION, 10
+  field :AES_WRAPPING, 11
 end
 
 defmodule Google.Cloud.Kms.V1.KeyOperationAttestation.AttestationFormat do
@@ -62,12 +63,13 @@ defmodule Google.Cloud.Kms.V1.KeyOperationAttestation.AttestationFormat do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.KeyOperationAttestation.AttestationFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ATTESTATION_FORMAT_UNSPECIFIED, 0
   field :CAVIUM_V1_COMPRESSED, 3
   field :CAVIUM_V2_COMPRESSED, 4
+  field :CAVIUM_V209, 5
 end
 
 defmodule Google.Cloud.Kms.V1.CryptoKeyVersion.CryptoKeyVersionAlgorithm do
@@ -76,7 +78,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKeyVersion.CryptoKeyVersionAlgorithm do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.CryptoKeyVersion.CryptoKeyVersionAlgorithm",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CRYPTO_KEY_VERSION_ALGORITHM_UNSPECIFIED, 0
@@ -126,6 +128,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKeyVersion.CryptoKeyVersionAlgorithm do
   field :PQ_SIGN_ML_DSA_44_EXTERNAL_MU, 70
   field :PQ_SIGN_ML_DSA_65_EXTERNAL_MU, 67
   field :PQ_SIGN_ML_DSA_87_EXTERNAL_MU, 71
+  field :AES_256_KWP, 73
 end
 
 defmodule Google.Cloud.Kms.V1.CryptoKeyVersion.CryptoKeyVersionState do
@@ -134,7 +137,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKeyVersion.CryptoKeyVersionState do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.CryptoKeyVersion.CryptoKeyVersionState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CRYPTO_KEY_VERSION_STATE_UNSPECIFIED, 0
@@ -156,7 +159,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKeyVersion.CryptoKeyVersionView do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.CryptoKeyVersion.CryptoKeyVersionView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CRYPTO_KEY_VERSION_VIEW_UNSPECIFIED, 0
@@ -169,7 +172,7 @@ defmodule Google.Cloud.Kms.V1.PublicKey.PublicKeyFormat do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.PublicKey.PublicKeyFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PUBLIC_KEY_FORMAT_UNSPECIFIED, 0
@@ -185,7 +188,7 @@ defmodule Google.Cloud.Kms.V1.ImportJob.ImportMethod do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.ImportJob.ImportMethod",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :IMPORT_METHOD_UNSPECIFIED, 0
@@ -195,6 +198,9 @@ defmodule Google.Cloud.Kms.V1.ImportJob.ImportMethod do
   field :RSA_OAEP_4096_SHA256_AES_256, 4
   field :RSA_OAEP_3072_SHA256, 5
   field :RSA_OAEP_4096_SHA256, 6
+  field :HPKE_KEM_ML_KEM_768_HKDF_SHA256_AES_256_GCM, 8
+  field :HPKE_KEM_ML_KEM_1024_HKDF_SHA256_AES_256_GCM, 9
+  field :HPKE_KEM_XWING_HKDF_SHA256_AES_256_GCM, 10
 end
 
 defmodule Google.Cloud.Kms.V1.ImportJob.ImportJobState do
@@ -203,7 +209,7 @@ defmodule Google.Cloud.Kms.V1.ImportJob.ImportJobState do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.kms.v1.ImportJob.ImportJobState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :IMPORT_JOB_STATE_UNSPECIFIED, 0
@@ -217,7 +223,7 @@ defmodule Google.Cloud.Kms.V1.KeyRing do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.KeyRing",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -234,7 +240,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKey.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.kms.v1.CryptoKey.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -246,7 +252,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKey do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CryptoKey",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rotation_schedule, 0
@@ -292,7 +298,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKeyVersionTemplate do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CryptoKeyVersionTemplate",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :protection_level, 1,
@@ -311,7 +317,7 @@ defmodule Google.Cloud.Kms.V1.KeyOperationAttestation.CertificateChains do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.KeyOperationAttestation.CertificateChains",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cavium_certs, 1, repeated: true, type: :string, json_name: "caviumCerts"
@@ -328,7 +334,7 @@ defmodule Google.Cloud.Kms.V1.KeyOperationAttestation do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.KeyOperationAttestation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :format, 4,
@@ -349,7 +355,7 @@ defmodule Google.Cloud.Kms.V1.CryptoKeyVersion do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CryptoKeyVersion",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -415,6 +421,13 @@ defmodule Google.Cloud.Kms.V1.CryptoKeyVersion do
     json_name: "externalProtectionLevelOptions"
 
   field :reimport_eligible, 18, type: :bool, json_name: "reimportEligible", deprecated: false
+
+  field :trusted_wrapping_enabled, 21,
+    type: :bool,
+    json_name: "trustedWrappingEnabled",
+    deprecated: false
+
+  field :hsm_trusted, 23, type: :bool, json_name: "hsmTrusted", deprecated: false
 end
 
 defmodule Google.Cloud.Kms.V1.ChecksummedData do
@@ -422,7 +435,7 @@ defmodule Google.Cloud.Kms.V1.ChecksummedData do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ChecksummedData",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data, 3, type: :bytes
@@ -434,7 +447,7 @@ defmodule Google.Cloud.Kms.V1.PublicKey do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.PublicKey",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :pem, 1, type: :string
@@ -464,10 +477,11 @@ defmodule Google.Cloud.Kms.V1.ImportJob.WrappingPublicKey do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ImportJob.WrappingPublicKey",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :pem, 1, type: :string
+  field :data, 2, type: :bytes, deprecated: false
 end
 
 defmodule Google.Cloud.Kms.V1.ImportJob do
@@ -475,7 +489,7 @@ defmodule Google.Cloud.Kms.V1.ImportJob do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ImportJob",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -522,6 +536,12 @@ defmodule Google.Cloud.Kms.V1.ImportJob do
     json_name: "publicKey",
     deprecated: false
 
+  field :public_key_format, 12,
+    type: Google.Cloud.Kms.V1.PublicKey.PublicKeyFormat,
+    json_name: "publicKeyFormat",
+    enum: true,
+    deprecated: false
+
   field :attestation, 8, type: Google.Cloud.Kms.V1.KeyOperationAttestation, deprecated: false
   field :crypto_key_backend, 11, type: :string, json_name: "cryptoKeyBackend", deprecated: false
 end
@@ -531,11 +551,20 @@ defmodule Google.Cloud.Kms.V1.ExternalProtectionLevelOptions do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ExternalProtectionLevelOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
-  field :external_key_uri, 1, type: :string, json_name: "externalKeyUri"
-  field :ekm_connection_key_path, 2, type: :string, json_name: "ekmConnectionKeyPath"
+  field :external_key_uri, 1, type: :string, json_name: "externalKeyUri", deprecated: false
+
+  field :ekm_connection_key_path, 2,
+    type: :string,
+    json_name: "ekmConnectionKeyPath",
+    deprecated: false
+
+  field :ekm_connection_backend_override, 3,
+    type: :string,
+    json_name: "ekmConnectionBackendOverride",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Kms.V1.KeyAccessJustificationsPolicy do
@@ -543,7 +572,7 @@ defmodule Google.Cloud.Kms.V1.KeyAccessJustificationsPolicy do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.KeyAccessJustificationsPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :allowed_access_reasons, 1,
@@ -558,7 +587,7 @@ defmodule Google.Cloud.Kms.V1.RetiredResource do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.RetiredResource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

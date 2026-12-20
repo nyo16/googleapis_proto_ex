@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.DataSourceParameter.Type do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datatransfer.v1.DataSourceParameter.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -23,7 +23,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.DataSource.AuthorizationType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datatransfer.v1.DataSource.AuthorizationType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :AUTHORIZATION_TYPE_UNSPECIFIED, 0
@@ -38,7 +38,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.DataSource.DataRefreshType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datatransfer.v1.DataSource.DataRefreshType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATA_REFRESH_TYPE_UNSPECIFIED, 0
@@ -52,7 +52,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListTransferRunsRequest.RunAttem
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListTransferRunsRequest.RunAttempt",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :RUN_ATTEMPT_UNSPECIFIED, 0
@@ -64,7 +64,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.DataSourceParameter do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.DataSourceParameter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :param_id, 1, type: :string, json_name: "paramId"
@@ -94,7 +94,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.DataSource do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.DataSource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -151,7 +151,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.GetDataSourceRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.GetDataSourceRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -162,7 +162,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListDataSourcesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListDataSourcesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -175,7 +175,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListDataSourcesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListDataSourcesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_sources, 1,
@@ -191,7 +191,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.CreateTransferConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.CreateTransferConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -211,7 +211,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.UpdateTransferConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.UpdateTransferConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :transfer_config, 1,
@@ -235,7 +235,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.GetTransferConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.GetTransferConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -246,7 +246,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.DeleteTransferConfigRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.DeleteTransferConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -257,7 +257,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.GetTransferRunRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.GetTransferRunRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -268,7 +268,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.DeleteTransferRunRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.DeleteTransferRunRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -279,7 +279,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListTransferConfigsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListTransferConfigsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -293,7 +293,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListTransferConfigsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListTransferConfigsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :transfer_configs, 1,
@@ -310,7 +310,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListTransferRunsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListTransferRunsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -334,7 +334,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListTransferRunsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListTransferRunsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :transfer_runs, 1,
@@ -351,7 +351,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListTransferLogsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListTransferLogsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -370,7 +370,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ListTransferLogsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ListTransferLogsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :transfer_messages, 1,
@@ -387,7 +387,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.CheckValidCredsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.CheckValidCredsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -398,7 +398,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.CheckValidCredsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.CheckValidCredsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :has_valid_creds, 1, type: :bool, json_name: "hasValidCreds"
@@ -409,7 +409,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ScheduleTransferRunsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ScheduleTransferRunsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -422,7 +422,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.ScheduleTransferRunsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.ScheduleTransferRunsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :runs, 1, repeated: true, type: Google.Cloud.Bigquery.Datatransfer.V1.TransferRun
@@ -433,7 +433,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.StartManualTransferRunsRequest.T
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.StartManualTransferRunsRequest.TimeRange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_time, 1, type: Google.Protobuf.Timestamp, json_name: "startTime"
@@ -445,7 +445,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.StartManualTransferRunsRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.StartManualTransferRunsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :time, 0
@@ -468,7 +468,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.StartManualTransferRunsResponse 
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.StartManualTransferRunsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :runs, 1, repeated: true, type: Google.Cloud.Bigquery.Datatransfer.V1.TransferRun
@@ -479,7 +479,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.EnrollDataSourcesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.EnrollDataSourcesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -491,7 +491,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.UnenrollDataSourcesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datatransfer.v1.UnenrollDataSourcesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -503,7 +503,7 @@ defmodule Google.Cloud.Bigquery.Datatransfer.V1.DataTransferService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.datatransfer.v1.DataTransferService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GetDataSource,
       Google.Cloud.Bigquery.Datatransfer.V1.GetDataSourceRequest,

@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.DataFormatOptions.TimestampOutputFormat do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.DataFormatOptions.TimestampOutputFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TIMESTAMP_OUTPUT_FORMAT_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.V2.DataFormatOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DataFormatOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :use_int64_timestamp, 1, type: :bool, json_name: "useInt64Timestamp", deprecated: false

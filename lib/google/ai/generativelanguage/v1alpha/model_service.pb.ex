@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GetModelRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GetModelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -14,7 +14,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListModelsRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListModelsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :page_size, 2, type: :int32, json_name: "pageSize"
@@ -26,7 +26,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListModelsResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListModelsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :models, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.Model
@@ -38,7 +38,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GetTunedModelRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GetTunedModelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -49,7 +49,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListTunedModelsRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListTunedModelsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :page_size, 1, type: :int32, json_name: "pageSize", deprecated: false
@@ -62,7 +62,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListTunedModelsResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListTunedModelsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tuned_models, 1,
@@ -78,7 +78,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CreateTunedModelRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CreateTunedModelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tuned_model_id, 1,
@@ -98,7 +98,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CreateTunedModelMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CreateTunedModelMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tuned_model, 5, type: :string, json_name: "tunedModel", deprecated: false
@@ -113,7 +113,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.UpdateTunedModelRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.UpdateTunedModelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tuned_model, 1,
@@ -132,7 +132,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.DeleteTunedModelRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.DeleteTunedModelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -143,7 +143,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ModelService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1alpha.ModelService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GetModel,
       Google.Ai.Generativelanguage.V1alpha.GetModelRequest,

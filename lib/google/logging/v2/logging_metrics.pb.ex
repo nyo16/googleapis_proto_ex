@@ -4,7 +4,7 @@ defmodule Google.Logging.V2.LogMetric.ApiVersion do
   use Protobuf,
     enum: true,
     full_name: "google.logging.v2.LogMetric.ApiVersion",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :V2, 0
@@ -17,7 +17,7 @@ defmodule Google.Logging.V2.LogMetric.LabelExtractorsEntry do
   use Protobuf,
     full_name: "google.logging.v2.LogMetric.LabelExtractorsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -29,7 +29,7 @@ defmodule Google.Logging.V2.LogMetric do
 
   use Protobuf,
     full_name: "google.logging.v2.LogMetric",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -75,7 +75,7 @@ defmodule Google.Logging.V2.ListLogMetricsRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.ListLogMetricsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -88,7 +88,7 @@ defmodule Google.Logging.V2.ListLogMetricsResponse do
 
   use Protobuf,
     full_name: "google.logging.v2.ListLogMetricsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metrics, 1, repeated: true, type: Google.Logging.V2.LogMetric
@@ -100,7 +100,7 @@ defmodule Google.Logging.V2.GetLogMetricRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.GetLogMetricRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metric_name, 1, type: :string, json_name: "metricName", deprecated: false
@@ -111,7 +111,7 @@ defmodule Google.Logging.V2.CreateLogMetricRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.CreateLogMetricRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -123,7 +123,7 @@ defmodule Google.Logging.V2.UpdateLogMetricRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.UpdateLogMetricRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metric_name, 1, type: :string, json_name: "metricName", deprecated: false
@@ -135,7 +135,7 @@ defmodule Google.Logging.V2.DeleteLogMetricRequest do
 
   use Protobuf,
     full_name: "google.logging.v2.DeleteLogMetricRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metric_name, 1, type: :string, json_name: "metricName", deprecated: false
@@ -146,7 +146,7 @@ defmodule Google.Logging.V2.MetricsServiceV2.Service do
 
   use GRPC.Service,
     name: "google.logging.v2.MetricsServiceV2",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListLogMetrics,
       Google.Logging.V2.ListLogMetricsRequest,

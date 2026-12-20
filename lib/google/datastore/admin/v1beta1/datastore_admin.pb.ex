@@ -4,7 +4,7 @@ defmodule Google.Datastore.Admin.V1beta1.OperationType do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.admin.v1beta1.OperationType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OPERATION_TYPE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Datastore.Admin.V1beta1.CommonMetadata.State do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.admin.v1beta1.CommonMetadata.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -37,7 +37,7 @@ defmodule Google.Datastore.Admin.V1beta1.CommonMetadata.LabelsEntry do
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.CommonMetadata.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -49,7 +49,7 @@ defmodule Google.Datastore.Admin.V1beta1.CommonMetadata do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.CommonMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_time, 1, type: Google.Protobuf.Timestamp, json_name: "startTime"
@@ -73,7 +73,7 @@ defmodule Google.Datastore.Admin.V1beta1.Progress do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.Progress",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :work_completed, 1, type: :int64, json_name: "workCompleted"
@@ -86,7 +86,7 @@ defmodule Google.Datastore.Admin.V1beta1.ExportEntitiesRequest.LabelsEntry do
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.ExportEntitiesRequest.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -98,7 +98,7 @@ defmodule Google.Datastore.Admin.V1beta1.ExportEntitiesRequest do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.ExportEntitiesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId"
@@ -121,7 +121,7 @@ defmodule Google.Datastore.Admin.V1beta1.ImportEntitiesRequest.LabelsEntry do
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.ImportEntitiesRequest.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -133,7 +133,7 @@ defmodule Google.Datastore.Admin.V1beta1.ImportEntitiesRequest do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.ImportEntitiesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId"
@@ -155,7 +155,7 @@ defmodule Google.Datastore.Admin.V1beta1.ExportEntitiesResponse do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.ExportEntitiesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :output_url, 1, type: :string, json_name: "outputUrl"
@@ -166,7 +166,7 @@ defmodule Google.Datastore.Admin.V1beta1.ExportEntitiesMetadata do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.ExportEntitiesMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :common, 1, type: Google.Datastore.Admin.V1beta1.CommonMetadata
@@ -191,7 +191,7 @@ defmodule Google.Datastore.Admin.V1beta1.ImportEntitiesMetadata do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.ImportEntitiesMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :common, 1, type: Google.Datastore.Admin.V1beta1.CommonMetadata
@@ -216,7 +216,7 @@ defmodule Google.Datastore.Admin.V1beta1.EntityFilter do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1beta1.EntityFilter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kinds, 1, repeated: true, type: :string
@@ -228,7 +228,7 @@ defmodule Google.Datastore.Admin.V1beta1.DatastoreAdmin.Service do
 
   use GRPC.Service,
     name: "google.datastore.admin.v1beta1.DatastoreAdmin",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :ExportEntities,
       Google.Datastore.Admin.V1beta1.ExportEntitiesRequest,

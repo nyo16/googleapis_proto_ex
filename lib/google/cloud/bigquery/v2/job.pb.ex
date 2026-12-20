@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.ListJobsRequest.Projection do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ListJobsRequest.Projection",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :minimal, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.V2.ListJobsRequest.StateFilter do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ListJobsRequest.StateFilter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :done, 0
@@ -36,7 +36,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryRequest.JobCreationMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.QueryRequest.JobCreationMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :JOB_CREATION_MODE_UNSPECIFIED, 0
@@ -44,12 +44,26 @@ defmodule Google.Cloud.Bigquery.V2.QueryRequest.JobCreationMode do
   field :JOB_CREATION_OPTIONAL, 2
 end
 
+defmodule Google.Cloud.Bigquery.V2.QueryRequest.QueryResultsFormat do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.cloud.bigquery.v2.QueryRequest.QueryResultsFormat",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :QUERY_RESULTS_FORMAT_UNSPECIFIED, 0
+  field :STRUCT_ENCODING, 1
+  field :ARROW, 2
+end
+
 defmodule Google.Cloud.Bigquery.V2.Job do
   @moduledoc false
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Job",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string, deprecated: false
@@ -79,7 +93,7 @@ defmodule Google.Cloud.Bigquery.V2.CancelJobRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.CancelJobRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -92,7 +106,7 @@ defmodule Google.Cloud.Bigquery.V2.JobCancelResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobCancelResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string
@@ -104,7 +118,7 @@ defmodule Google.Cloud.Bigquery.V2.GetJobRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetJobRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -117,7 +131,7 @@ defmodule Google.Cloud.Bigquery.V2.InsertJobRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.InsertJobRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId"
@@ -129,7 +143,7 @@ defmodule Google.Cloud.Bigquery.V2.DeleteJobRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DeleteJobRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -142,7 +156,7 @@ defmodule Google.Cloud.Bigquery.V2.ListJobsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListJobsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId"
@@ -167,7 +181,7 @@ defmodule Google.Cloud.Bigquery.V2.ListFormatJob do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListFormatJob",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :id, 1, type: :string
@@ -187,7 +201,7 @@ defmodule Google.Cloud.Bigquery.V2.JobList do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :etag, 1, type: :string
@@ -202,7 +216,7 @@ defmodule Google.Cloud.Bigquery.V2.GetQueryResultsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetQueryResultsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -224,7 +238,7 @@ defmodule Google.Cloud.Bigquery.V2.GetQueryResultsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetQueryResultsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string
@@ -254,7 +268,7 @@ defmodule Google.Cloud.Bigquery.V2.PostQueryRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PostQueryRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -267,7 +281,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryRequest.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryRequest.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -279,8 +293,10 @@ defmodule Google.Cloud.Bigquery.V2.QueryRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
+
+  oneof :results_format_serialization_options, 0
 
   field :kind, 2, type: :string
   field :query, 3, type: :string, deprecated: false
@@ -375,6 +391,18 @@ defmodule Google.Cloud.Bigquery.V2.QueryRequest do
     type: :bool,
     json_name: "writeIncrementalResults",
     deprecated: false
+
+  field :query_results_format, 29,
+    type: Google.Cloud.Bigquery.V2.QueryRequest.QueryResultsFormat,
+    json_name: "queryResultsFormat",
+    enum: true,
+    deprecated: false
+
+  field :arrow_serialization_options, 30,
+    type: Google.Cloud.Bigquery.V2.ArrowSerializationOptions,
+    json_name: "arrowSerializationOptions",
+    oneof: 0,
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.V2.QueryResponse do
@@ -382,8 +410,12 @@ defmodule Google.Cloud.Bigquery.V2.QueryResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
+
+  oneof :results_schema, 0
+
+  oneof :results, 1
 
   field :kind, 1, type: :string
   field :schema, 2, type: Google.Cloud.Bigquery.V2.TableSchema
@@ -452,6 +484,21 @@ defmodule Google.Cloud.Bigquery.V2.QueryResponse do
     type: :int64,
     json_name: "endTime",
     deprecated: false
+
+  field :arrow_schema, 23,
+    type: Google.Cloud.Bigquery.V2.ArrowSchema,
+    json_name: "arrowSchema",
+    oneof: 0,
+    deprecated: false
+
+  field :arrow_record_batch, 24,
+    type: Google.Cloud.Bigquery.V2.ArrowRecordBatch,
+    json_name: "arrowRecordBatch",
+    oneof: 1,
+    deprecated: false
+
+  field :page_row_count, 25, type: :int64, json_name: "pageRowCount", deprecated: false
+  field :statement_type, 26, type: :string, json_name: "statementType", deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.V2.JobService.Service do
@@ -459,7 +506,7 @@ defmodule Google.Cloud.Bigquery.V2.JobService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.v2.JobService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CancelJob,
       Google.Cloud.Bigquery.V2.CancelJobRequest,
