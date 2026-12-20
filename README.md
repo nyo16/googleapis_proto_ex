@@ -40,11 +40,18 @@ Add `googleapis_proto_ex` to your list of dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:googleapis_proto_ex, "~> 0.4"},
-    {:grpc, "~> 1.0"}
+    {:googleapis_proto_ex, "~> 0.5"},
+    {:grpc, "~> 1.1"},
+    # grpc ships no HTTP/2 client of its own; Gun is its default adapter
+    {:gun, "~> 2.7.0"}
   ]
 end
 ```
+
+`gun` is an optional dependency of `grpc`, so without it `GRPC.Stub.connect/2`
+fails with `GRPC.Client.Adapters.Gun is not available`. To use Mint instead,
+depend on `{:mint, "~> 1.9"}` and pass `adapter: GRPC.Client.Adapters.Mint` to
+`GRPC.Stub.connect/2`.
 
 ## Usage
 
@@ -67,11 +74,11 @@ If you want to update the protobuf files or contribute to this project, you'll n
 
 ### Prerequisites
 
-1. **Elixir** (>= 1.15)
+1. **Elixir** (>= 1.18)
 2. **Mix** 
 3. **Git**
 4. **protoc** (Protocol Buffer Compiler) - uses your system `protoc` if present, otherwise downloads a pinned version
-5. **protoc-gen-elixir** plugin - automatically installed by the script (resolved even behind asdf/rtx shims)
+5. **protoc-gen-elixir** plugin - automatically installed by the script at the `protobuf` version locked in `mix.lock` (resolved even behind asdf/rtx shims)
 
 ### Updating Protobuf Files
 
@@ -87,20 +94,22 @@ chmod +x update-protos.sh
 
 ### What the Update Script Does
 
-1. **Installs dependencies**: Automatically installs the `protoc-gen-elixir` plugin if not present
+1. **Installs dependencies**: Automatically installs the `protoc-gen-elixir` plugin when it is missing or does not match the `protobuf` version locked in `mix.lock`
 2. **Resolves protoc**: Prefers a system `protoc`; falls back to downloading a pinned version (override with `PROTOC_VERSION=xx.y`)
 3. **Clones googleapis**: Shallow-clones (or updates) the latest Google API definitions
 4. **Generates Elixir code**: Compiles `.proto` files into Elixir modules with gRPC support, skipping types provided by the `protobuf`/`googleapis` deps
 5. **Flattens & cleans**: Collapses the duplicated package directories that protobuf ≥ 0.16 emits, and removes any inherited types
-6. **Cross-platform support**: Works on macOS (Intel/ARM) and Linux (x86_64/ARM64)
+6. **Formats**: Runs `mix format` so the generated files pass `mix format --check-formatted`
+7. **Cross-platform support**: Works on macOS (Intel/ARM) and Linux (x86_64/ARM64)
 
 ### Manual Installation of protoc-gen-elixir
 
-If you prefer to install the Elixir protoc plugin manually:
+If you prefer to install the Elixir protoc plugin manually, install the same
+version as the `protobuf` entry in `mix.lock` (the script rejects any other):
 
 ```bash
-# Install the protobuf escript globally
-mix escript.install hex protobuf
+# Install the protobuf escript globally (X.Y.Z = the protobuf version in mix.lock)
+mix escript.install hex protobuf X.Y.Z
 
 # The plugin will be installed to ~/.mix/escripts/protoc-gen-elixir
 # Make sure ~/.mix/escripts is in your PATH
@@ -137,8 +146,8 @@ googleapis_proto_ex/
 
 This package depends on:
 
-- **protobuf** (~> 0.17) - Elixir Protocol Buffer implementation (provides `Google.Protobuf.*`)
-- **grpc** (~> 1.0) - Elixir gRPC implementation; transitively provides the `googleapis` package (`Google.Api.*`, `Google.Rpc.*`, `Google.Type.*`, `Google.Longrunning.*`)
+- **protobuf** (~> 0.17, >= 0.17.1) - Elixir Protocol Buffer implementation (provides `Google.Protobuf.*`)
+- **grpc** (~> 1.1) - Elixir gRPC implementation; transitively provides the `googleapis` package (`Google.Api.*`, `Google.Rpc.*`, `Google.Type.*`, `Google.Longrunning.*`)
 
 ## Troubleshooting
 
@@ -148,9 +157,10 @@ chmod +x update-protos.sh
 ```
 
 ### Missing protoc-gen-elixir
-The script will automatically install it, but you can also install manually:
+The script will automatically install it, but you can also install manually
+(X.Y.Z = the `protobuf` version in `mix.lock`):
 ```bash
-mix escript.install hex protobuf --force
+mix escript.install hex protobuf X.Y.Z --force
 ```
 
 ### Platform Support
@@ -171,6 +181,17 @@ If you encounter compilation issues, try:
 3. Update protobuf files if needed: `./update-protos.sh`  
 4. Run tests: `mix test`
 5. Submit a pull request
+
+CI (`.github/workflows/ci.yml`) runs the tests on every supported Elixir/OTP
+pair and against the newest dependency versions `mix.exs` admits, and checks
+formatting, `mix.lock` hygiene, Hex advisories, the docs build and the Hex
+package.
+
+### Releasing
+
+Pushing a `vX.Y.Z` tag publishes the package and its docs to Hex once the
+required CI jobs pass. The tag must match `version` in `mix.exs`, and the
+repository needs a `hex` environment holding a `HEX_API_KEY` secret.
 
 ## License
 
