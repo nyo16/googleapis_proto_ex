@@ -16,7 +16,7 @@ echo_error() { echo "${RED}[ERROR]${NC} $1"; }
 
 # Fallback protoc version downloaded only when no system `protoc` is found.
 # Override with: PROTOC_VERSION=xx.y ./update-protos.sh
-PROTOC_VERSION="${PROTOC_VERSION:-33.1}"
+PROTOC_VERSION="${PROTOC_VERSION:-37.1}"
 
 DIR="$( cd "$( dirname "$0" )" && pwd )"
 TMP_DIR=$DIR/staging_folder
@@ -28,35 +28,54 @@ echo_info "Working directory: $DIR"
 echo_info "Staging directory: $TMP_DIR"
 
 # --- Locate the protoc-gen-elixir plugin ---------------------------------
+# The plugin must be the same version as the :protobuf runtime locked in
+# mix.lock. Escripts are installed per Elixir install, so a stale one left
+# behind by an older toolchain would otherwise silently generate code for a
+# different library version than the one this package compiles against.
+PROTOBUF_VERSION="$(sed -n 's/^ *"protobuf": {:hex, :protobuf, "\([^"]*\)".*/\1/p' "$DIR/mix.lock")"
+if [ -z "$PROTOBUF_VERSION" ]; then
+    echo_error "Could not read the :protobuf version from mix.lock (run 'mix deps.get')."
+    exit 1
+fi
+
 # Resolve the escript, preferring a CONCRETE install over a version-manager
 # shim. asdf/rtx shims for `protoc-gen-elixir` fail with "No version is set"
 # until `asdf reshim` runs, so we point protoc straight at the real escript.
 [ -n "$MIX_HOME" ] || MIX_HOME=$HOME/.mix
 
+# Succeeds when $1 is a protoc-gen-elixir escript of the locked version.
+plugin_matches() {
+    [ -f "$1" ] && [ "$("$1" --version 2>/dev/null)" = "$PROTOBUF_VERSION" ]
+}
+
+# Prints the first matching escript, or nothing. Always returns 0 so that a
+# miss does not abort the script under `set -e` before the install below.
 find_plugin() {
     # 1. Concrete escript for the active asdf/rtx-managed Elixir.
     if command -v asdf >/dev/null 2>&1; then
         _p="$(asdf where elixir 2>/dev/null)/.mix/escripts/protoc-gen-elixir"
-        [ -f "$_p" ] && { echo "$_p"; return 0; }
+        plugin_matches "$_p" && { echo "$_p"; return 0; }
     fi
     # 2. Standard Mix escripts locations.
     for _p in "$MIX_HOME/escripts/protoc-gen-elixir" "$HOME/.mix/escripts/protoc-gen-elixir"; do
-        [ -f "$_p" ] && { echo "$_p"; return 0; }
+        plugin_matches "$_p" && { echo "$_p"; return 0; }
     done
     # 3. Last resort: whatever is on PATH (may be a shim).
-    command -v protoc-gen-elixir 2>/dev/null
+    _p="$(command -v protoc-gen-elixir 2>/dev/null)" || return 0
+    plugin_matches "$_p" && echo "$_p"
+    return 0
 }
 
-echo_info "Checking for protoc-gen-elixir plugin..."
+echo_info "Checking for protoc-gen-elixir $PROTOBUF_VERSION (locked in mix.lock)..."
 PLUGIN_PATH="$(find_plugin)"
 if [ -z "$PLUGIN_PATH" ]; then
-    echo_info "Installing protoc-gen-elixir plugin via Hex..."
-    mix escript.install hex protobuf --force
+    echo_info "Installing protoc-gen-elixir $PROTOBUF_VERSION via Hex..."
+    mix escript.install hex protobuf "$PROTOBUF_VERSION" --force
     command -v asdf >/dev/null 2>&1 && asdf reshim elixir >/dev/null 2>&1 || true
     PLUGIN_PATH="$(find_plugin)"
 fi
-if [ -z "$PLUGIN_PATH" ] || { [ ! -f "$PLUGIN_PATH" ] && [ ! -x "$PLUGIN_PATH" ]; }; then
-    echo_error "Could not locate the protoc-gen-elixir escript."
+if [ -z "$PLUGIN_PATH" ]; then
+    echo_error "Could not locate a protoc-gen-elixir $PROTOBUF_VERSION escript."
     exit 1
 fi
 echo_info "Using protoc-gen-elixir: $PLUGIN_PATH"
@@ -65,7 +84,7 @@ echo_info "Using protoc-gen-elixir: $PLUGIN_PATH"
 # Prefer a system protoc (kept current via brew/apt); fall back to a pinned
 # download only when none is available. protoc auto-resolves the well-known
 # google/protobuf/*.proto imports from its own bundled include directory.
-mkdir -p $TMP_DIR
+mkdir -p "$TMP_DIR"
 if command -v protoc >/dev/null 2>&1; then
     PROTOC=protoc
     echo_info "Using system protoc: $(protoc --version)"
@@ -85,43 +104,42 @@ else
     if [ ! -d "$PROTOC_PATH" ]; then
         echo_info "Downloading protoc ${PROTOC_VERSION} ($PA)..."
         if command -v curl >/dev/null 2>&1; then
-            curl -L -o $TMP_DIR/protoc.zip "$PROTOC_URL"
+            curl -fL -o "$TMP_DIR/protoc.zip" "$PROTOC_URL"
         elif command -v wget >/dev/null 2>&1; then
-            wget -O $TMP_DIR/protoc.zip "$PROTOC_URL"
+            wget -O "$TMP_DIR/protoc.zip" "$PROTOC_URL"
         else
             echo_error "Neither curl nor wget found. Please install one of them."; exit 1
         fi
-        unzip -q $TMP_DIR/protoc.zip -d $PROTOC_PATH
-        rm $TMP_DIR/protoc.zip
+        unzip -q "$TMP_DIR/protoc.zip" -d "$PROTOC_PATH"
+        rm "$TMP_DIR/protoc.zip"
         echo_info "Protoc installed at $PROTOC_PATH"
     fi
-    echo_info "Using downloaded protoc: $($PROTOC --version)"
+    echo_info "Using downloaded protoc: $("$PROTOC" --version)"
 fi
 
 # --- Sync googleapis source ----------------------------------------------
 echo_info "Setting up googleapis repository..."
 if [ ! -d "$GOOGLEAPIS_PATH" ]; then
     echo_info "Cloning googleapis repository (shallow)..."
-    git clone --depth 1 https://github.com/googleapis/googleapis.git $GOOGLEAPIS_PATH
+    git clone --depth 1 https://github.com/googleapis/googleapis.git "$GOOGLEAPIS_PATH"
 else
     echo_info "Updating existing googleapis checkout..."
-    (cd $GOOGLEAPIS_PATH && git pull --ff-only)
+    (cd "$GOOGLEAPIS_PATH" && git pull --ff-only)
 fi
 
 # --- Reset output ---------------------------------------------------------
 echo_info "Cleaning up old generated files..."
-rm -rf $OUT
-mkdir -p $OUT
+rm -rf "$OUT"
+mkdir -p "$OUT"
 echo_info "Output directory prepared: $OUT"
 
 # Generate Elixir + gRPC stubs for every .proto found under the given root(s).
 # A single include path (the googleapis root) keeps each file's canonical name
 # consistent between command-line and imports, which protoc requires.
 gen_tree() {
-    $PROTOC -I "$GOOGLEAPIS_PATH" \
+    find "$@" -name '*.proto' -exec "$PROTOC" -I "$GOOGLEAPIS_PATH" \
         --plugin=protoc-gen-elixir="$PLUGIN_PATH" \
-        --elixir_out=plugins=grpc:"$OUT" \
-        $(find "$@" -name '*.proto')
+        --elixir_out=plugins=grpc:"$OUT" {} +
 }
 
 echo_info "Generating Elixir code from protobuf files..."
@@ -146,43 +164,43 @@ echo_info "Generating google/api gap types absent from :googleapis (metric/monit
 # NOTE: launch_stage.proto is intentionally NOT generated — Google.Api.LaunchStage
 # is provided by :googleapis and metric/monitored_resource reference it from there.
 gen_tree \
-    $GOOGLEAPIS_PATH/google/api/label.proto \
-    $GOOGLEAPIS_PATH/google/api/distribution.proto \
-    $GOOGLEAPIS_PATH/google/api/metric.proto \
-    $GOOGLEAPIS_PATH/google/api/monitored_resource.proto
+    "$GOOGLEAPIS_PATH/google/api/label.proto" \
+    "$GOOGLEAPIS_PATH/google/api/distribution.proto" \
+    "$GOOGLEAPIS_PATH/google/api/metric.proto" \
+    "$GOOGLEAPIS_PATH/google/api/monitored_resource.proto"
 
 echo_info "Generating IAM v1 (google/iam/v1)..."
-gen_tree $GOOGLEAPIS_PATH/google/iam/v1
+gen_tree "$GOOGLEAPIS_PATH/google/iam/v1"
 
 echo_info "Generating Cloud Logging (google/logging, all)..."
-gen_tree $GOOGLEAPIS_PATH/google/logging
+gen_tree "$GOOGLEAPIS_PATH/google/logging"
 
 echo_info "Generating Google Datastore (all versions)..."
-gen_tree $GOOGLEAPIS_PATH/google/datastore
+gen_tree "$GOOGLEAPIS_PATH/google/datastore"
 
 echo_info "Generating Google Pub/Sub v1 (incl. Schema)..."
-gen_tree $GOOGLEAPIS_PATH/google/pubsub/v1
+gen_tree "$GOOGLEAPIS_PATH/google/pubsub/v1"
 
 echo_info "Generating Google Storage v1..."
-gen_tree $GOOGLEAPIS_PATH/google/storage/v1
+gen_tree "$GOOGLEAPIS_PATH/google/storage/v1"
 
 echo_info "Generating Google Cloud KMS v1..."
-gen_tree $GOOGLEAPIS_PATH/google/cloud/kms/v1
+gen_tree "$GOOGLEAPIS_PATH/google/cloud/kms/v1"
 
 echo_info "Generating Google Cloud Tasks v2..."
-gen_tree $GOOGLEAPIS_PATH/google/cloud/tasks/v2
+gen_tree "$GOOGLEAPIS_PATH/google/cloud/tasks/v2"
 
 echo_info "Generating Google Cloud Secret Manager (all versions)..."
-gen_tree $GOOGLEAPIS_PATH/google/cloud/secretmanager
+gen_tree "$GOOGLEAPIS_PATH/google/cloud/secretmanager"
 
 echo_info "Generating Google Cloud Bigtable (all versions)..."
-gen_tree $GOOGLEAPIS_PATH/google/bigtable
+gen_tree "$GOOGLEAPIS_PATH/google/bigtable"
 
 echo_info "Generating Google AI Generative Language (all versions)..."
-gen_tree $GOOGLEAPIS_PATH/google/ai/generativelanguage
+gen_tree "$GOOGLEAPIS_PATH/google/ai/generativelanguage"
 
 echo_info "Generating Google Cloud BigQuery (all versions, incl. Storage v1)..."
-gen_tree $GOOGLEAPIS_PATH/google/cloud/bigquery
+gen_tree "$GOOGLEAPIS_PATH/google/cloud/bigquery"
 
 # --- Flatten duplicated package directories -------------------------------
 # protobuf >= 0.16 names each output file "<package_path>/<proto_file_path>",
@@ -217,7 +235,15 @@ find "$OUT" -type d -empty -delete
 # Belt-and-suspenders: ensure no google.protobuf.* well-known types ever ship
 # from this package, even if a future proto graph drags one in.
 echo_info "Removing any generated google.protobuf well-known types (provided by :protobuf)..."
-rm -rf $OUT/google/protobuf $OUT/protobuf
+rm -rf "$OUT/google/protobuf" "$OUT/protobuf"
+
+# --- Format ---------------------------------------------------------------
+# protoc-gen-elixir's raw output is not always `mix format`-clean (a .proto
+# holding only extensions yields a file with a lone newline), so normalize it
+# to keep `mix format --check-formatted` green. The formatter rules come from
+# the :protobuf dep, hence the deps.get.
+echo_info "Formatting generated files..."
+(cd "$DIR" && mix deps.get && mix format)
 
 echo_info "Protobuf generation completed successfully!"
 echo_info "Generated files are in: $OUT"
