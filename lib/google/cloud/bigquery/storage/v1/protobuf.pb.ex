@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ProtoSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ProtoSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :proto_descriptor, 1, type: Google.Protobuf.DescriptorProto, json_name: "protoDescriptor"
@@ -14,7 +14,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ProtoRows do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ProtoRows",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :serialized_rows, 1, repeated: true, type: :bytes, json_name: "serializedRows"

@@ -4,7 +4,7 @@ defmodule Google.Datastore.V1beta3.CommitRequest.Mode do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.v1beta3.CommitRequest.Mode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Datastore.V1beta3.ReadOptions.ReadConsistency do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.v1beta3.ReadOptions.ReadConsistency",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :READ_CONSISTENCY_UNSPECIFIED, 0
@@ -31,7 +31,7 @@ defmodule Google.Datastore.V1beta3.LookupRequest do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.LookupRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 8, type: :string, json_name: "projectId"
@@ -44,7 +44,7 @@ defmodule Google.Datastore.V1beta3.LookupResponse do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.LookupResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :found, 1, repeated: true, type: Google.Datastore.V1beta3.EntityResult
@@ -57,7 +57,7 @@ defmodule Google.Datastore.V1beta3.RunQueryRequest do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.RunQueryRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :query_type, 0
@@ -74,7 +74,7 @@ defmodule Google.Datastore.V1beta3.RunQueryResponse do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.RunQueryResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :batch, 1, type: Google.Datastore.V1beta3.QueryResultBatch
@@ -86,7 +86,7 @@ defmodule Google.Datastore.V1beta3.BeginTransactionRequest do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.BeginTransactionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 8, type: :string, json_name: "projectId"
@@ -101,7 +101,7 @@ defmodule Google.Datastore.V1beta3.BeginTransactionResponse do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.BeginTransactionResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :transaction, 1, type: :bytes
@@ -112,7 +112,7 @@ defmodule Google.Datastore.V1beta3.RollbackRequest do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.RollbackRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 8, type: :string, json_name: "projectId"
@@ -124,7 +124,7 @@ defmodule Google.Datastore.V1beta3.RollbackResponse do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.RollbackResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -133,7 +133,7 @@ defmodule Google.Datastore.V1beta3.CommitRequest do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.CommitRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :transaction_selector, 0
@@ -149,7 +149,7 @@ defmodule Google.Datastore.V1beta3.CommitResponse do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.CommitResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mutation_results, 3,
@@ -165,7 +165,7 @@ defmodule Google.Datastore.V1beta3.AllocateIdsRequest do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.AllocateIdsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 8, type: :string, json_name: "projectId"
@@ -177,7 +177,7 @@ defmodule Google.Datastore.V1beta3.AllocateIdsResponse do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.AllocateIdsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :keys, 1, repeated: true, type: Google.Datastore.V1beta3.Key
@@ -188,7 +188,7 @@ defmodule Google.Datastore.V1beta3.ReserveIdsRequest do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.ReserveIdsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 8, type: :string, json_name: "projectId"
@@ -201,7 +201,7 @@ defmodule Google.Datastore.V1beta3.ReserveIdsResponse do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.ReserveIdsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -210,7 +210,7 @@ defmodule Google.Datastore.V1beta3.Mutation do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.Mutation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :operation, 0
@@ -229,7 +229,7 @@ defmodule Google.Datastore.V1beta3.MutationResult do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.MutationResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 3, type: Google.Datastore.V1beta3.Key
@@ -242,7 +242,7 @@ defmodule Google.Datastore.V1beta3.ReadOptions do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.ReadOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :consistency_type, 0
@@ -261,7 +261,7 @@ defmodule Google.Datastore.V1beta3.TransactionOptions.ReadWrite do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.TransactionOptions.ReadWrite",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :previous_transaction, 1, type: :bytes, json_name: "previousTransaction"
@@ -272,7 +272,7 @@ defmodule Google.Datastore.V1beta3.TransactionOptions.ReadOnly do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.TransactionOptions.ReadOnly",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -281,7 +281,7 @@ defmodule Google.Datastore.V1beta3.TransactionOptions do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.TransactionOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :mode, 0
@@ -302,7 +302,7 @@ defmodule Google.Datastore.V1beta3.Datastore.Service do
 
   use GRPC.Service,
     name: "google.datastore.v1beta3.Datastore",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :Lookup, Google.Datastore.V1beta3.LookupRequest, Google.Datastore.V1beta3.LookupResponse
 

@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.CreateMetastorePartitionRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.CreateMetastorePartitionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.BatchCreateMetastorePartitionsReq
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.BatchCreateMetastorePartitionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -42,7 +42,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.BatchCreateMetastorePartitionsRes
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.BatchCreateMetastorePartitionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :partitions, 1,
@@ -55,7 +55,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.BatchDeleteMetastorePartitionsReq
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.BatchDeleteMetastorePartitionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -74,7 +74,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.UpdateMetastorePartitionRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.UpdateMetastorePartitionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metastore_partition, 1,
@@ -93,7 +93,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.BatchUpdateMetastorePartitionsReq
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.BatchUpdateMetastorePartitionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -111,7 +111,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.BatchUpdateMetastorePartitionsRes
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.BatchUpdateMetastorePartitionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :partitions, 1,
@@ -124,7 +124,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.ListMetastorePartitionsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.ListMetastorePartitionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -137,7 +137,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.ListMetastorePartitionsResponse d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.ListMetastorePartitionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :response, 0
@@ -154,7 +154,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.StreamMetastorePartitionsRequest 
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.StreamMetastorePartitionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -176,7 +176,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.StreamMetastorePartitionsResponse
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.StreamMetastorePartitionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :total_partitions_streamed_count, 2,
@@ -193,7 +193,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.BatchSizeTooLargeError do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.BatchSizeTooLargeError",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :max_batch_size, 1, type: :int64, json_name: "maxBatchSize"
@@ -205,7 +205,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.MetastorePartitionService.Service
 
   use GRPC.Service,
     name: "google.cloud.bigquery.storage.v1beta.MetastorePartitionService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :BatchCreateMetastorePartitions,
       Google.Cloud.Bigquery.Storage.V1beta.BatchCreateMetastorePartitionsRequest,

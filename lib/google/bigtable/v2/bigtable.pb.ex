@@ -4,7 +4,7 @@ defmodule Google.Bigtable.V2.ReadRowsRequest.RequestStatsView do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.v2.ReadRowsRequest.RequestStatsView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :REQUEST_STATS_VIEW_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Bigtable.V2.ReadChangeStreamResponse.DataChange.Type do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.v2.ReadChangeStreamResponse.DataChange.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Bigtable.V2.ReadRowsRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: :string, json_name: "tableName", deprecated: false
@@ -65,7 +65,7 @@ defmodule Google.Bigtable.V2.ReadRowsResponse.CellChunk do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadRowsResponse.CellChunk",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :row_status, 0
@@ -86,7 +86,7 @@ defmodule Google.Bigtable.V2.ReadRowsResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :chunks, 1, repeated: true, type: Google.Bigtable.V2.ReadRowsResponse.CellChunk
@@ -99,7 +99,7 @@ defmodule Google.Bigtable.V2.SampleRowKeysRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.SampleRowKeysRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: :string, json_name: "tableName", deprecated: false
@@ -123,7 +123,7 @@ defmodule Google.Bigtable.V2.SampleRowKeysResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.SampleRowKeysResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_key, 1, type: :bytes, json_name: "rowKey"
@@ -135,7 +135,7 @@ defmodule Google.Bigtable.V2.MutateRowRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.MutateRowRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: :string, json_name: "tableName", deprecated: false
@@ -156,7 +156,7 @@ defmodule Google.Bigtable.V2.MutateRowResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.MutateRowResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -165,7 +165,7 @@ defmodule Google.Bigtable.V2.MutateRowsRequest.Entry do
 
   use Protobuf,
     full_name: "google.bigtable.v2.MutateRowsRequest.Entry",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_key, 1, type: :bytes, json_name: "rowKey"
@@ -178,7 +178,7 @@ defmodule Google.Bigtable.V2.MutateRowsRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.MutateRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: :string, json_name: "tableName", deprecated: false
@@ -201,7 +201,7 @@ defmodule Google.Bigtable.V2.MutateRowsResponse.Entry do
 
   use Protobuf,
     full_name: "google.bigtable.v2.MutateRowsResponse.Entry",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :index, 1, type: :int64
@@ -213,7 +213,7 @@ defmodule Google.Bigtable.V2.MutateRowsResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.MutateRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :entries, 1, repeated: true, type: Google.Bigtable.V2.MutateRowsResponse.Entry
@@ -229,7 +229,7 @@ defmodule Google.Bigtable.V2.RateLimitInfo do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RateLimitInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :period, 1, type: Google.Protobuf.Duration
@@ -241,7 +241,7 @@ defmodule Google.Bigtable.V2.CheckAndMutateRowRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.CheckAndMutateRowRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: :string, json_name: "tableName", deprecated: false
@@ -271,7 +271,7 @@ defmodule Google.Bigtable.V2.CheckAndMutateRowResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.CheckAndMutateRowResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :predicate_matched, 1, type: :bool, json_name: "predicateMatched"
@@ -282,7 +282,7 @@ defmodule Google.Bigtable.V2.PingAndWarmRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.PingAndWarmRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -294,7 +294,7 @@ defmodule Google.Bigtable.V2.PingAndWarmResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.PingAndWarmResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -303,7 +303,7 @@ defmodule Google.Bigtable.V2.ReadModifyWriteRowRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadModifyWriteRowRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: :string, json_name: "tableName", deprecated: false
@@ -323,7 +323,7 @@ defmodule Google.Bigtable.V2.ReadModifyWriteRowResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadModifyWriteRowResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row, 1, type: Google.Bigtable.V2.Row
@@ -334,7 +334,7 @@ defmodule Google.Bigtable.V2.GenerateInitialChangeStreamPartitionsRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.GenerateInitialChangeStreamPartitionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: :string, json_name: "tableName", deprecated: false
@@ -346,7 +346,7 @@ defmodule Google.Bigtable.V2.GenerateInitialChangeStreamPartitionsResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.GenerateInitialChangeStreamPartitionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :partition, 1, type: Google.Bigtable.V2.StreamPartition
@@ -357,7 +357,7 @@ defmodule Google.Bigtable.V2.ReadChangeStreamRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadChangeStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :start_from, 0
@@ -381,7 +381,7 @@ defmodule Google.Bigtable.V2.ReadChangeStreamResponse.MutationChunk.ChunkInfo do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadChangeStreamResponse.MutationChunk.ChunkInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :chunked_value_size, 1, type: :int32, json_name: "chunkedValueSize"
@@ -394,7 +394,7 @@ defmodule Google.Bigtable.V2.ReadChangeStreamResponse.MutationChunk do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadChangeStreamResponse.MutationChunk",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :chunk_info, 1,
@@ -409,7 +409,7 @@ defmodule Google.Bigtable.V2.ReadChangeStreamResponse.DataChange do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadChangeStreamResponse.DataChange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 1, type: Google.Bigtable.V2.ReadChangeStreamResponse.DataChange.Type, enum: true
@@ -435,7 +435,7 @@ defmodule Google.Bigtable.V2.ReadChangeStreamResponse.Heartbeat do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadChangeStreamResponse.Heartbeat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :continuation_token, 1,
@@ -452,7 +452,7 @@ defmodule Google.Bigtable.V2.ReadChangeStreamResponse.CloseStream do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadChangeStreamResponse.CloseStream",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :status, 1, type: Google.Rpc.Status
@@ -473,7 +473,7 @@ defmodule Google.Bigtable.V2.ReadChangeStreamResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadChangeStreamResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :stream_record, 0
@@ -497,7 +497,7 @@ defmodule Google.Bigtable.V2.ExecuteQueryRequest.ParamsEntry do
   use Protobuf,
     full_name: "google.bigtable.v2.ExecuteQueryRequest.ParamsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -510,7 +510,7 @@ defmodule Google.Bigtable.V2.ExecuteQueryRequest.ViewParametersEntry do
   use Protobuf,
     full_name: "google.bigtable.v2.ExecuteQueryRequest.ViewParametersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -522,7 +522,7 @@ defmodule Google.Bigtable.V2.ExecuteQueryRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ExecuteQueryRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :data_format, 0
@@ -559,7 +559,7 @@ defmodule Google.Bigtable.V2.ExecuteQueryResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ExecuteQueryResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :response, 0
@@ -574,7 +574,7 @@ defmodule Google.Bigtable.V2.PrepareQueryRequest.ParamTypesEntry do
   use Protobuf,
     full_name: "google.bigtable.v2.PrepareQueryRequest.ParamTypesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -586,7 +586,7 @@ defmodule Google.Bigtable.V2.PrepareQueryRequest do
 
   use Protobuf,
     full_name: "google.bigtable.v2.PrepareQueryRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :data_format, 0
@@ -609,7 +609,7 @@ defmodule Google.Bigtable.V2.PrepareQueryResponse do
 
   use Protobuf,
     full_name: "google.bigtable.v2.PrepareQueryResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metadata, 1, type: Google.Bigtable.V2.ResultSetMetadata
@@ -620,7 +620,7 @@ end
 defmodule Google.Bigtable.V2.Bigtable.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.bigtable.v2.Bigtable", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.bigtable.v2.Bigtable", protoc_gen_elixir_version: "0.17.1"
 
   rpc :ReadRows, Google.Bigtable.V2.ReadRowsRequest, stream(Google.Bigtable.V2.ReadRowsResponse)
 

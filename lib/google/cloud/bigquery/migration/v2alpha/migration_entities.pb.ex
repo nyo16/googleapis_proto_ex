@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.MigrationWorkflow.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2alpha.MigrationWorkflow.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -20,7 +20,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.MigrationTask.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2alpha.MigrationTask.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -38,7 +38,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.MigrationSubtask.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2alpha.MigrationSubtask.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -55,7 +55,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.MigrationWorkflow.TasksEntry d
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.MigrationWorkflow.TasksEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -67,7 +67,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.MigrationWorkflow do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.MigrationWorkflow",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -92,7 +92,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.MigrationTask do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.MigrationTask",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :task_details, 0
@@ -135,7 +135,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.MigrationSubtask do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.MigrationSubtask",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -169,7 +169,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.MigrationTaskOrchestrationResu
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.MigrationTaskOrchestrationResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :details, 0

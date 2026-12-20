@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.PubSubSubscription.LabelsEntry d
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.PubSubSubscription.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.PubSubSubscription.TagsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.PubSubSubscription.TagsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -29,7 +29,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.PubSubSubscription do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.PubSubSubscription",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -114,7 +114,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.RetryPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.RetryPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :minimum_backoff, 1,
@@ -133,7 +133,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DeadLetterPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DeadLetterPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dead_letter_topic, 1, type: :string, json_name: "deadLetterTopic", deprecated: false
@@ -149,7 +149,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ExpirationPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ExpirationPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ttl, 1, type: Google.Protobuf.Duration, deprecated: false
@@ -160,7 +160,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.PushConfig.OidcToken do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.PushConfig.OidcToken",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service_account_email, 1,
@@ -176,7 +176,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.PushConfig.PubsubWrapper do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.PushConfig.PubsubWrapper",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -185,7 +185,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.PushConfig.NoWrapper do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.PushConfig.NoWrapper",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :write_metadata, 1, type: :bool, json_name: "writeMetadata", deprecated: false
@@ -197,7 +197,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.PushConfig.AttributesEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.PushConfig.AttributesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -209,7 +209,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.PushConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.PushConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :authentication_method, 0
@@ -248,7 +248,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.BigQueryConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.BigQueryConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table, 1, type: :string, deprecated: false
@@ -268,7 +268,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.CloudStorageConfig.TextConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.CloudStorageConfig.TextConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -277,7 +277,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.CloudStorageConfig.AvroConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.CloudStorageConfig.AvroConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :write_metadata, 1, type: :bool, json_name: "writeMetadata", deprecated: false
@@ -289,7 +289,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.CloudStorageConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.CloudStorageConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :output_format, 0
@@ -334,7 +334,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.MessageTransform do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.MessageTransform",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :transform, 0
@@ -354,7 +354,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.JavaScriptUDF do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.JavaScriptUDF",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :function_name, 1, type: :string, json_name: "functionName", deprecated: false

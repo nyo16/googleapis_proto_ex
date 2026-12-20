@@ -1,9 +1,23 @@
+defmodule Google.Bigtable.V2.Mutation.TimestampOrigin do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.bigtable.v2.Mutation.TimestampOrigin",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :TIMESTAMP_ORIGIN_UNSPECIFIED, 0
+  field :USER_SPECIFIED, 1
+  field :CLIENT_AUTO_GENERATED, 2
+end
+
 defmodule Google.Bigtable.V2.Row do
   @moduledoc false
 
   use Protobuf,
     full_name: "google.bigtable.v2.Row",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :bytes
@@ -15,7 +29,7 @@ defmodule Google.Bigtable.V2.Family do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Family",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -27,7 +41,7 @@ defmodule Google.Bigtable.V2.Column do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Column",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :qualifier, 1, type: :bytes
@@ -39,7 +53,7 @@ defmodule Google.Bigtable.V2.Cell do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Cell",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :timestamp_micros, 1, type: :int64, json_name: "timestampMicros"
@@ -52,7 +66,7 @@ defmodule Google.Bigtable.V2.Value do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Value",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :kind, 0
@@ -80,7 +94,7 @@ defmodule Google.Bigtable.V2.ArrayValue do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ArrayValue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :values, 1, repeated: true, type: Google.Bigtable.V2.Value
@@ -91,7 +105,7 @@ defmodule Google.Bigtable.V2.RowRange do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RowRange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :start_key, 0
@@ -109,7 +123,7 @@ defmodule Google.Bigtable.V2.RowSet do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RowSet",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_keys, 1, repeated: true, type: :bytes, json_name: "rowKeys"
@@ -121,7 +135,7 @@ defmodule Google.Bigtable.V2.ColumnRange do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ColumnRange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :start_qualifier, 0
@@ -140,7 +154,7 @@ defmodule Google.Bigtable.V2.TimestampRange do
 
   use Protobuf,
     full_name: "google.bigtable.v2.TimestampRange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_timestamp_micros, 1, type: :int64, json_name: "startTimestampMicros"
@@ -152,7 +166,7 @@ defmodule Google.Bigtable.V2.ValueRange do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ValueRange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :start_value, 0
@@ -170,7 +184,7 @@ defmodule Google.Bigtable.V2.ValueBitmask do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ValueBitmask",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mask, 1, type: :bytes, deprecated: false
@@ -181,7 +195,7 @@ defmodule Google.Bigtable.V2.RowFilter.Chain do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RowFilter.Chain",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :filters, 1, repeated: true, type: Google.Bigtable.V2.RowFilter
@@ -192,7 +206,7 @@ defmodule Google.Bigtable.V2.RowFilter.Interleave do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RowFilter.Interleave",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :filters, 1, repeated: true, type: Google.Bigtable.V2.RowFilter
@@ -203,7 +217,7 @@ defmodule Google.Bigtable.V2.RowFilter.Condition do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RowFilter.Condition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :predicate_filter, 1, type: Google.Bigtable.V2.RowFilter, json_name: "predicateFilter"
@@ -216,7 +230,7 @@ defmodule Google.Bigtable.V2.RowFilter do
 
   use Protobuf,
     full_name: "google.bigtable.v2.RowFilter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :filter, 0
@@ -282,7 +296,7 @@ defmodule Google.Bigtable.V2.Mutation.SetCell do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Mutation.SetCell",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :family_name, 1, type: :string, json_name: "familyName"
@@ -296,7 +310,7 @@ defmodule Google.Bigtable.V2.Mutation.AddToCell do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Mutation.AddToCell",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :family_name, 1, type: :string, json_name: "familyName"
@@ -310,7 +324,7 @@ defmodule Google.Bigtable.V2.Mutation.MergeToCell do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Mutation.MergeToCell",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :family_name, 1, type: :string, json_name: "familyName"
@@ -324,7 +338,7 @@ defmodule Google.Bigtable.V2.Mutation.DeleteFromColumn do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Mutation.DeleteFromColumn",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :family_name, 1, type: :string, json_name: "familyName"
@@ -337,7 +351,7 @@ defmodule Google.Bigtable.V2.Mutation.DeleteFromFamily do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Mutation.DeleteFromFamily",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :family_name, 1, type: :string, json_name: "familyName"
@@ -348,7 +362,7 @@ defmodule Google.Bigtable.V2.Mutation.DeleteFromRow do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Mutation.DeleteFromRow",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -357,7 +371,7 @@ defmodule Google.Bigtable.V2.Mutation do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Mutation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :mutation, 0
@@ -388,6 +402,12 @@ defmodule Google.Bigtable.V2.Mutation do
     type: Google.Bigtable.V2.Mutation.DeleteFromRow,
     json_name: "deleteFromRow",
     oneof: 0
+
+  field :timestamp_origin, 7,
+    type: Google.Bigtable.V2.Mutation.TimestampOrigin,
+    json_name: "timestampOrigin",
+    enum: true,
+    deprecated: false
 end
 
 defmodule Google.Bigtable.V2.ReadModifyWriteRule do
@@ -395,7 +415,7 @@ defmodule Google.Bigtable.V2.ReadModifyWriteRule do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ReadModifyWriteRule",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rule, 0
@@ -411,7 +431,7 @@ defmodule Google.Bigtable.V2.StreamPartition do
 
   use Protobuf,
     full_name: "google.bigtable.v2.StreamPartition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_range, 1, type: Google.Bigtable.V2.RowRange, json_name: "rowRange"
@@ -422,7 +442,7 @@ defmodule Google.Bigtable.V2.StreamContinuationTokens do
 
   use Protobuf,
     full_name: "google.bigtable.v2.StreamContinuationTokens",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tokens, 1, repeated: true, type: Google.Bigtable.V2.StreamContinuationToken
@@ -433,7 +453,7 @@ defmodule Google.Bigtable.V2.StreamContinuationToken do
 
   use Protobuf,
     full_name: "google.bigtable.v2.StreamContinuationToken",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :partition, 1, type: Google.Bigtable.V2.StreamPartition
@@ -445,7 +465,7 @@ defmodule Google.Bigtable.V2.ProtoFormat do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ProtoFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -454,7 +474,7 @@ defmodule Google.Bigtable.V2.ColumnMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ColumnMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -466,7 +486,7 @@ defmodule Google.Bigtable.V2.ProtoSchema do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ProtoSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :columns, 1, repeated: true, type: Google.Bigtable.V2.ColumnMetadata
@@ -477,7 +497,7 @@ defmodule Google.Bigtable.V2.ResultSetMetadata do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ResultSetMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :schema, 0
@@ -490,7 +510,7 @@ defmodule Google.Bigtable.V2.ProtoRows do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ProtoRows",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :values, 2, repeated: true, type: Google.Bigtable.V2.Value
@@ -501,7 +521,7 @@ defmodule Google.Bigtable.V2.ProtoRowsBatch do
 
   use Protobuf,
     full_name: "google.bigtable.v2.ProtoRowsBatch",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :batch_data, 1, type: :bytes, json_name: "batchData"
@@ -512,7 +532,7 @@ defmodule Google.Bigtable.V2.PartialResultSet do
 
   use Protobuf,
     full_name: "google.bigtable.v2.PartialResultSet",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :partial_rows, 0
@@ -533,7 +553,7 @@ defmodule Google.Bigtable.V2.Idempotency do
 
   use Protobuf,
     full_name: "google.bigtable.v2.Idempotency",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :token, 1, type: :bytes

@@ -4,7 +4,7 @@ defmodule Google.Logging.Type.LogSeverity do
   use Protobuf,
     enum: true,
     full_name: "google.logging.type.LogSeverity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DEFAULT, 0

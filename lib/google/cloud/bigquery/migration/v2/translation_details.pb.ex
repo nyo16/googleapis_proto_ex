@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SuggestionStep.SuggestionType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2.SuggestionStep.SuggestionType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SUGGESTION_TYPE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SuggestionStep.RewriteTarget do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2.SuggestionStep.RewriteTarget",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :REWRITE_TARGET_UNSPECIFIED, 0
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TranslationDetails do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.TranslationDetails",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_target_mapping, 1,
@@ -62,7 +62,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SuggestionConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SuggestionConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :skip_suggestion_steps, 1,
@@ -76,7 +76,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SuggestionStep do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SuggestionStep",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :suggestion_type, 1,
@@ -95,7 +95,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SourceTargetMapping do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SourceTargetMapping",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_spec, 1,
@@ -112,7 +112,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SourceSpec do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SourceSpec",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source, 0
@@ -128,7 +128,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TargetSpec do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.TargetSpec",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :relative_path, 1, type: :string, json_name: "relativePath"
@@ -139,7 +139,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.Literal do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.Literal",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :literal_data, 0
@@ -154,7 +154,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.SourceEnvironment do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.SourceEnvironment",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :default_database, 1, type: :string, json_name: "defaultDatabase"

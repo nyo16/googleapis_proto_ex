@@ -3,7 +3,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.ListSecretsRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.ListSecretsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.ListSecretsResponse do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.ListSecretsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :secrets, 1, repeated: true, type: Google.Cloud.Secretmanager.V1beta2.Secret
@@ -30,7 +30,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.CreateSecretRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.CreateSecretRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -43,7 +43,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.AddSecretVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.AddSecretVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -55,7 +55,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.GetSecretRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.GetSecretRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -66,7 +66,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.ListSecretVersionsRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.ListSecretVersionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -80,7 +80,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.ListSecretVersionsResponse do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.ListSecretVersionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :versions, 1, repeated: true, type: Google.Cloud.Secretmanager.V1beta2.SecretVersion
@@ -93,7 +93,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.GetSecretVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.GetSecretVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -104,7 +104,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.UpdateSecretRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.UpdateSecretRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :secret, 1, type: Google.Cloud.Secretmanager.V1beta2.Secret, deprecated: false
@@ -120,7 +120,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.AccessSecretVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.AccessSecretVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -131,7 +131,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.AccessSecretVersionResponse do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.AccessSecretVersionResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -143,7 +143,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.DeleteSecretRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.DeleteSecretRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -155,7 +155,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.DisableSecretVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.DisableSecretVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -167,7 +167,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.EnableSecretVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.EnableSecretVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -179,7 +179,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.DestroySecretVersionRequest do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.DestroySecretVersionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -191,7 +191,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.SecretManagerService.Service do
 
   use GRPC.Service,
     name: "google.cloud.secretmanager.v1beta2.SecretManagerService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListSecrets,
       Google.Cloud.Secretmanager.V1beta2.ListSecretsRequest,

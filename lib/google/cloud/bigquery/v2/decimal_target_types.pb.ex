@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.DecimalTargetType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.DecimalTargetType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DECIMAL_TARGET_TYPE_UNSPECIFIED, 0

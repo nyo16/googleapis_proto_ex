@@ -1,7 +1,7 @@
 defmodule Google.Bigtable.V2.PbExtension do
   @moduledoc false
 
-  use Protobuf, protoc_gen_elixir_version: "0.17.0"
+  use Protobuf, protoc_gen_elixir_version: "0.17.1"
 
   extend Google.Protobuf.MessageOptions, :open_session_type, 138_898_474,
     optional: true,

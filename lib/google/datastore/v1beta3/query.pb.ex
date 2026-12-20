@@ -4,7 +4,7 @@ defmodule Google.Datastore.V1beta3.EntityResult.ResultType do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.v1beta3.EntityResult.ResultType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :RESULT_TYPE_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Datastore.V1beta3.PropertyOrder.Direction do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.v1beta3.PropertyOrder.Direction",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DIRECTION_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Datastore.V1beta3.CompositeFilter.Operator do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.v1beta3.CompositeFilter.Operator",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OPERATOR_UNSPECIFIED, 0
@@ -46,7 +46,7 @@ defmodule Google.Datastore.V1beta3.PropertyFilter.Operator do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.v1beta3.PropertyFilter.Operator",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OPERATOR_UNSPECIFIED, 0
@@ -64,7 +64,7 @@ defmodule Google.Datastore.V1beta3.QueryResultBatch.MoreResultsType do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.v1beta3.QueryResultBatch.MoreResultsType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MORE_RESULTS_TYPE_UNSPECIFIED, 0
@@ -79,7 +79,7 @@ defmodule Google.Datastore.V1beta3.EntityResult do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.EntityResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :entity, 1, type: Google.Datastore.V1beta3.Entity
@@ -92,7 +92,7 @@ defmodule Google.Datastore.V1beta3.Query do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.Query",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :projection, 2, repeated: true, type: Google.Datastore.V1beta3.Projection
@@ -116,7 +116,7 @@ defmodule Google.Datastore.V1beta3.KindExpression do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.KindExpression",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -127,7 +127,7 @@ defmodule Google.Datastore.V1beta3.PropertyReference do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.PropertyReference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 2, type: :string
@@ -138,7 +138,7 @@ defmodule Google.Datastore.V1beta3.Projection do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.Projection",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :property, 1, type: Google.Datastore.V1beta3.PropertyReference
@@ -149,7 +149,7 @@ defmodule Google.Datastore.V1beta3.PropertyOrder do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.PropertyOrder",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :property, 1, type: Google.Datastore.V1beta3.PropertyReference
@@ -161,7 +161,7 @@ defmodule Google.Datastore.V1beta3.Filter do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.Filter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :filter_type, 0
@@ -182,7 +182,7 @@ defmodule Google.Datastore.V1beta3.CompositeFilter do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.CompositeFilter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :op, 1, type: Google.Datastore.V1beta3.CompositeFilter.Operator, enum: true
@@ -194,7 +194,7 @@ defmodule Google.Datastore.V1beta3.PropertyFilter do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.PropertyFilter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :property, 1, type: Google.Datastore.V1beta3.PropertyReference
@@ -208,7 +208,7 @@ defmodule Google.Datastore.V1beta3.GqlQuery.NamedBindingsEntry do
   use Protobuf,
     full_name: "google.datastore.v1beta3.GqlQuery.NamedBindingsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -220,7 +220,7 @@ defmodule Google.Datastore.V1beta3.GqlQuery do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.GqlQuery",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query_string, 1, type: :string, json_name: "queryString"
@@ -243,7 +243,7 @@ defmodule Google.Datastore.V1beta3.GqlQueryParameter do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.GqlQueryParameter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :parameter_type, 0
@@ -257,7 +257,7 @@ defmodule Google.Datastore.V1beta3.QueryResultBatch do
 
   use Protobuf,
     full_name: "google.datastore.v1beta3.QueryResultBatch",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :skipped_results, 6, type: :int32, json_name: "skippedResults"

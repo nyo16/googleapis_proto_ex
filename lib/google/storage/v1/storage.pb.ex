@@ -3,7 +3,7 @@ defmodule Google.Storage.V1.DeleteBucketAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.DeleteBucketAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -19,7 +19,7 @@ defmodule Google.Storage.V1.GetBucketAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetBucketAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -35,7 +35,7 @@ defmodule Google.Storage.V1.InsertBucketAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.InsertBucketAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -54,7 +54,7 @@ defmodule Google.Storage.V1.ListBucketAccessControlsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ListBucketAccessControlsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -69,7 +69,7 @@ defmodule Google.Storage.V1.PatchBucketAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.PatchBucketAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -91,7 +91,7 @@ defmodule Google.Storage.V1.UpdateBucketAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.UpdateBucketAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -111,7 +111,7 @@ defmodule Google.Storage.V1.DeleteBucketRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.DeleteBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -134,7 +134,7 @@ defmodule Google.Storage.V1.GetBucketRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -159,7 +159,7 @@ defmodule Google.Storage.V1.InsertBucketRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.InsertBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :predefined_acl, 1,
@@ -186,7 +186,7 @@ defmodule Google.Storage.V1.ListChannelsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ListChannelsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -201,7 +201,7 @@ defmodule Google.Storage.V1.ListBucketsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ListBucketsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :max_results, 1, type: :int32, json_name: "maxResults"
@@ -220,7 +220,7 @@ defmodule Google.Storage.V1.LockRetentionPolicyRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.LockRetentionPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -236,7 +236,7 @@ defmodule Google.Storage.V1.PatchBucketRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.PatchBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -273,7 +273,7 @@ defmodule Google.Storage.V1.UpdateBucketRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.UpdateBucketRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -309,7 +309,7 @@ defmodule Google.Storage.V1.StopChannelRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.StopChannelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :channel, 1, type: Google.Storage.V1.Channel
@@ -324,7 +324,7 @@ defmodule Google.Storage.V1.DeleteDefaultObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.DeleteDefaultObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -340,7 +340,7 @@ defmodule Google.Storage.V1.GetDefaultObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetDefaultObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -356,7 +356,7 @@ defmodule Google.Storage.V1.InsertDefaultObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.InsertDefaultObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -375,7 +375,7 @@ defmodule Google.Storage.V1.ListDefaultObjectAccessControlsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ListDefaultObjectAccessControlsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -398,7 +398,7 @@ defmodule Google.Storage.V1.PatchDefaultObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.PatchDefaultObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -420,7 +420,7 @@ defmodule Google.Storage.V1.UpdateDefaultObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.UpdateDefaultObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -440,7 +440,7 @@ defmodule Google.Storage.V1.DeleteNotificationRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.DeleteNotificationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -456,7 +456,7 @@ defmodule Google.Storage.V1.GetNotificationRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetNotificationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -472,7 +472,7 @@ defmodule Google.Storage.V1.InsertNotificationRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.InsertNotificationRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -488,7 +488,7 @@ defmodule Google.Storage.V1.ListNotificationsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ListNotificationsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -503,7 +503,7 @@ defmodule Google.Storage.V1.DeleteObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.DeleteObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -521,7 +521,7 @@ defmodule Google.Storage.V1.GetObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -539,7 +539,7 @@ defmodule Google.Storage.V1.InsertObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.InsertObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -560,7 +560,7 @@ defmodule Google.Storage.V1.ListObjectAccessControlsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ListObjectAccessControlsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -577,7 +577,7 @@ defmodule Google.Storage.V1.PatchObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.PatchObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -601,7 +601,7 @@ defmodule Google.Storage.V1.UpdateObjectAccessControlRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.UpdateObjectAccessControlRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -625,7 +625,7 @@ defmodule Google.Storage.V1.ComposeObjectRequest.SourceObjects.ObjectPreconditio
 
   use Protobuf,
     full_name: "google.storage.v1.ComposeObjectRequest.SourceObjects.ObjectPreconditions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :if_generation_match, 1, type: Google.Protobuf.Int64Value, json_name: "ifGenerationMatch"
@@ -636,7 +636,7 @@ defmodule Google.Storage.V1.ComposeObjectRequest.SourceObjects do
 
   use Protobuf,
     full_name: "google.storage.v1.ComposeObjectRequest.SourceObjects",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -652,7 +652,7 @@ defmodule Google.Storage.V1.ComposeObjectRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ComposeObjectRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :destination_bucket, 1, type: :string, json_name: "destinationBucket", deprecated: false
@@ -692,7 +692,7 @@ defmodule Google.Storage.V1.CopyObjectRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.CopyObjectRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :destination_bucket, 1, type: :string, json_name: "destinationBucket", deprecated: false
@@ -754,7 +754,7 @@ defmodule Google.Storage.V1.DeleteObjectRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.DeleteObjectRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -789,7 +789,7 @@ defmodule Google.Storage.V1.GetObjectMediaRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetObjectMediaRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string
@@ -825,7 +825,7 @@ defmodule Google.Storage.V1.GetObjectRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetObjectRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -861,7 +861,7 @@ defmodule Google.Storage.V1.GetObjectMediaResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.GetObjectMediaResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :checksummed_data, 1,
@@ -881,7 +881,7 @@ defmodule Google.Storage.V1.InsertObjectSpec do
 
   use Protobuf,
     full_name: "google.storage.v1.InsertObjectSpec",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Storage.V1.Object
@@ -913,7 +913,7 @@ defmodule Google.Storage.V1.InsertObjectRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.InsertObjectRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :first_message, 0
@@ -956,7 +956,7 @@ defmodule Google.Storage.V1.ListObjectsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ListObjectsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -980,7 +980,7 @@ defmodule Google.Storage.V1.QueryWriteStatusRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.QueryWriteStatusRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :upload_id, 1, type: :string, json_name: "uploadId", deprecated: false
@@ -999,7 +999,7 @@ defmodule Google.Storage.V1.QueryWriteStatusResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.QueryWriteStatusResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :committed_size, 1, type: :int64, json_name: "committedSize"
@@ -1012,7 +1012,7 @@ defmodule Google.Storage.V1.RewriteObjectRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.RewriteObjectRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :destination_bucket, 1, type: :string, json_name: "destinationBucket", deprecated: false
@@ -1086,7 +1086,7 @@ defmodule Google.Storage.V1.RewriteResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.RewriteResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :total_bytes_rewritten, 1, type: :int64, json_name: "totalBytesRewritten"
@@ -1101,7 +1101,7 @@ defmodule Google.Storage.V1.StartResumableWriteRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.StartResumableWriteRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :insert_object_spec, 1,
@@ -1122,7 +1122,7 @@ defmodule Google.Storage.V1.StartResumableWriteResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.StartResumableWriteResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :upload_id, 1, type: :string, json_name: "uploadId"
@@ -1133,7 +1133,7 @@ defmodule Google.Storage.V1.PatchObjectRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.PatchObjectRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -1176,7 +1176,7 @@ defmodule Google.Storage.V1.UpdateObjectRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.UpdateObjectRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string, deprecated: false
@@ -1218,7 +1218,7 @@ defmodule Google.Storage.V1.WatchAllObjectsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.WatchAllObjectsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :bucket, 1, type: :string
@@ -1241,7 +1241,7 @@ defmodule Google.Storage.V1.GetProjectServiceAccountRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetProjectServiceAccountRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -1256,7 +1256,7 @@ defmodule Google.Storage.V1.CreateHmacKeyRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.CreateHmacKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -1276,7 +1276,7 @@ defmodule Google.Storage.V1.CreateHmacKeyResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.CreateHmacKeyResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metadata, 1, type: Google.Storage.V1.HmacKeyMetadata
@@ -1288,7 +1288,7 @@ defmodule Google.Storage.V1.DeleteHmacKeyRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.DeleteHmacKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :access_id, 1, type: :string, json_name: "accessId", deprecated: false
@@ -1304,7 +1304,7 @@ defmodule Google.Storage.V1.GetHmacKeyRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetHmacKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :access_id, 1, type: :string, json_name: "accessId", deprecated: false
@@ -1320,7 +1320,7 @@ defmodule Google.Storage.V1.ListHmacKeysRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.ListHmacKeysRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -1339,7 +1339,7 @@ defmodule Google.Storage.V1.ListHmacKeysResponse do
 
   use Protobuf,
     full_name: "google.storage.v1.ListHmacKeysResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :next_page_token, 1, type: :string, json_name: "nextPageToken"
@@ -1351,7 +1351,7 @@ defmodule Google.Storage.V1.UpdateHmacKeyRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.UpdateHmacKeyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :access_id, 1, type: :string, json_name: "accessId", deprecated: false
@@ -1368,7 +1368,7 @@ defmodule Google.Storage.V1.GetIamPolicyRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.GetIamPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :iam_request, 1, type: Google.Iam.V1.GetIamPolicyRequest, json_name: "iamRequest"
@@ -1383,7 +1383,7 @@ defmodule Google.Storage.V1.SetIamPolicyRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.SetIamPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :iam_request, 1, type: Google.Iam.V1.SetIamPolicyRequest, json_name: "iamRequest"
@@ -1398,7 +1398,7 @@ defmodule Google.Storage.V1.TestIamPermissionsRequest do
 
   use Protobuf,
     full_name: "google.storage.v1.TestIamPermissionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :iam_request, 1, type: Google.Iam.V1.TestIamPermissionsRequest, json_name: "iamRequest"
@@ -1413,7 +1413,7 @@ defmodule Google.Storage.V1.CommonObjectRequestParams do
 
   use Protobuf,
     full_name: "google.storage.v1.CommonObjectRequestParams",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :encryption_algorithm, 1, type: :string, json_name: "encryptionAlgorithm"
@@ -1426,7 +1426,7 @@ defmodule Google.Storage.V1.CommonRequestParams do
 
   use Protobuf,
     full_name: "google.storage.v1.CommonRequestParams",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :user_project, 1, type: :string, json_name: "userProject", deprecated: false

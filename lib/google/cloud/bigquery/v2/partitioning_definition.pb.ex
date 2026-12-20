@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.V2.PartitioningDefinition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PartitioningDefinition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :partitioned_column, 1,
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.V2.PartitionedColumn do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PartitionedColumn",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :field, 1, proto3_optional: true, type: :string, deprecated: false

@@ -4,7 +4,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.TunedModel.State do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1beta3.TunedModel.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.TunedModel do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta3.TunedModel",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source_model, 0
@@ -63,7 +63,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.TunedModelSource do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta3.TunedModelSource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tuned_model, 1, type: :string, json_name: "tunedModel", deprecated: false
@@ -75,7 +75,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.TuningTask do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta3.TuningTask",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_time, 1, type: Google.Protobuf.Timestamp, json_name: "startTime", deprecated: false
@@ -105,7 +105,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.Hyperparameters do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta3.Hyperparameters",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :epoch_count, 14,
@@ -132,7 +132,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.Dataset do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta3.Dataset",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :dataset, 0
@@ -148,7 +148,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.TuningExamples do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta3.TuningExamples",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :examples, 1,
@@ -162,7 +162,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.TuningExample do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta3.TuningExample",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :model_input, 0
@@ -176,7 +176,7 @@ defmodule Google.Ai.Generativelanguage.V1beta3.TuningSnapshot do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta3.TuningSnapshot",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :step, 1, type: :int32, deprecated: false

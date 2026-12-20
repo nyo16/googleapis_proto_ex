@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TimeSeries do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.TimeSeries",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :metric, 1, type: :string, deprecated: false
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.Point do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.Point",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :interval, 1, type: Google.Cloud.Bigquery.Migration.V2.TimeInterval
@@ -43,7 +43,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TimeInterval do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.TimeInterval",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_time, 1, type: Google.Protobuf.Timestamp, json_name: "startTime", deprecated: false
@@ -55,7 +55,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.TypedValue do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.TypedValue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :value, 0

@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.PredictRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.PredictRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -16,7 +16,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.PredictLongRunningRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.PredictLongRunningRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -29,7 +29,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.PredictResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.PredictResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :predictions, 1, repeated: true, type: Google.Protobuf.Value
@@ -40,7 +40,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.PredictLongRunningResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.PredictLongRunningResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :response, 0
@@ -56,7 +56,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.PredictLongRunningMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.PredictLongRunningMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -65,7 +65,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Media do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.Media",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :type, 0
@@ -78,7 +78,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Video do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.Video",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :content, 0
@@ -92,7 +92,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.PredictLongRunningGeneratedVideoRe
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.PredictLongRunningGeneratedVideoResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :generated_samples, 1,
@@ -113,7 +113,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.PredictionService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1beta.PredictionService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :Predict,
       Google.Ai.Generativelanguage.V1beta.PredictRequest,

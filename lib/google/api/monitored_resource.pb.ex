@@ -3,7 +3,7 @@ defmodule Google.Api.MonitoredResourceDescriptor do
 
   use Protobuf,
     full_name: "google.api.MonitoredResourceDescriptor",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 5, type: :string
@@ -20,7 +20,7 @@ defmodule Google.Api.MonitoredResource.LabelsEntry do
   use Protobuf,
     full_name: "google.api.MonitoredResource.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -32,7 +32,7 @@ defmodule Google.Api.MonitoredResource do
 
   use Protobuf,
     full_name: "google.api.MonitoredResource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 1, type: :string
@@ -45,7 +45,7 @@ defmodule Google.Api.MonitoredResourceMetadata.UserLabelsEntry do
   use Protobuf,
     full_name: "google.api.MonitoredResourceMetadata.UserLabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -57,7 +57,7 @@ defmodule Google.Api.MonitoredResourceMetadata do
 
   use Protobuf,
     full_name: "google.api.MonitoredResourceMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :system_labels, 1, type: Google.Protobuf.Struct, json_name: "systemLabels"

@@ -3,7 +3,7 @@ defmodule Google.Cloud.Kms.V1.CreateKeyHandleRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateKeyHandleRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -20,7 +20,7 @@ defmodule Google.Cloud.Kms.V1.GetKeyHandleRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.GetKeyHandleRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Kms.V1.KeyHandle do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.KeyHandle",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -48,7 +48,7 @@ defmodule Google.Cloud.Kms.V1.CreateKeyHandleMetadata do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.CreateKeyHandleMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -57,7 +57,7 @@ defmodule Google.Cloud.Kms.V1.ListKeyHandlesRequest do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListKeyHandlesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -71,7 +71,7 @@ defmodule Google.Cloud.Kms.V1.ListKeyHandlesResponse do
 
   use Protobuf,
     full_name: "google.cloud.kms.v1.ListKeyHandlesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key_handles, 1,
@@ -85,7 +85,7 @@ end
 defmodule Google.Cloud.Kms.V1.Autokey.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.cloud.kms.v1.Autokey", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.cloud.kms.v1.Autokey", protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateKeyHandle, Google.Cloud.Kms.V1.CreateKeyHandleRequest, Google.Longrunning.Operation
 

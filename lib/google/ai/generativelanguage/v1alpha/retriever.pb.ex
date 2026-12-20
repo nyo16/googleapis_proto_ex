@@ -4,7 +4,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Condition.Operator do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1alpha.Condition.Operator",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OPERATOR_UNSPECIFIED, 0
@@ -24,7 +24,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Chunk.State do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1alpha.Chunk.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -38,7 +38,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Corpus do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Corpus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -60,7 +60,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Document do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Document",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -88,7 +88,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.StringList do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.StringList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :values, 1, repeated: true, type: :string
@@ -99,7 +99,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CustomMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CustomMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :value, 0
@@ -120,7 +120,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.MetadataFilter do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.MetadataFilter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string, deprecated: false
@@ -136,7 +136,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Condition do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Condition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :value, 0
@@ -155,7 +155,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.Chunk do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.Chunk",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -188,7 +188,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ChunkData do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ChunkData",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :data, 0

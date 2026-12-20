@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.AssessmentTaskDetails do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.AssessmentTaskDetails",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :input_path, 1, type: :string, json_name: "inputPath", deprecated: false
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.AssessmentOrchestrationResultD
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.AssessmentOrchestrationResultDetails",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :output_tables_schema_version, 1,

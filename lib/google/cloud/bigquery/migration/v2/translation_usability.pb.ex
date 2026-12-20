@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.GcsReportLogMessage do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.GcsReportLogMessage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :severity, 1, type: :string

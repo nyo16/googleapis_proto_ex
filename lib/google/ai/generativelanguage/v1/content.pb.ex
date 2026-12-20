@@ -4,7 +4,7 @@ defmodule Google.Ai.Generativelanguage.V1.Modality do
   use Protobuf,
     enum: true,
     full_name: "google.ai.generativelanguage.v1.Modality",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODALITY_UNSPECIFIED, 0
@@ -20,7 +20,7 @@ defmodule Google.Ai.Generativelanguage.V1.Content do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1.Content",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parts, 1, repeated: true, type: Google.Ai.Generativelanguage.V1.Part
@@ -32,7 +32,7 @@ defmodule Google.Ai.Generativelanguage.V1.Part do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1.Part",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :data, 0
@@ -58,7 +58,7 @@ defmodule Google.Ai.Generativelanguage.V1.Blob do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1.Blob",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mime_type, 1, type: :string, json_name: "mimeType"
@@ -70,7 +70,7 @@ defmodule Google.Ai.Generativelanguage.V1.VideoMetadata do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1.VideoMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_offset, 1,
@@ -87,7 +87,7 @@ defmodule Google.Ai.Generativelanguage.V1.ModalityTokenCount do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1.ModalityTokenCount",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :modality, 1, type: Google.Ai.Generativelanguage.V1.Modality, enum: true

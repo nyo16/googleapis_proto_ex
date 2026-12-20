@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.ExternalCatalogTableOptions.ParametersEntry d
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ExternalCatalogTableOptions.ParametersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -16,7 +16,7 @@ defmodule Google.Cloud.Bigquery.V2.ExternalCatalogTableOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ExternalCatalogTableOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parameters, 1,
@@ -38,7 +38,7 @@ defmodule Google.Cloud.Bigquery.V2.StorageDescriptor do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.StorageDescriptor",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location_uri, 1, type: :string, json_name: "locationUri", deprecated: false
@@ -57,7 +57,7 @@ defmodule Google.Cloud.Bigquery.V2.SerDeInfo.ParametersEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SerDeInfo.ParametersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -69,7 +69,7 @@ defmodule Google.Cloud.Bigquery.V2.SerDeInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SerDeInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

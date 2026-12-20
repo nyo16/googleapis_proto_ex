@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.BigLakeConfiguration.FileFormat do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.BigLakeConfiguration.FileFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :FILE_FORMAT_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Bigquery.V2.BigLakeConfiguration.TableFormat do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.BigLakeConfiguration.TableFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TABLE_FORMAT_UNSPECIFIED, 0
@@ -29,7 +29,7 @@ defmodule Google.Cloud.Bigquery.V2.BigLakeConfiguration do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.BigLakeConfiguration",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :connection_id, 1, type: :string, json_name: "connectionId", deprecated: false

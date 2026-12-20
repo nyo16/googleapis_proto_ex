@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.CloudSqlProperties.DatabaseTy
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.connection.v1beta1.CloudSqlProperties.DatabaseType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATABASE_TYPE_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.CreateConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.CreateConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -33,7 +33,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.GetConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.GetConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -44,7 +44,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.ListConnectionsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.ListConnectionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -62,7 +62,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.ListConnectionsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.ListConnectionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :next_page_token, 1, type: :string, json_name: "nextPageToken"
@@ -74,7 +74,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.UpdateConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.UpdateConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -94,7 +94,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.UpdateConnectionCredentialReq
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.UpdateConnectionCredentialRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -109,7 +109,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.DeleteConnectionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.DeleteConnectionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -120,7 +120,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.Connection do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.Connection",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :properties, 0
@@ -144,7 +144,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.ConnectionCredential do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.ConnectionCredential",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :credential, 0
@@ -160,7 +160,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.CloudSqlProperties do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.CloudSqlProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :instance_id, 1, type: :string, json_name: "instanceId"
@@ -182,7 +182,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.CloudSqlCredential do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.connection.v1beta1.CloudSqlCredential",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :username, 1, type: :string
@@ -194,7 +194,7 @@ defmodule Google.Cloud.Bigquery.Connection.V1beta1.ConnectionService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.connection.v1beta1.ConnectionService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateConnection,
       Google.Cloud.Bigquery.Connection.V1beta1.CreateConnectionRequest,

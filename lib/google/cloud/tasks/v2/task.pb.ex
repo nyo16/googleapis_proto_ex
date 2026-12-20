@@ -4,7 +4,7 @@ defmodule Google.Cloud.Tasks.V2.Task.View do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.tasks.v2.Task.View",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :VIEW_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Tasks.V2.Task do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.Task",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :message_type, 0
@@ -42,6 +42,11 @@ defmodule Google.Cloud.Tasks.V2.Task do
   field :first_attempt, 9, type: Google.Cloud.Tasks.V2.Attempt, json_name: "firstAttempt"
   field :last_attempt, 10, type: Google.Cloud.Tasks.V2.Attempt, json_name: "lastAttempt"
   field :view, 11, type: Google.Cloud.Tasks.V2.Task.View, enum: true
+
+  field :retry_config, 12,
+    type: Google.Cloud.Tasks.V2.RetryConfig,
+    json_name: "retryConfig",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Tasks.V2.Attempt do
@@ -49,7 +54,7 @@ defmodule Google.Cloud.Tasks.V2.Attempt do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.Attempt",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schedule_time, 1, type: Google.Protobuf.Timestamp, json_name: "scheduleTime"

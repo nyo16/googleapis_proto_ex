@@ -3,7 +3,7 @@ defmodule Google.Logging.Type.HttpRequest do
 
   use Protobuf,
     full_name: "google.logging.type.HttpRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :request_method, 1, type: :string, json_name: "requestMethod"

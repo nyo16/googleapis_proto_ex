@@ -4,7 +4,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.SecretVersion.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.secretmanager.v1beta2.SecretVersion.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Secret.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Secret.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -32,7 +32,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Secret.VersionAliasesEntry do
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Secret.VersionAliasesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -45,7 +45,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Secret.AnnotationsEntry do
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Secret.AnnotationsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -57,7 +57,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Secret do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Secret",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :expiration, 0
@@ -119,7 +119,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.SecretVersion do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.SecretVersion",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -166,7 +166,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Replication.Automatic do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Replication.Automatic",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :customer_managed_encryption, 1,
@@ -180,7 +180,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Replication.UserManaged.Replica do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Replication.UserManaged.Replica",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location, 1, type: :string
@@ -196,7 +196,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Replication.UserManaged do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Replication.UserManaged",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :replicas, 1,
@@ -210,7 +210,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Replication do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Replication",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :replication, 0
@@ -228,7 +228,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.CustomerManagedEncryption do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.CustomerManagedEncryption",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kms_key_name, 1, type: :string, json_name: "kmsKeyName", deprecated: false
@@ -239,7 +239,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.ReplicationStatus.AutomaticStatus d
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.ReplicationStatus.AutomaticStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :customer_managed_encryption, 1,
@@ -254,7 +254,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.ReplicationStatus.UserManagedStatus
   use Protobuf,
     full_name:
       "google.cloud.secretmanager.v1beta2.ReplicationStatus.UserManagedStatus.ReplicaStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location, 1, type: :string, deprecated: false
@@ -270,7 +270,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.ReplicationStatus.UserManagedStatus
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.ReplicationStatus.UserManagedStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :replicas, 1,
@@ -284,7 +284,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.ReplicationStatus do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.ReplicationStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :replication_status, 0
@@ -304,7 +304,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.CustomerManagedEncryptionStatus do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.CustomerManagedEncryptionStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kms_key_version_name, 1, type: :string, json_name: "kmsKeyVersionName", deprecated: false
@@ -315,7 +315,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Topic do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Topic",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -326,7 +326,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.Rotation do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.Rotation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :next_rotation_time, 1,
@@ -345,7 +345,7 @@ defmodule Google.Cloud.Secretmanager.V1beta2.SecretPayload do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.v1beta2.SecretPayload",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data, 1, type: :bytes

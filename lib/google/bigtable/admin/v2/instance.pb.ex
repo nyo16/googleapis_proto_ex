@@ -4,7 +4,7 @@ defmodule Google.Bigtable.Admin.V2.Instance.State do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Instance.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_NOT_KNOWN, 0
@@ -18,7 +18,7 @@ defmodule Google.Bigtable.Admin.V2.Instance.Type do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Instance.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Bigtable.Admin.V2.Instance.Edition do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Instance.Edition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :EDITION_UNSPECIFIED, 0
@@ -46,7 +46,7 @@ defmodule Google.Bigtable.Admin.V2.Cluster.State do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Cluster.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_NOT_KNOWN, 0
@@ -62,12 +62,28 @@ defmodule Google.Bigtable.Admin.V2.Cluster.NodeScalingFactor do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.Cluster.NodeScalingFactor",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :NODE_SCALING_FACTOR_UNSPECIFIED, 0
   field :NODE_SCALING_FACTOR_1X, 1
   field :NODE_SCALING_FACTOR_2X, 2
+end
+
+defmodule Google.Bigtable.Admin.V2.MemoryLayer.State do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.bigtable.admin.v2.MemoryLayer.State",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :STATE_NOT_KNOWN, 0
+  field :READY, 1
+  field :ENABLING, 2
+  field :RESIZING, 3
+  field :DISABLED, 4
 end
 
 defmodule Google.Bigtable.Admin.V2.AppProfile.Priority do
@@ -76,7 +92,7 @@ defmodule Google.Bigtable.Admin.V2.AppProfile.Priority do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.AppProfile.Priority",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PRIORITY_UNSPECIFIED, 0
@@ -92,7 +108,7 @@ defmodule Google.Bigtable.Admin.V2.AppProfile.DataBoostIsolationReadOnly.Compute
     enum: true,
     full_name:
       "google.bigtable.admin.v2.AppProfile.DataBoostIsolationReadOnly.ComputeBillingOwner",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :COMPUTE_BILLING_OWNER_UNSPECIFIED, 0
@@ -105,7 +121,7 @@ defmodule Google.Bigtable.Admin.V2.Instance.LabelsEntry do
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Instance.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -118,7 +134,7 @@ defmodule Google.Bigtable.Admin.V2.Instance.TagsEntry do
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Instance.TagsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -130,7 +146,7 @@ defmodule Google.Bigtable.Admin.V2.Instance do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Instance",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -174,7 +190,7 @@ defmodule Google.Bigtable.Admin.V2.AutoscalingTargets do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AutoscalingTargets",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cpu_utilization_percent, 2, type: :int32, json_name: "cpuUtilizationPercent"
@@ -189,7 +205,7 @@ defmodule Google.Bigtable.Admin.V2.AutoscalingLimits do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AutoscalingLimits",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :min_serve_nodes, 1, type: :int32, json_name: "minServeNodes", deprecated: false
@@ -201,7 +217,7 @@ defmodule Google.Bigtable.Admin.V2.Cluster.ClusterAutoscalingConfig do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Cluster.ClusterAutoscalingConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :autoscaling_limits, 1,
@@ -220,7 +236,7 @@ defmodule Google.Bigtable.Admin.V2.Cluster.ClusterConfig do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Cluster.ClusterConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cluster_autoscaling_config, 1,
@@ -233,7 +249,7 @@ defmodule Google.Bigtable.Admin.V2.Cluster.EncryptionConfig do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Cluster.EncryptionConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kms_key_name, 1, type: :string, json_name: "kmsKeyName", deprecated: false
@@ -244,7 +260,7 @@ defmodule Google.Bigtable.Admin.V2.Cluster do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.Cluster",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :config, 0
@@ -277,12 +293,39 @@ defmodule Google.Bigtable.Admin.V2.Cluster do
     deprecated: false
 end
 
+defmodule Google.Bigtable.Admin.V2.MemoryLayer.MemoryConfig do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.bigtable.admin.v2.MemoryLayer.MemoryConfig",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+end
+
+defmodule Google.Bigtable.Admin.V2.MemoryLayer do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.bigtable.admin.v2.MemoryLayer",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :name, 1, type: :string, deprecated: false
+
+  field :memory_config, 2,
+    type: Google.Bigtable.Admin.V2.MemoryLayer.MemoryConfig,
+    json_name: "memoryConfig"
+
+  field :etag, 3, type: :string, deprecated: false
+  field :state, 4, type: Google.Bigtable.Admin.V2.MemoryLayer.State, enum: true, deprecated: false
+end
+
 defmodule Google.Bigtable.Admin.V2.AppProfile.MultiClusterRoutingUseAny.RowAffinity do
   @moduledoc false
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AppProfile.MultiClusterRoutingUseAny.RowAffinity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -291,7 +334,7 @@ defmodule Google.Bigtable.Admin.V2.AppProfile.MultiClusterRoutingUseAny do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AppProfile.MultiClusterRoutingUseAny",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :affinity, 0
@@ -309,11 +352,20 @@ defmodule Google.Bigtable.Admin.V2.AppProfile.SingleClusterRouting do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AppProfile.SingleClusterRouting",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cluster_id, 1, type: :string, json_name: "clusterId"
   field :allow_transactional_writes, 2, type: :bool, json_name: "allowTransactionalWrites"
+end
+
+defmodule Google.Bigtable.Admin.V2.AppProfile.StandardIsolation.MemoryConfig do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.bigtable.admin.v2.AppProfile.StandardIsolation.MemoryConfig",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
 end
 
 defmodule Google.Bigtable.Admin.V2.AppProfile.StandardIsolation do
@@ -321,10 +373,15 @@ defmodule Google.Bigtable.Admin.V2.AppProfile.StandardIsolation do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AppProfile.StandardIsolation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :priority, 1, type: Google.Bigtable.Admin.V2.AppProfile.Priority, enum: true
+
+  field :memory_config, 2,
+    type: Google.Bigtable.Admin.V2.AppProfile.StandardIsolation.MemoryConfig,
+    json_name: "memoryConfig",
+    deprecated: false
 end
 
 defmodule Google.Bigtable.Admin.V2.AppProfile.DataBoostIsolationReadOnly do
@@ -332,7 +389,7 @@ defmodule Google.Bigtable.Admin.V2.AppProfile.DataBoostIsolationReadOnly do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AppProfile.DataBoostIsolationReadOnly",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :compute_billing_owner, 1,
@@ -347,7 +404,7 @@ defmodule Google.Bigtable.Admin.V2.AppProfile do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.AppProfile",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :routing_policy, 0
@@ -390,7 +447,7 @@ defmodule Google.Bigtable.Admin.V2.HotTablet do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.HotTablet",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -411,7 +468,7 @@ defmodule Google.Bigtable.Admin.V2.LogicalView do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.LogicalView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -425,7 +482,7 @@ defmodule Google.Bigtable.Admin.V2.MaterializedView do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.MaterializedView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

@@ -4,7 +4,7 @@ defmodule Google.Bigtable.Admin.V2.StorageType do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.admin.v2.StorageType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STORAGE_TYPE_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Bigtable.Admin.V2.OperationProgress do
 
   use Protobuf,
     full_name: "google.bigtable.admin.v2.OperationProgress",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :progress_percent, 1, type: :int32, json_name: "progressPercent"

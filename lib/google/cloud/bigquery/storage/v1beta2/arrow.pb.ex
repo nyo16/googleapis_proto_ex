@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ArrowSerializationOptions.Format
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1beta2.ArrowSerializationOptions.Format",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :FORMAT_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ArrowSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ArrowSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :serialized_schema, 1, type: :bytes, json_name: "serializedSchema"
@@ -28,7 +28,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ArrowRecordBatch do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ArrowRecordBatch",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :serialized_record_batch, 1, type: :bytes, json_name: "serializedRecordBatch"
@@ -39,7 +39,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta2.ArrowSerializationOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta2.ArrowSerializationOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :format, 1,

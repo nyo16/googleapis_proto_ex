@@ -3,7 +3,7 @@ defmodule Google.Datastore.V1.ExplainOptions do
 
   use Protobuf,
     full_name: "google.datastore.v1.ExplainOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :analyze, 1, type: :bool, deprecated: false
@@ -14,7 +14,7 @@ defmodule Google.Datastore.V1.ExplainMetrics do
 
   use Protobuf,
     full_name: "google.datastore.v1.ExplainMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :plan_summary, 1, type: Google.Datastore.V1.PlanSummary, json_name: "planSummary"
@@ -26,7 +26,7 @@ defmodule Google.Datastore.V1.PlanSummary do
 
   use Protobuf,
     full_name: "google.datastore.v1.PlanSummary",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :indexes_used, 1, repeated: true, type: Google.Protobuf.Struct, json_name: "indexesUsed"
@@ -37,7 +37,7 @@ defmodule Google.Datastore.V1.ExecutionStats do
 
   use Protobuf,
     full_name: "google.datastore.v1.ExecutionStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :results_returned, 1, type: :int64, json_name: "resultsReturned"

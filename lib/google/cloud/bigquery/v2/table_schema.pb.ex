@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.ForeignTypeInfo.TypeSystem do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ForeignTypeInfo.TypeSystem",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_SYSTEM_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema.RoundingMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.TableFieldSchema.RoundingMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ROUNDING_MODE_UNSPECIFIED, 0
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema.GeneratedColumn.GeneratedMod
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.TableFieldSchema.GeneratedColumn.GeneratedMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :GENERATED_MODE_UNSPECIFIED, 0
@@ -44,7 +44,7 @@ defmodule Google.Cloud.Bigquery.V2.TableSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :fields, 1, repeated: true, type: Google.Cloud.Bigquery.V2.TableFieldSchema
@@ -60,7 +60,7 @@ defmodule Google.Cloud.Bigquery.V2.ForeignTypeInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ForeignTypeInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type_system, 1,
@@ -75,7 +75,7 @@ defmodule Google.Cloud.Bigquery.V2.DataPolicyOption do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DataPolicyOption",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, proto3_optional: true, type: :string
@@ -86,7 +86,7 @@ defmodule Google.Cloud.Bigquery.V2.DataPolicyList do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DataPolicyList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_policies, 1,
@@ -100,7 +100,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema.PolicyTagList do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableFieldSchema.PolicyTagList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :names, 1, repeated: true, type: :string
@@ -113,7 +113,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema.DataGovernanceTagsInfo.DataG
     full_name:
       "google.cloud.bigquery.v2.TableFieldSchema.DataGovernanceTagsInfo.DataGovernanceTagsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -125,7 +125,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema.DataGovernanceTagsInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableFieldSchema.DataGovernanceTagsInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_governance_tags, 1,
@@ -142,7 +142,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema.FieldElementType do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableFieldSchema.FieldElementType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 1, type: :string, deprecated: false
@@ -153,7 +153,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema.GeneratedExpressionInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableFieldSchema.GeneratedExpressionInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :generation_expression, 1,
@@ -171,7 +171,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema.GeneratedColumn do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableFieldSchema.GeneratedColumn",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :definition, 0
@@ -194,7 +194,7 @@ defmodule Google.Cloud.Bigquery.V2.TableFieldSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableFieldSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

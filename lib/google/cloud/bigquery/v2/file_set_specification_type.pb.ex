@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.FileSetSpecType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.FileSetSpecType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :FILE_SET_SPEC_TYPE_FILE_SYSTEM_MATCH, 0

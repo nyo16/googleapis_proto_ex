@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TranslationTaskDetails.FileEnc
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2alpha.TranslationTaskDetails.FileEncoding",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :FILE_ENCODING_UNSPECIFIED, 0
@@ -22,7 +22,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TranslationTaskDetails.TokenTy
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2alpha.TranslationTaskDetails.TokenType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TOKEN_TYPE_UNSPECIFIED, 0
@@ -41,7 +41,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.IdentifierSettings.IdentifierC
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2alpha.IdentifierSettings.IdentifierCase",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :IDENTIFIER_CASE_UNSPECIFIED, 0
@@ -56,7 +56,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.IdentifierSettings.IdentifierR
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.migration.v2alpha.IdentifierSettings.IdentifierRewriteMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :IDENTIFIER_REWRITE_MODE_UNSPECIFIED, 0
@@ -69,7 +69,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TranslationFileMapping do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.TranslationFileMapping",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :input_path, 1, type: :string, json_name: "inputPath"
@@ -83,7 +83,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TranslationTaskDetails.Special
     full_name:
       "google.cloud.bigquery.migration.v2alpha.TranslationTaskDetails.SpecialTokenMapEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -98,7 +98,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TranslationTaskDetails do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.TranslationTaskDetails",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :language_options, 0
@@ -147,7 +147,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.Filter do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.Filter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :input_file_exclusion_prefixes, 1,
@@ -161,7 +161,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.IdentifierSettings do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.IdentifierSettings",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :output_identifier_case, 1,
@@ -180,7 +180,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.TeradataOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.TeradataOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -190,7 +190,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.BteqOptions.FileReplacementMap
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.BteqOptions.FileReplacementMapEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -202,7 +202,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.BteqOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.BteqOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_dataset, 1,
@@ -223,7 +223,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2alpha.DatasetReference do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2alpha.DatasetReference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset_id, 1, type: :string, json_name: "datasetId"

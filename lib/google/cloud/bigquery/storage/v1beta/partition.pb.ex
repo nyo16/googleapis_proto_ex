@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.FieldSchema do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.FieldSchema",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -15,7 +15,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.StorageDescriptor do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.StorageDescriptor",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location_uri, 1, type: :string, json_name: "locationUri", deprecated: false
@@ -34,7 +34,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.SerDeInfo.ParametersEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.SerDeInfo.ParametersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -46,7 +46,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.SerDeInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.SerDeInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -69,7 +69,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.MetastorePartition.ParametersEntr
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.MetastorePartition.ParametersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -81,7 +81,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.MetastorePartition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.MetastorePartition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :values, 1, repeated: true, type: :string, deprecated: false
@@ -113,7 +113,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.MetastorePartitionList do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.MetastorePartitionList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :partitions, 1,
@@ -127,7 +127,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.ReadStream do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.ReadStream",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -138,7 +138,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.StreamList do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.StreamList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :streams, 1,
@@ -152,7 +152,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta.MetastorePartitionValues do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta.MetastorePartitionValues",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :values, 1, repeated: true, type: :string, deprecated: false

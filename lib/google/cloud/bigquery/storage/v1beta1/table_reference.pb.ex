@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.TableReference do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.TableReference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId"
@@ -16,7 +16,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1beta1.TableModifiers do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1beta1.TableModifiers",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshot_time, 1, type: Google.Protobuf.Timestamp, json_name: "snapshotTime"

@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.V2.GenAiFunctionErrorStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GenAiFunctionErrorStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :errors, 3, repeated: true, type: :string
@@ -15,7 +15,7 @@ defmodule Google.Cloud.Bigquery.V2.GenAiFunctionCostOptimizationStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GenAiFunctionCostOptimizationStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :num_cost_optimized_rows, 1,
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Bigquery.V2.GenAiFunctionCacheStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GenAiFunctionCacheStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :num_cache_hit_rows, 1, proto3_optional: true, type: :int64, json_name: "numCacheHitRows"
@@ -42,7 +42,7 @@ defmodule Google.Cloud.Bigquery.V2.GenAiFunctionStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GenAiFunctionStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :function_name, 1, proto3_optional: true, type: :string, json_name: "functionName"
@@ -70,7 +70,7 @@ defmodule Google.Cloud.Bigquery.V2.GenAiErrorStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GenAiErrorStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :errors, 1, repeated: true, type: :string
@@ -81,7 +81,7 @@ defmodule Google.Cloud.Bigquery.V2.GenAiStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GenAiStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :error_stats, 4,

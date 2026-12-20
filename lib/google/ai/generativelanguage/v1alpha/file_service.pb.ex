@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CreateFileRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CreateFileRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :file, 1, type: Google.Ai.Generativelanguage.V1alpha.File, deprecated: false
@@ -14,7 +14,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CreateFileResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CreateFileResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :file, 1, type: Google.Ai.Generativelanguage.V1alpha.File
@@ -25,7 +25,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListFilesRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListFilesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :page_size, 1, type: :int32, json_name: "pageSize", deprecated: false
@@ -37,7 +37,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListFilesResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListFilesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :files, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.File
@@ -49,7 +49,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GetFileRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GetFileRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -60,7 +60,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.DeleteFileRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.DeleteFileRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -71,7 +71,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.FileService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1alpha.FileService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateFile,
       Google.Ai.Generativelanguage.V1alpha.CreateFileRequest,

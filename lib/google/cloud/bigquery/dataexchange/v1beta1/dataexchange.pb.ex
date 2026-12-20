@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.Listing.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.Listing.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -17,7 +17,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.Listing.Category do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.Listing.Category",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CATEGORY_UNSPECIFIED, 0
@@ -47,7 +47,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.DataExchange do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.DataExchange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -64,7 +64,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.DataProvider do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.DataProvider",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -76,7 +76,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.Publisher do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.Publisher",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -88,7 +88,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.DestinationDatasetReference
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.DestinationDatasetReference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset_id, 1, type: :string, json_name: "datasetId", deprecated: false
@@ -101,7 +101,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.DestinationDataset.LabelsEn
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.DestinationDataset.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -113,7 +113,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.DestinationDataset do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.DestinationDataset",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset_reference, 1,
@@ -142,7 +142,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.Listing.BigQueryDatasetSour
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.Listing.BigQueryDatasetSource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset, 1, type: :string, deprecated: false
@@ -153,7 +153,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.Listing do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.Listing",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source, 0
@@ -200,7 +200,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.ListDataExchangesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.ListDataExchangesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -213,7 +213,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.ListDataExchangesResponse d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.ListDataExchangesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_exchanges, 1,
@@ -229,7 +229,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.ListOrgDataExchangesRequest
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.ListOrgDataExchangesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :organization, 1, type: :string, deprecated: false
@@ -242,7 +242,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.ListOrgDataExchangesRespons
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.ListOrgDataExchangesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_exchanges, 1,
@@ -258,7 +258,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.GetDataExchangeRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.GetDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -269,7 +269,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.CreateDataExchangeRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.CreateDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -286,7 +286,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.UpdateDataExchangeRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.UpdateDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :update_mask, 1,
@@ -305,7 +305,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.DeleteDataExchangeRequest d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.DeleteDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -316,7 +316,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.ListListingsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.ListListingsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -329,7 +329,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.ListListingsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.ListListingsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :listings, 1, repeated: true, type: Google.Cloud.Bigquery.Dataexchange.V1beta1.Listing
@@ -341,7 +341,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.GetListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.GetListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -352,7 +352,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.CreateListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.CreateListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -365,7 +365,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.UpdateListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.UpdateListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :update_mask, 1,
@@ -381,7 +381,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.DeleteListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.DeleteListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -392,7 +392,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.SubscribeListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.SubscribeListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :destination, 0
@@ -410,7 +410,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.SubscribeListingResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.dataexchange.v1beta1.SubscribeListingResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -419,7 +419,7 @@ defmodule Google.Cloud.Bigquery.Dataexchange.V1beta1.AnalyticsHubService.Service
 
   use GRPC.Service,
     name: "google.cloud.bigquery.dataexchange.v1beta1.AnalyticsHubService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListDataExchanges,
       Google.Cloud.Bigquery.Dataexchange.V1beta1.ListDataExchangesRequest,

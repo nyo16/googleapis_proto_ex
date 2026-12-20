@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.ExternalDataConfiguration.ObjectMetadata do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ExternalDataConfiguration.ObjectMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OBJECT_METADATA_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.V2.ExternalDataConfiguration.MetadataCacheMode d
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.ExternalDataConfiguration.MetadataCacheMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :METADATA_CACHE_MODE_UNSPECIFIED, 0
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Bigquery.V2.AvroOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.AvroOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :use_avro_logical_types, 1,
@@ -45,7 +45,7 @@ defmodule Google.Cloud.Bigquery.V2.ParquetOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ParquetOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enum_as_string, 1,
@@ -70,7 +70,7 @@ defmodule Google.Cloud.Bigquery.V2.CsvOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.CsvOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :field_delimiter, 1, type: :string, json_name: "fieldDelimiter", deprecated: false
@@ -118,7 +118,7 @@ defmodule Google.Cloud.Bigquery.V2.JsonOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JsonOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :encoding, 1, type: :string, deprecated: false
@@ -129,7 +129,7 @@ defmodule Google.Cloud.Bigquery.V2.BigtableProtoConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.BigtableProtoConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schema_bundle_id, 3, type: :string, json_name: "schemaBundleId", deprecated: false
@@ -141,7 +141,7 @@ defmodule Google.Cloud.Bigquery.V2.BigtableColumn do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.BigtableColumn",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :qualifier_encoded, 1, type: Google.Protobuf.BytesValue, json_name: "qualifierEncoded"
@@ -166,7 +166,7 @@ defmodule Google.Cloud.Bigquery.V2.BigtableColumnFamily do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.BigtableColumnFamily",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :family_id, 1, type: :string, json_name: "familyId"
@@ -194,7 +194,7 @@ defmodule Google.Cloud.Bigquery.V2.BigtableOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.BigtableOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :column_families, 1,
@@ -224,7 +224,7 @@ defmodule Google.Cloud.Bigquery.V2.GoogleSheetsOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GoogleSheetsOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :skip_leading_rows, 1,
@@ -240,7 +240,7 @@ defmodule Google.Cloud.Bigquery.V2.ExternalDataConfiguration do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ExternalDataConfiguration",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_uris, 1, repeated: true, type: :string, json_name: "sourceUris"

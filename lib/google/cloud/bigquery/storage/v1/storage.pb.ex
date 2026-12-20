@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsRequest.MissingValueInterpr
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.AppendRowsRequest.MissingValueInterpretation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MISSING_VALUE_INTERPRETATION_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.StorageError.StorageErrorCode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.StorageError.StorageErrorCode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STORAGE_ERROR_CODE_UNSPECIFIED, 0
@@ -44,7 +44,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.RowError.RowErrorCode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.RowError.RowErrorCode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ROW_ERROR_CODE_UNSPECIFIED, 0
@@ -56,7 +56,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.CreateReadSessionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.CreateReadSessionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -75,11 +75,19 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ReadRowsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ReadRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
+
+  oneof :output_format_serialization_options, 0
 
   field :read_stream, 1, type: :string, json_name: "readStream", deprecated: false
   field :offset, 2, type: :int64
+
+  field :arrow_serialization_options, 5,
+    type: Google.Cloud.Bigquery.Storage.V1.ArrowSerializationOptions,
+    json_name: "arrowSerializationOptions",
+    oneof: 0,
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.Storage.V1.ThrottleState do
@@ -87,7 +95,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ThrottleState do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ThrottleState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :throttle_percent, 1, type: :int32, json_name: "throttlePercent"
@@ -98,7 +106,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.StreamStats.Progress do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.StreamStats.Progress",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :at_response_start, 1, type: :double, json_name: "atResponseStart"
@@ -110,7 +118,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.StreamStats do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.StreamStats",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :progress, 2, type: Google.Cloud.Bigquery.Storage.V1.StreamStats.Progress
@@ -121,7 +129,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ReadRowsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ReadRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rows, 0
@@ -162,6 +170,12 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ReadRowsResponse do
     type: :int64,
     json_name: "uncompressedByteSize",
     deprecated: false
+
+  field :total_estimated_row_count, 10,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "totalEstimatedRowCount",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.Storage.V1.SplitReadStreamRequest do
@@ -169,7 +183,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.SplitReadStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.SplitReadStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -181,7 +195,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.SplitReadStreamResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.SplitReadStreamResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :primary_stream, 1,
@@ -198,7 +212,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.CreateWriteStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.CreateWriteStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -214,7 +228,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsRequest.ArrowData do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.AppendRowsRequest.ArrowData",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :writer_schema, 1,
@@ -229,7 +243,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsRequest.ProtoData do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.AppendRowsRequest.ProtoData",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :writer_schema, 1,
@@ -246,7 +260,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsRequest.MissingValueInterpr
     full_name:
       "google.cloud.bigquery.storage.v1.AppendRowsRequest.MissingValueInterpretationsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -261,7 +275,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.AppendRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :rows, 0
@@ -292,6 +306,11 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsRequest do
     json_name: "defaultMissingValueInterpretation",
     enum: true,
     deprecated: false
+
+  field :client_stats, 9,
+    type: Google.Cloud.Bigquery.Storage.V1.ClientStats,
+    json_name: "clientStats",
+    deprecated: false
 end
 
 defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsResponse.AppendResult do
@@ -299,7 +318,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsResponse.AppendResult do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.AppendRowsResponse.AppendResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :offset, 1, type: Google.Protobuf.Int64Value
@@ -310,7 +329,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.AppendRowsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.AppendRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :response, 0
@@ -339,7 +358,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.GetWriteStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.GetWriteStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -351,7 +370,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.BatchCommitWriteStreamsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.BatchCommitWriteStreamsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -368,7 +387,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.BatchCommitWriteStreamsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.BatchCommitWriteStreamsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :commit_time, 1, type: Google.Protobuf.Timestamp, json_name: "commitTime"
@@ -384,7 +403,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.FinalizeWriteStreamRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.FinalizeWriteStreamRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -395,7 +414,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.FinalizeWriteStreamResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.FinalizeWriteStreamResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :row_count, 1, type: :int64, json_name: "rowCount"
@@ -406,7 +425,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.FlushRowsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.FlushRowsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :write_stream, 1, type: :string, json_name: "writeStream", deprecated: false
@@ -418,7 +437,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.FlushRowsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.FlushRowsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :offset, 1, type: :int64
@@ -429,7 +448,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.StorageError do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.StorageError",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :code, 1, type: Google.Cloud.Bigquery.Storage.V1.StorageError.StorageErrorCode, enum: true
@@ -442,7 +461,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.RowError do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.RowError",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :index, 1, type: :int64
@@ -450,12 +469,109 @@ defmodule Google.Cloud.Bigquery.Storage.V1.RowError do
   field :message, 3, type: :string
 end
 
+defmodule Google.Cloud.Bigquery.Storage.V1.ClientStats.RequestStats do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.bigquery.storage.v1.ClientStats.RequestStats",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :send_time_millis, 1,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "sendTimeMillis",
+    deprecated: false
+
+  field :queued_requests_count, 2,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "queuedRequestsCount",
+    deprecated: false
+end
+
+defmodule Google.Cloud.Bigquery.Storage.V1.ClientStats.WindowStats do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.bigquery.storage.v1.ClientStats.WindowStats",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :max_response_latency_millis, 1,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "maxResponseLatencyMillis",
+    deprecated: false
+
+  field :avg_response_latency_millis, 2,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "avgResponseLatencyMillis",
+    deprecated: false
+
+  field :longest_wait_no_response_millis, 3,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "longestWaitNoResponseMillis",
+    deprecated: false
+
+  field :requests_sent_count, 4,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "requestsSentCount",
+    deprecated: false
+
+  field :responses_received_count, 5,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "responsesReceivedCount",
+    deprecated: false
+
+  field :bytes_sent_count, 6,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "bytesSentCount",
+    deprecated: false
+
+  field :window_start_time_epoch_millis, 7,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "windowStartTimeEpochMillis",
+    deprecated: false
+
+  field :window_millis, 8,
+    proto3_optional: true,
+    type: :int64,
+    json_name: "windowMillis",
+    deprecated: false
+end
+
+defmodule Google.Cloud.Bigquery.Storage.V1.ClientStats do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.bigquery.storage.v1.ClientStats",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :request_stats, 1,
+    type: Google.Cloud.Bigquery.Storage.V1.ClientStats.RequestStats,
+    json_name: "requestStats",
+    deprecated: false
+
+  field :window_stats, 2,
+    type: Google.Cloud.Bigquery.Storage.V1.ClientStats.WindowStats,
+    json_name: "windowStats",
+    deprecated: false
+end
+
 defmodule Google.Cloud.Bigquery.Storage.V1.BigQueryRead.Service do
   @moduledoc false
 
   use GRPC.Service,
     name: "google.cloud.bigquery.storage.v1.BigQueryRead",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateReadSession,
       Google.Cloud.Bigquery.Storage.V1.CreateReadSessionRequest,
@@ -481,7 +597,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.BigQueryWrite.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.storage.v1.BigQueryWrite",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateWriteStream,
       Google.Cloud.Bigquery.Storage.V1.CreateWriteStreamRequest,

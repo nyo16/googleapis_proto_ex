@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.AuditData do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.AuditData",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :request, 0
@@ -117,7 +117,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableInsertRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableInsertRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Table
@@ -128,7 +128,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableUpdateRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableUpdateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Table
@@ -139,7 +139,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableInsertResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableInsertResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Table
@@ -150,7 +150,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableUpdateResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableUpdateResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Table
@@ -161,7 +161,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.DatasetListRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.DatasetListRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :list_all, 1, type: :bool, json_name: "listAll"
@@ -172,7 +172,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.DatasetInsertRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.DatasetInsertRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Dataset
@@ -183,7 +183,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.DatasetInsertResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.DatasetInsertResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Dataset
@@ -194,7 +194,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.DatasetUpdateRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.DatasetUpdateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Dataset
@@ -205,7 +205,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.DatasetUpdateResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.DatasetUpdateResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Dataset
@@ -216,7 +216,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobInsertRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobInsertRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Job
@@ -227,7 +227,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobInsertResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobInsertResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: Google.Cloud.Bigquery.Logging.V1.Job
@@ -238,7 +238,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobQueryRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobQueryRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query, 1, type: :string
@@ -257,7 +257,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobQueryResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobQueryResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :total_results, 1, type: :uint64, json_name: "totalResults"
@@ -269,7 +269,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobGetQueryResultsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobGetQueryResultsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :max_results, 1, type: :uint32, json_name: "maxResults"
@@ -281,7 +281,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobGetQueryResultsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobGetQueryResultsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :total_results, 1, type: :uint64, json_name: "totalResults"
@@ -293,7 +293,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobQueryDoneResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobQueryDoneResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :job, 1, type: Google.Cloud.Bigquery.Logging.V1.Job
@@ -304,7 +304,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobCompletedEvent do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobCompletedEvent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :event_name, 1, type: :string, json_name: "eventName"
@@ -316,7 +316,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableDataReadEvent do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableDataReadEvent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: Google.Cloud.Bigquery.Logging.V1.TableName, json_name: "tableName"
@@ -328,7 +328,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableDataListRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableDataListRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start_row, 1, type: :uint64, json_name: "startRow"
@@ -340,7 +340,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.Table do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.Table",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table_name, 1, type: Google.Cloud.Bigquery.Logging.V1.TableName, json_name: "tableName"
@@ -360,7 +360,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableInfo.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableInfo.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -372,7 +372,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :friendly_name, 1, type: :string, json_name: "friendlyName"
@@ -389,7 +389,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableViewDefinition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableViewDefinition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query, 1, type: :string
@@ -400,7 +400,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.Dataset do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.Dataset",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset_name, 1,
@@ -423,7 +423,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.DatasetInfo.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.DatasetInfo.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -435,7 +435,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.DatasetInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.DatasetInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :friendly_name, 1, type: :string, json_name: "friendlyName"
@@ -452,7 +452,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.BigQueryAcl.Entry do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.BigQueryAcl.Entry",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :role, 1, type: :string
@@ -468,7 +468,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.BigQueryAcl do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.BigQueryAcl",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :entries, 1, repeated: true, type: Google.Cloud.Bigquery.Logging.V1.BigQueryAcl.Entry
@@ -479,7 +479,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.Job do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.Job",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :job_name, 1, type: Google.Cloud.Bigquery.Logging.V1.JobName, json_name: "jobName"
@@ -500,7 +500,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobConfiguration.Query do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobConfiguration.Query",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query, 1, type: :string
@@ -535,7 +535,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobConfiguration.Load do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobConfiguration.Load",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_uris, 1, repeated: true, type: :string, json_name: "sourceUris"
@@ -558,7 +558,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobConfiguration.Extract do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobConfiguration.Extract",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :destination_uris, 1, repeated: true, type: :string, json_name: "destinationUris"
@@ -573,7 +573,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobConfiguration.TableCopy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobConfiguration.TableCopy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_tables, 1,
@@ -599,7 +599,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobConfiguration.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobConfiguration.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -611,7 +611,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobConfiguration do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobConfiguration",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :configuration, 0
@@ -638,7 +638,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableDefinition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableDefinition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -650,7 +650,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobStatus do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :state, 1, type: :string
@@ -667,7 +667,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobStatistics.ReservationResourceUsag
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobStatistics.ReservationResourceUsage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -679,7 +679,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobStatistics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobStatistics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :create_time, 1, type: Google.Protobuf.Timestamp, json_name: "createTime"
@@ -720,7 +720,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.DatasetName do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.DatasetName",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId"
@@ -732,7 +732,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.TableName do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.TableName",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId"
@@ -745,7 +745,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.JobName do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.JobName",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId"
@@ -758,7 +758,7 @@ defmodule Google.Cloud.Bigquery.Logging.V1.EncryptionInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.logging.v1.EncryptionInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kms_key_name, 1, type: :string, json_name: "kmsKeyName"

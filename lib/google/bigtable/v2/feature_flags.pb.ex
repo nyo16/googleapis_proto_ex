@@ -3,7 +3,7 @@ defmodule Google.Bigtable.V2.FeatureFlags do
 
   use Protobuf,
     full_name: "google.bigtable.v2.FeatureFlags",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :reverse_scans, 1, type: :bool, json_name: "reverseScans"
@@ -18,4 +18,9 @@ defmodule Google.Bigtable.V2.FeatureFlags do
   field :peer_info, 11, type: :bool, json_name: "peerInfo"
   field :sessions_compatible, 12, type: :bool, json_name: "sessionsCompatible"
   field :sessions_required, 13, type: :bool, json_name: "sessionsRequired"
+
+  field :microsecond_timestamp, 14,
+    type: :bool,
+    json_name: "microsecondTimestamp",
+    deprecated: false
 end

@@ -4,7 +4,7 @@ defmodule Google.Bigtable.V2.PeerInfo.TransportType do
   use Protobuf,
     enum: true,
     full_name: "google.bigtable.v2.PeerInfo.TransportType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TRANSPORT_TYPE_UNKNOWN, 0
@@ -22,7 +22,7 @@ defmodule Google.Bigtable.V2.PeerInfo do
 
   use Protobuf,
     full_name: "google.bigtable.v2.PeerInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :google_frontend_id, 1, type: :int64, json_name: "googleFrontendId"

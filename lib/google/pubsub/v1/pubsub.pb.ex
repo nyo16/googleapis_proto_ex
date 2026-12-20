@@ -4,7 +4,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AwsKinesis.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.AwsKinesis.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -13,6 +13,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AwsKinesis.State do
   field :PUBLISH_PERMISSION_DENIED, 3
   field :STREAM_NOT_FOUND, 4
   field :CONSUMER_NOT_FOUND, 5
+  field :CONFLICTING_REGION_CONSTRAINTS, 6
 end
 
 defmodule Google.Pubsub.V1.IngestionDataSourceSettings.CloudStorage.State do
@@ -21,7 +22,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.CloudStorage.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.CloudStorage.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -30,6 +31,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.CloudStorage.State do
   field :PUBLISH_PERMISSION_DENIED, 3
   field :BUCKET_NOT_FOUND, 4
   field :TOO_MANY_OBJECTS, 5
+  field :CONFLICTING_REGION_CONSTRAINTS, 8
 end
 
 defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AzureEventHubs.State do
@@ -38,7 +40,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AzureEventHubs.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.AzureEventHubs.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -49,6 +51,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AzureEventHubs.State do
   field :EVENT_HUB_NOT_FOUND, 5
   field :SUBSCRIPTION_NOT_FOUND, 6
   field :RESOURCE_GROUP_NOT_FOUND, 7
+  field :CONFLICTING_REGION_CONSTRAINTS, 8
 end
 
 defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AwsMsk.State do
@@ -57,7 +60,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AwsMsk.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.AwsMsk.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -66,6 +69,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AwsMsk.State do
   field :PUBLISH_PERMISSION_DENIED, 3
   field :CLUSTER_NOT_FOUND, 4
   field :TOPIC_NOT_FOUND, 5
+  field :CONFLICTING_REGION_CONSTRAINTS, 6
 end
 
 defmodule Google.Pubsub.V1.IngestionDataSourceSettings.ConfluentCloud.State do
@@ -74,7 +78,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.ConfluentCloud.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.ConfluentCloud.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -84,6 +88,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.ConfluentCloud.State do
   field :UNREACHABLE_BOOTSTRAP_SERVER, 4
   field :CLUSTER_NOT_FOUND, 5
   field :TOPIC_NOT_FOUND, 6
+  field :CONFLICTING_REGION_CONSTRAINTS, 7
 end
 
 defmodule Google.Pubsub.V1.PlatformLogsSettings.Severity do
@@ -92,7 +97,7 @@ defmodule Google.Pubsub.V1.PlatformLogsSettings.Severity do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.PlatformLogsSettings.Severity",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SEVERITY_UNSPECIFIED, 0
@@ -103,13 +108,41 @@ defmodule Google.Pubsub.V1.PlatformLogsSettings.Severity do
   field :ERROR, 5
 end
 
+defmodule Google.Pubsub.V1.Compression.CompressionAlgorithm do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.pubsub.v1.Compression.CompressionAlgorithm",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :COMPRESSION_ALGORITHM_UNSPECIFIED, 0
+  field :ZLIB, 1
+  field :ZSTD, 3
+end
+
+defmodule Google.Pubsub.V1.Compression.CompressionMode do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.pubsub.v1.Compression.CompressionMode",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :COMPRESSION_MODE_UNSPECIFIED, 0
+  field :COMPRESS, 1
+  field :DECOMPRESS, 2
+end
+
 defmodule Google.Pubsub.V1.Topic.State do
   @moduledoc false
 
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.Topic.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -123,7 +156,7 @@ defmodule Google.Pubsub.V1.Subscription.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.Subscription.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -137,7 +170,7 @@ defmodule Google.Pubsub.V1.BigQueryConfig.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.BigQueryConfig.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -155,7 +188,7 @@ defmodule Google.Pubsub.V1.BigtableConfig.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.BigtableConfig.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -174,7 +207,7 @@ defmodule Google.Pubsub.V1.CloudStorageConfig.State do
   use Protobuf,
     enum: true,
     full_name: "google.pubsub.v1.CloudStorageConfig.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -191,7 +224,7 @@ defmodule Google.Pubsub.V1.MessageStoragePolicy do
 
   use Protobuf,
     full_name: "google.pubsub.v1.MessageStoragePolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :allowed_persistence_regions, 1,
@@ -208,7 +241,7 @@ defmodule Google.Pubsub.V1.SchemaSettings do
 
   use Protobuf,
     full_name: "google.pubsub.v1.SchemaSettings",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :schema, 1, type: :string, deprecated: false
@@ -222,7 +255,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AwsKinesis do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.AwsKinesis",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :state, 1,
@@ -241,7 +274,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.CloudStorage.TextFormat d
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.CloudStorage.TextFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :delimiter, 1, proto3_optional: true, type: :string, deprecated: false
@@ -252,7 +285,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.CloudStorage.AvroFormat d
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.CloudStorage.AvroFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -261,7 +294,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.CloudStorage.PubSubAvroFo
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.CloudStorage.PubSubAvroFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -270,7 +303,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.CloudStorage do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.CloudStorage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :input_format, 0
@@ -313,7 +346,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AzureEventHubs do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.AzureEventHubs",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :state, 1,
@@ -335,7 +368,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.AwsMsk do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.AwsMsk",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :state, 1,
@@ -354,7 +387,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings.ConfluentCloud do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings.ConfluentCloud",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :state, 1,
@@ -374,7 +407,7 @@ defmodule Google.Pubsub.V1.IngestionDataSourceSettings do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionDataSourceSettings",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source, 0
@@ -420,7 +453,7 @@ defmodule Google.Pubsub.V1.PlatformLogsSettings do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PlatformLogsSettings",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :severity, 1,
@@ -434,7 +467,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.ApiViolationReason do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.ApiViolationReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -443,7 +476,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.AvroFailureReason do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.AvroFailureReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -452,7 +485,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.SchemaViolationReason do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.SchemaViolationReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -461,7 +494,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.MessageTransformationFailureRea
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.MessageTransformationFailureReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -470,7 +503,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.CloudStorageFailure do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.CloudStorageFailure",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :reason, 0
@@ -509,7 +542,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.AwsMskFailureReason do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.AwsMskFailureReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :reason, 0
@@ -543,7 +576,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.AzureEventHubsFailureReason do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.AzureEventHubsFailureReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :reason, 0
@@ -577,7 +610,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.ConfluentCloudFailureReason do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.ConfluentCloudFailureReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :reason, 0
@@ -611,7 +644,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent.AwsKinesisFailureReason do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent.AwsKinesisFailureReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :reason, 0
@@ -644,7 +677,7 @@ defmodule Google.Pubsub.V1.IngestionFailureEvent do
 
   use Protobuf,
     full_name: "google.pubsub.v1.IngestionFailureEvent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :failure, 0
@@ -688,11 +721,32 @@ defmodule Google.Pubsub.V1.JavaScriptUDF do
 
   use Protobuf,
     full_name: "google.pubsub.v1.JavaScriptUDF",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :function_name, 1, type: :string, json_name: "functionName", deprecated: false
   field :code, 2, type: :string, deprecated: false
+end
+
+defmodule Google.Pubsub.V1.Compression do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.pubsub.v1.Compression",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :compression_algorithm, 1,
+    type: Google.Pubsub.V1.Compression.CompressionAlgorithm,
+    json_name: "compressionAlgorithm",
+    enum: true,
+    deprecated: false
+
+  field :compression_mode, 2,
+    type: Google.Pubsub.V1.Compression.CompressionMode,
+    json_name: "compressionMode",
+    enum: true,
+    deprecated: false
 end
 
 defmodule Google.Pubsub.V1.AIInference.UnstructuredInference do
@@ -700,7 +754,7 @@ defmodule Google.Pubsub.V1.AIInference.UnstructuredInference do
 
   use Protobuf,
     full_name: "google.pubsub.v1.AIInference.UnstructuredInference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parameters, 1, type: Google.Protobuf.Struct, deprecated: false
@@ -711,7 +765,7 @@ defmodule Google.Pubsub.V1.AIInference do
 
   use Protobuf,
     full_name: "google.pubsub.v1.AIInference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :inference_mode, 0
@@ -735,7 +789,7 @@ defmodule Google.Pubsub.V1.MessageTransform do
 
   use Protobuf,
     full_name: "google.pubsub.v1.MessageTransform",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :transform, 0
@@ -745,6 +799,8 @@ defmodule Google.Pubsub.V1.MessageTransform do
     json_name: "javascriptUdf",
     oneof: 0,
     deprecated: false
+
+  field :compression, 7, type: Google.Pubsub.V1.Compression, oneof: 0, deprecated: false
 
   field :ai_inference, 6,
     type: Google.Pubsub.V1.AIInference,
@@ -762,7 +818,7 @@ defmodule Google.Pubsub.V1.Topic.LabelsEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.Topic.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -775,7 +831,7 @@ defmodule Google.Pubsub.V1.Topic.TagsEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.Topic.TagsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -787,7 +843,7 @@ defmodule Google.Pubsub.V1.Topic do
 
   use Protobuf,
     full_name: "google.pubsub.v1.Topic",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -843,7 +899,7 @@ defmodule Google.Pubsub.V1.PubsubMessage.AttributesEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.PubsubMessage.AttributesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -855,7 +911,7 @@ defmodule Google.Pubsub.V1.PubsubMessage do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PubsubMessage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data, 1, type: :bytes, deprecated: false
@@ -876,7 +932,7 @@ defmodule Google.Pubsub.V1.GetTopicRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.GetTopicRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topic, 1, type: :string, deprecated: false
@@ -887,7 +943,7 @@ defmodule Google.Pubsub.V1.UpdateTopicRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.UpdateTopicRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topic, 1, type: Google.Pubsub.V1.Topic, deprecated: false
@@ -903,7 +959,7 @@ defmodule Google.Pubsub.V1.PublishRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PublishRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topic, 1, type: :string, deprecated: false
@@ -915,7 +971,7 @@ defmodule Google.Pubsub.V1.PublishResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PublishResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :message_ids, 1, repeated: true, type: :string, json_name: "messageIds", deprecated: false
@@ -926,7 +982,7 @@ defmodule Google.Pubsub.V1.ListTopicsRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListTopicsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project, 1, type: :string, deprecated: false
@@ -939,7 +995,7 @@ defmodule Google.Pubsub.V1.ListTopicsResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListTopicsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topics, 1, repeated: true, type: Google.Pubsub.V1.Topic, deprecated: false
@@ -951,7 +1007,7 @@ defmodule Google.Pubsub.V1.ListTopicSubscriptionsRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListTopicSubscriptionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topic, 1, type: :string, deprecated: false
@@ -964,7 +1020,7 @@ defmodule Google.Pubsub.V1.ListTopicSubscriptionsResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListTopicSubscriptionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscriptions, 1, repeated: true, type: :string, deprecated: false
@@ -976,7 +1032,7 @@ defmodule Google.Pubsub.V1.ListTopicSnapshotsRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListTopicSnapshotsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topic, 1, type: :string, deprecated: false
@@ -989,7 +1045,7 @@ defmodule Google.Pubsub.V1.ListTopicSnapshotsResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListTopicSnapshotsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshots, 1, repeated: true, type: :string, deprecated: false
@@ -1001,7 +1057,7 @@ defmodule Google.Pubsub.V1.DeleteTopicRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.DeleteTopicRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topic, 1, type: :string, deprecated: false
@@ -1012,7 +1068,7 @@ defmodule Google.Pubsub.V1.DetachSubscriptionRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.DetachSubscriptionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: :string, deprecated: false
@@ -1023,7 +1079,7 @@ defmodule Google.Pubsub.V1.DetachSubscriptionResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.DetachSubscriptionResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -1032,7 +1088,7 @@ defmodule Google.Pubsub.V1.Subscription.AnalyticsHubSubscriptionInfo do
 
   use Protobuf,
     full_name: "google.pubsub.v1.Subscription.AnalyticsHubSubscriptionInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :listing, 1, type: :string, deprecated: false
@@ -1045,7 +1101,7 @@ defmodule Google.Pubsub.V1.Subscription.LabelsEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.Subscription.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -1058,7 +1114,7 @@ defmodule Google.Pubsub.V1.Subscription.TagsEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.Subscription.TagsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -1070,7 +1126,7 @@ defmodule Google.Pubsub.V1.Subscription do
 
   use Protobuf,
     full_name: "google.pubsub.v1.Subscription",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1173,7 +1229,7 @@ defmodule Google.Pubsub.V1.RetryPolicy do
 
   use Protobuf,
     full_name: "google.pubsub.v1.RetryPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :minimum_backoff, 1,
@@ -1192,7 +1248,7 @@ defmodule Google.Pubsub.V1.DeadLetterPolicy do
 
   use Protobuf,
     full_name: "google.pubsub.v1.DeadLetterPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dead_letter_topic, 1, type: :string, json_name: "deadLetterTopic", deprecated: false
@@ -1208,7 +1264,7 @@ defmodule Google.Pubsub.V1.ExpirationPolicy do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ExpirationPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ttl, 1, type: Google.Protobuf.Duration, deprecated: false
@@ -1219,7 +1275,7 @@ defmodule Google.Pubsub.V1.PushConfig.OidcToken do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PushConfig.OidcToken",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service_account_email, 1,
@@ -1235,7 +1291,7 @@ defmodule Google.Pubsub.V1.PushConfig.PubsubWrapper do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PushConfig.PubsubWrapper",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -1244,7 +1300,7 @@ defmodule Google.Pubsub.V1.PushConfig.NoWrapper do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PushConfig.NoWrapper",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :write_metadata, 1, type: :bool, json_name: "writeMetadata", deprecated: false
@@ -1256,7 +1312,7 @@ defmodule Google.Pubsub.V1.PushConfig.AttributesEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.PushConfig.AttributesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -1268,7 +1324,7 @@ defmodule Google.Pubsub.V1.PushConfig do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PushConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :authentication_method, 0
@@ -1307,7 +1363,7 @@ defmodule Google.Pubsub.V1.BigQueryConfig do
 
   use Protobuf,
     full_name: "google.pubsub.v1.BigQueryConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table, 1, type: :string, deprecated: false
@@ -1323,13 +1379,59 @@ defmodule Google.Pubsub.V1.BigQueryConfig do
     deprecated: false
 end
 
+defmodule Google.Pubsub.V1.BigtableConfig.ColumnFamilyMapping.RowKeySchema do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.pubsub.v1.BigtableConfig.ColumnFamilyMapping.RowKeySchema",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+end
+
+defmodule Google.Pubsub.V1.BigtableConfig.ColumnFamilyMapping.DelimitedKey do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.pubsub.v1.BigtableConfig.ColumnFamilyMapping.DelimitedKey",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :key_fields, 1, repeated: true, type: :string, json_name: "keyFields", deprecated: false
+  field :delimiter, 2, type: :bytes, deprecated: false
+end
+
+defmodule Google.Pubsub.V1.BigtableConfig.ColumnFamilyMapping do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.pubsub.v1.BigtableConfig.ColumnFamilyMapping",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  oneof :key_definition, 0
+
+  field :row_key_schema, 1,
+    type: Google.Pubsub.V1.BigtableConfig.ColumnFamilyMapping.RowKeySchema,
+    json_name: "rowKeySchema",
+    oneof: 0,
+    deprecated: false
+
+  field :delimited_key, 2,
+    type: Google.Pubsub.V1.BigtableConfig.ColumnFamilyMapping.DelimitedKey,
+    json_name: "delimitedKey",
+    oneof: 0,
+    deprecated: false
+end
+
 defmodule Google.Pubsub.V1.BigtableConfig do
   @moduledoc false
 
   use Protobuf,
     full_name: "google.pubsub.v1.BigtableConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
+
+  oneof :message_mapping, 0
 
   field :table, 1, type: :string, deprecated: false
   field :app_profile_id, 2, type: :string, json_name: "appProfileId", deprecated: false
@@ -1340,6 +1442,13 @@ defmodule Google.Pubsub.V1.BigtableConfig do
     deprecated: false
 
   field :write_metadata, 5, type: :bool, json_name: "writeMetadata", deprecated: false
+
+  field :column_family_mapping, 6,
+    type: Google.Pubsub.V1.BigtableConfig.ColumnFamilyMapping,
+    json_name: "columnFamilyMapping",
+    oneof: 0,
+    deprecated: false
+
   field :state, 4, type: Google.Pubsub.V1.BigtableConfig.State, enum: true, deprecated: false
 end
 
@@ -1348,7 +1457,7 @@ defmodule Google.Pubsub.V1.CloudStorageConfig.TextConfig do
 
   use Protobuf,
     full_name: "google.pubsub.v1.CloudStorageConfig.TextConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -1357,7 +1466,7 @@ defmodule Google.Pubsub.V1.CloudStorageConfig.AvroConfig do
 
   use Protobuf,
     full_name: "google.pubsub.v1.CloudStorageConfig.AvroConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :write_metadata, 1, type: :bool, json_name: "writeMetadata", deprecated: false
@@ -1369,7 +1478,7 @@ defmodule Google.Pubsub.V1.CloudStorageConfig do
 
   use Protobuf,
     full_name: "google.pubsub.v1.CloudStorageConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :output_format, 0
@@ -1415,7 +1524,7 @@ defmodule Google.Pubsub.V1.ReceivedMessage do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ReceivedMessage",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ack_id, 1, type: :string, json_name: "ackId", deprecated: false
@@ -1428,7 +1537,7 @@ defmodule Google.Pubsub.V1.GetSubscriptionRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.GetSubscriptionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: :string, deprecated: false
@@ -1439,7 +1548,7 @@ defmodule Google.Pubsub.V1.UpdateSubscriptionRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.UpdateSubscriptionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: Google.Pubsub.V1.Subscription, deprecated: false
@@ -1455,7 +1564,7 @@ defmodule Google.Pubsub.V1.ListSubscriptionsRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListSubscriptionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project, 1, type: :string, deprecated: false
@@ -1468,7 +1577,7 @@ defmodule Google.Pubsub.V1.ListSubscriptionsResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListSubscriptionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscriptions, 1, repeated: true, type: Google.Pubsub.V1.Subscription, deprecated: false
@@ -1480,7 +1589,7 @@ defmodule Google.Pubsub.V1.DeleteSubscriptionRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.DeleteSubscriptionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: :string, deprecated: false
@@ -1491,7 +1600,7 @@ defmodule Google.Pubsub.V1.ModifyPushConfigRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ModifyPushConfigRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: :string, deprecated: false
@@ -1507,7 +1616,7 @@ defmodule Google.Pubsub.V1.PullRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PullRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: :string, deprecated: false
@@ -1520,7 +1629,7 @@ defmodule Google.Pubsub.V1.PullResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.PullResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :received_messages, 1,
@@ -1535,7 +1644,7 @@ defmodule Google.Pubsub.V1.ModifyAckDeadlineRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ModifyAckDeadlineRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: :string, deprecated: false
@@ -1548,7 +1657,7 @@ defmodule Google.Pubsub.V1.AcknowledgeRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.AcknowledgeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: :string, deprecated: false
@@ -1560,7 +1669,7 @@ defmodule Google.Pubsub.V1.StreamingPullRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.StreamingPullRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: :string, deprecated: false
@@ -1603,7 +1712,7 @@ defmodule Google.Pubsub.V1.StreamingPullResponse.AcknowledgeConfirmation do
 
   use Protobuf,
     full_name: "google.pubsub.v1.StreamingPullResponse.AcknowledgeConfirmation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ack_ids, 1, repeated: true, type: :string, json_name: "ackIds", deprecated: false
@@ -1632,7 +1741,7 @@ defmodule Google.Pubsub.V1.StreamingPullResponse.ModifyAckDeadlineConfirmation d
 
   use Protobuf,
     full_name: "google.pubsub.v1.StreamingPullResponse.ModifyAckDeadlineConfirmation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ack_ids, 1, repeated: true, type: :string, json_name: "ackIds", deprecated: false
@@ -1655,7 +1764,7 @@ defmodule Google.Pubsub.V1.StreamingPullResponse.SubscriptionProperties do
 
   use Protobuf,
     full_name: "google.pubsub.v1.StreamingPullResponse.SubscriptionProperties",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :exactly_once_delivery_enabled, 1,
@@ -1674,7 +1783,7 @@ defmodule Google.Pubsub.V1.StreamingPullResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.StreamingPullResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :received_messages, 1,
@@ -1705,7 +1814,7 @@ defmodule Google.Pubsub.V1.CreateSnapshotRequest.LabelsEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.CreateSnapshotRequest.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -1718,7 +1827,7 @@ defmodule Google.Pubsub.V1.CreateSnapshotRequest.TagsEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.CreateSnapshotRequest.TagsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -1730,7 +1839,7 @@ defmodule Google.Pubsub.V1.CreateSnapshotRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.CreateSnapshotRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1754,7 +1863,7 @@ defmodule Google.Pubsub.V1.UpdateSnapshotRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.UpdateSnapshotRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshot, 1, type: Google.Pubsub.V1.Snapshot, deprecated: false
@@ -1771,7 +1880,7 @@ defmodule Google.Pubsub.V1.Snapshot.LabelsEntry do
   use Protobuf,
     full_name: "google.pubsub.v1.Snapshot.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -1783,7 +1892,7 @@ defmodule Google.Pubsub.V1.Snapshot do
 
   use Protobuf,
     full_name: "google.pubsub.v1.Snapshot",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1806,7 +1915,7 @@ defmodule Google.Pubsub.V1.GetSnapshotRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.GetSnapshotRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshot, 1, type: :string, deprecated: false
@@ -1817,7 +1926,7 @@ defmodule Google.Pubsub.V1.ListSnapshotsRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListSnapshotsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project, 1, type: :string, deprecated: false
@@ -1830,7 +1939,7 @@ defmodule Google.Pubsub.V1.ListSnapshotsResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.ListSnapshotsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshots, 1, repeated: true, type: Google.Pubsub.V1.Snapshot, deprecated: false
@@ -1842,7 +1951,7 @@ defmodule Google.Pubsub.V1.DeleteSnapshotRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.DeleteSnapshotRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshot, 1, type: :string, deprecated: false
@@ -1853,7 +1962,7 @@ defmodule Google.Pubsub.V1.SeekRequest do
 
   use Protobuf,
     full_name: "google.pubsub.v1.SeekRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :target, 0
@@ -1868,14 +1977,47 @@ defmodule Google.Pubsub.V1.SeekResponse do
 
   use Protobuf,
     full_name: "google.pubsub.v1.SeekResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
+end
+
+defmodule Google.Pubsub.V1.PubsubClientTelemetry.PublishOperation do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.pubsub.v1.PubsubClientTelemetry.PublishOperation",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :hedged_attempt_count, 1, type: :int32, json_name: "hedgedAttemptCount", deprecated: false
+
+  field :publish_start_time, 2,
+    type: Google.Protobuf.Timestamp,
+    json_name: "publishStartTime",
+    deprecated: false
+end
+
+defmodule Google.Pubsub.V1.PubsubClientTelemetry do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.pubsub.v1.PubsubClientTelemetry",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  oneof :operation, 0
+
+  field :publish_operation, 1,
+    type: Google.Pubsub.V1.PubsubClientTelemetry.PublishOperation,
+    json_name: "publishOperation",
+    oneof: 0,
+    deprecated: false
 end
 
 defmodule Google.Pubsub.V1.Publisher.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.pubsub.v1.Publisher", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.pubsub.v1.Publisher", protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateTopic, Google.Pubsub.V1.Topic, Google.Pubsub.V1.Topic
 
@@ -1911,7 +2053,7 @@ end
 defmodule Google.Pubsub.V1.Subscriber.Service do
   @moduledoc false
 
-  use GRPC.Service, name: "google.pubsub.v1.Subscriber", protoc_gen_elixir_version: "0.17.0"
+  use GRPC.Service, name: "google.pubsub.v1.Subscriber", protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateSubscription, Google.Pubsub.V1.Subscription, Google.Pubsub.V1.Subscription
 

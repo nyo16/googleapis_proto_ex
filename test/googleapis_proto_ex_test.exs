@@ -72,6 +72,76 @@ defmodule GoogleapisProtoExTest do
     end
   end
 
+  describe "every generated module" do
+    # The spot checks above cover the types known to matter today; these sweep
+    # all of them, so a regeneration cannot introduce either regression in a
+    # corner no example happens to exercise.
+    test "references only message and RPC types that exist" do
+      missing =
+        for beam <- beams(ebin()),
+            mod = beam |> Path.rootname() |> String.to_atom(),
+            ref <- referenced_types(mod),
+            not Code.ensure_loaded?(ref),
+            uniq: true,
+            do: {mod, ref}
+
+      assert missing == []
+    end
+
+    # A module is a collision when its .beam sits in this package's ebin and
+    # in any other directory on the code path.
+    test "is not also defined by a dependency" do
+      generated = MapSet.new(beams(ebin()))
+
+      collisions =
+        for path <- :code.get_path(),
+            dir = List.to_string(path),
+            dir != ebin(),
+            beam <- beams(dir),
+            beam in generated,
+            do: {dir, beam}
+
+      assert collisions == []
+    end
+  end
+
+  defp ebin, do: Application.app_dir(:googleapis_proto_ex, "ebin")
+
+  # The .beam files, not `Application.spec(app, :modules)`: an incremental
+  # build can leave the .app module list stale, and a module missing from it
+  # would silently escape both sweeps.
+  defp beams(dir) do
+    case File.ls(dir) do
+      {:ok, files} -> Enum.filter(files, &(Path.extname(&1) == ".beam"))
+      # The code path may list directories that were never created.
+      {:error, :enoent} -> []
+    end
+  end
+
+  # The modules a generated message or gRPC service points at. Explicit
+  # clauses rather than a comprehension filter: an unexpected shape must crash
+  # the test, not be skipped and leave the sweep checking nothing. Enum fields
+  # need no sweep: a missing enum module already fails compilation.
+  defp referenced_types(mod) do
+    Code.ensure_loaded!(mod)
+
+    cond do
+      function_exported?(mod, :__message_props__, 0) ->
+        Enum.flat_map(mod.__message_props__().field_props, fn
+          {_number, %Protobuf.FieldProps{type: message, embedded?: true}} -> [message]
+          {_number, %Protobuf.FieldProps{}} -> []
+        end)
+
+      function_exported?(mod, :__rpc_calls__, 0) ->
+        Enum.flat_map(mod.__rpc_calls__(), fn {_name, {request, _}, {reply, _}, _opts} ->
+          [request, reply]
+        end)
+
+      true ->
+        []
+    end
+  end
+
   # A module is "from a dependency" when its source file lives under deps/,
   # and "from this lib" when it lives under this project's lib/.
   defp from_dep?(mod), do: source_dir(mod) =~ ~r{/deps/}

@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.V2.GetServiceAccountRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetServiceAccountRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -14,7 +14,7 @@ defmodule Google.Cloud.Bigquery.V2.GetServiceAccountResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetServiceAccountResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string
@@ -26,7 +26,7 @@ defmodule Google.Cloud.Bigquery.V2.ProjectService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.v2.ProjectService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GetServiceAccount,
       Google.Cloud.Bigquery.V2.GetServiceAccountRequest,

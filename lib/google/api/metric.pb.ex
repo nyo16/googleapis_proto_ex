@@ -4,7 +4,7 @@ defmodule Google.Api.MetricDescriptor.MetricKind do
   use Protobuf,
     enum: true,
     full_name: "google.api.MetricDescriptor.MetricKind",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :METRIC_KIND_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Api.MetricDescriptor.ValueType do
   use Protobuf,
     enum: true,
     full_name: "google.api.MetricDescriptor.ValueType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :VALUE_TYPE_UNSPECIFIED, 0
@@ -38,7 +38,7 @@ defmodule Google.Api.MetricDescriptor.MetricDescriptorMetadata.TimeSeriesResourc
     enum: true,
     full_name:
       "google.api.MetricDescriptor.MetricDescriptorMetadata.TimeSeriesResourceHierarchyLevel",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TIME_SERIES_RESOURCE_HIERARCHY_LEVEL_UNSPECIFIED, 0
@@ -52,7 +52,7 @@ defmodule Google.Api.MetricDescriptor.MetricDescriptorMetadata do
 
   use Protobuf,
     full_name: "google.api.MetricDescriptor.MetricDescriptorMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :launch_stage, 1,
@@ -76,7 +76,7 @@ defmodule Google.Api.MetricDescriptor do
 
   use Protobuf,
     full_name: "google.api.MetricDescriptor",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -111,7 +111,7 @@ defmodule Google.Api.Metric.LabelsEntry do
   use Protobuf,
     full_name: "google.api.Metric.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -123,7 +123,7 @@ defmodule Google.Api.Metric do
 
   use Protobuf,
     full_name: "google.api.Metric",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 3, type: :string

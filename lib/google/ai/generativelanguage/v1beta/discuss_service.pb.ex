@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateMessageRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateMessageRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -25,7 +25,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GenerateMessageResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GenerateMessageResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidates, 1, repeated: true, type: Google.Ai.Generativelanguage.V1beta.Message
@@ -38,7 +38,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Message do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.Message",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :author, 1, type: :string, deprecated: false
@@ -56,7 +56,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.MessagePrompt do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.MessagePrompt",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :context, 1, type: :string, deprecated: false
@@ -77,7 +77,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.Example do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.Example",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :input, 1, type: Google.Ai.Generativelanguage.V1beta.Message, deprecated: false
@@ -89,7 +89,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.CountMessageTokensRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.CountMessageTokensRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :model, 1, type: :string, deprecated: false
@@ -101,7 +101,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.CountMessageTokensResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.CountMessageTokensResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :token_count, 1, type: :int32, json_name: "tokenCount"
@@ -112,7 +112,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.DiscussService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1beta.DiscussService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GenerateMessage,
       Google.Ai.Generativelanguage.V1beta.GenerateMessageRequest,

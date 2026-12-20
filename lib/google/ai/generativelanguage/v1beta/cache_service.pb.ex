@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.ListCachedContentsRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.ListCachedContentsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :page_size, 1, type: :int32, json_name: "pageSize", deprecated: false
@@ -15,7 +15,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.ListCachedContentsResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.ListCachedContentsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cached_contents, 1,
@@ -31,7 +31,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.CreateCachedContentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.CreateCachedContentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cached_content, 1,
@@ -45,7 +45,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.GetCachedContentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.GetCachedContentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -56,7 +56,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.UpdateCachedContentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.UpdateCachedContentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cached_content, 1,
@@ -72,7 +72,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.DeleteCachedContentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1beta.DeleteCachedContentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -83,7 +83,7 @@ defmodule Google.Ai.Generativelanguage.V1beta.CacheService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1beta.CacheService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListCachedContents,
       Google.Ai.Generativelanguage.V1beta.ListCachedContentsRequest,

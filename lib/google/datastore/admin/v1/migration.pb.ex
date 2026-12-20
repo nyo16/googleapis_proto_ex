@@ -4,7 +4,7 @@ defmodule Google.Datastore.Admin.V1.MigrationState do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.admin.v1.MigrationState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MIGRATION_STATE_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Datastore.Admin.V1.MigrationStep do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.admin.v1.MigrationStep",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MIGRATION_STEP_UNSPECIFIED, 0
@@ -38,7 +38,7 @@ defmodule Google.Datastore.Admin.V1.MigrationProgressEvent.ConcurrencyMode do
   use Protobuf,
     enum: true,
     full_name: "google.datastore.admin.v1.MigrationProgressEvent.ConcurrencyMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CONCURRENCY_MODE_UNSPECIFIED, 0
@@ -52,7 +52,7 @@ defmodule Google.Datastore.Admin.V1.MigrationStateEvent do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1.MigrationStateEvent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :state, 1, type: Google.Datastore.Admin.V1.MigrationState, enum: true
@@ -63,7 +63,7 @@ defmodule Google.Datastore.Admin.V1.MigrationProgressEvent.PrepareStepDetails do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1.MigrationProgressEvent.PrepareStepDetails",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :concurrency_mode, 1,
@@ -77,7 +77,7 @@ defmodule Google.Datastore.Admin.V1.MigrationProgressEvent.RedirectWritesStepDet
 
   use Protobuf,
     full_name: "google.datastore.admin.v1.MigrationProgressEvent.RedirectWritesStepDetails",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :concurrency_mode, 1,
@@ -91,7 +91,7 @@ defmodule Google.Datastore.Admin.V1.MigrationProgressEvent do
 
   use Protobuf,
     full_name: "google.datastore.admin.v1.MigrationProgressEvent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :step_details, 0

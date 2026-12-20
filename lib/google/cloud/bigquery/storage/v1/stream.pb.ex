@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.DataFormat do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.DataFormat",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATA_FORMAT_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.WriteStreamView do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.WriteStreamView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :WRITE_STREAM_VIEW_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ReadSession.TableReadOptions.Response
     enum: true,
     full_name:
       "google.cloud.bigquery.storage.v1.ReadSession.TableReadOptions.ResponseCompressionCodec",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :RESPONSE_COMPRESSION_CODEC_UNSPECIFIED, 0
@@ -46,7 +46,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.WriteStream.Type do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.WriteStream.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -61,7 +61,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.WriteStream.WriteMode do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.storage.v1.WriteStream.WriteMode",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :WRITE_MODE_UNSPECIFIED, 0
@@ -73,7 +73,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ReadSession.TableModifiers do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ReadSession.TableModifiers",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :snapshot_time, 1, type: Google.Protobuf.Timestamp, json_name: "snapshotTime"
@@ -84,7 +84,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ReadSession.TableReadOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ReadSession.TableReadOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :output_format_serialization_options, 0
@@ -123,7 +123,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ReadSession do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ReadSession",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :schema, 0
@@ -189,7 +189,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.ReadStream do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.ReadStream",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -200,7 +200,7 @@ defmodule Google.Cloud.Bigquery.Storage.V1.WriteStream do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.storage.v1.WriteStream",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

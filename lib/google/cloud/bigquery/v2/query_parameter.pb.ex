@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryParameterStructType do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryParameterStructType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -16,7 +16,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryParameterType do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryParameterType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :type, 1, type: :string, deprecated: false
@@ -49,7 +49,7 @@ defmodule Google.Cloud.Bigquery.V2.RangeValue do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.RangeValue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :start, 1, type: Google.Cloud.Bigquery.V2.QueryParameterValue, deprecated: false
@@ -62,7 +62,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryParameterValue.StructValuesEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryParameterValue.StructValuesEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -74,7 +74,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryParameterValue do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryParameterValue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :value, 1, type: Google.Protobuf.StringValue, deprecated: false
@@ -107,7 +107,7 @@ defmodule Google.Cloud.Bigquery.V2.QueryParameter do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.QueryParameter",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false

@@ -4,7 +4,7 @@ defmodule Google.Cloud.Tasks.V2.HttpMethod do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.tasks.v2.HttpMethod",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :HTTP_METHOD_UNSPECIFIED, 0
@@ -17,13 +17,136 @@ defmodule Google.Cloud.Tasks.V2.HttpMethod do
   field :OPTIONS, 7
 end
 
+defmodule Google.Cloud.Tasks.V2.UriOverride.Scheme do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.cloud.tasks.v2.UriOverride.Scheme",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :SCHEME_UNSPECIFIED, 0
+  field :HTTP, 1
+  field :HTTPS, 2
+end
+
+defmodule Google.Cloud.Tasks.V2.UriOverride.UriOverrideEnforceMode do
+  @moduledoc false
+
+  use Protobuf,
+    enum: true,
+    full_name: "google.cloud.tasks.v2.UriOverride.UriOverrideEnforceMode",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :URI_OVERRIDE_ENFORCE_MODE_UNSPECIFIED, 0
+  field :IF_NOT_EXISTS, 1
+  field :ALWAYS, 2
+end
+
+defmodule Google.Cloud.Tasks.V2.PathOverride do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.tasks.v2.PathOverride",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :path, 1, type: :string
+end
+
+defmodule Google.Cloud.Tasks.V2.QueryOverride do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.tasks.v2.QueryOverride",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :query_params, 1, type: :string, json_name: "queryParams"
+end
+
+defmodule Google.Cloud.Tasks.V2.UriOverride do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.tasks.v2.UriOverride",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :scheme, 1,
+    proto3_optional: true,
+    type: Google.Cloud.Tasks.V2.UriOverride.Scheme,
+    enum: true
+
+  field :host, 2, proto3_optional: true, type: :string
+  field :port, 3, proto3_optional: true, type: :int64
+  field :path_override, 4, type: Google.Cloud.Tasks.V2.PathOverride, json_name: "pathOverride"
+  field :query_override, 5, type: Google.Cloud.Tasks.V2.QueryOverride, json_name: "queryOverride"
+
+  field :uri_override_enforce_mode, 6,
+    type: Google.Cloud.Tasks.V2.UriOverride.UriOverrideEnforceMode,
+    json_name: "uriOverrideEnforceMode",
+    enum: true
+end
+
+defmodule Google.Cloud.Tasks.V2.HttpTarget.Header do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.tasks.v2.HttpTarget.Header",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :key, 1, type: :string
+  field :value, 2, type: :string
+end
+
+defmodule Google.Cloud.Tasks.V2.HttpTarget.HeaderOverride do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.tasks.v2.HttpTarget.HeaderOverride",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  field :header, 1, type: Google.Cloud.Tasks.V2.HttpTarget.Header
+end
+
+defmodule Google.Cloud.Tasks.V2.HttpTarget do
+  @moduledoc false
+
+  use Protobuf,
+    full_name: "google.cloud.tasks.v2.HttpTarget",
+    protoc_gen_elixir_version: "0.17.1",
+    syntax: :proto3
+
+  oneof :authorization_header, 0
+
+  field :uri_override, 1, type: Google.Cloud.Tasks.V2.UriOverride, json_name: "uriOverride"
+
+  field :http_method, 2,
+    type: Google.Cloud.Tasks.V2.HttpMethod,
+    json_name: "httpMethod",
+    enum: true
+
+  field :header_overrides, 3,
+    repeated: true,
+    type: Google.Cloud.Tasks.V2.HttpTarget.HeaderOverride,
+    json_name: "headerOverrides"
+
+  field :oauth_token, 5, type: Google.Cloud.Tasks.V2.OAuthToken, json_name: "oauthToken", oneof: 0
+  field :oidc_token, 6, type: Google.Cloud.Tasks.V2.OidcToken, json_name: "oidcToken", oneof: 0
+end
+
 defmodule Google.Cloud.Tasks.V2.HttpRequest.HeadersEntry do
   @moduledoc false
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.HttpRequest.HeadersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -35,7 +158,7 @@ defmodule Google.Cloud.Tasks.V2.HttpRequest do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.HttpRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :authorization_header, 0
@@ -63,7 +186,7 @@ defmodule Google.Cloud.Tasks.V2.AppEngineHttpRequest.HeadersEntry do
   use Protobuf,
     full_name: "google.cloud.tasks.v2.AppEngineHttpRequest.HeadersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -75,7 +198,7 @@ defmodule Google.Cloud.Tasks.V2.AppEngineHttpRequest do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.AppEngineHttpRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :http_method, 1,
@@ -102,7 +225,7 @@ defmodule Google.Cloud.Tasks.V2.AppEngineRouting do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.AppEngineRouting",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service, 1, type: :string
@@ -116,7 +239,7 @@ defmodule Google.Cloud.Tasks.V2.OAuthToken do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.OAuthToken",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service_account_email, 1, type: :string, json_name: "serviceAccountEmail"
@@ -128,7 +251,7 @@ defmodule Google.Cloud.Tasks.V2.OidcToken do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.OidcToken",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service_account_email, 1, type: :string, json_name: "serviceAccountEmail"

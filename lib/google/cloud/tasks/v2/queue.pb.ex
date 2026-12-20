@@ -4,7 +4,7 @@ defmodule Google.Cloud.Tasks.V2.Queue.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.tasks.v2.Queue.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Tasks.V2.Queue do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.Queue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string
@@ -27,6 +27,7 @@ defmodule Google.Cloud.Tasks.V2.Queue do
     type: Google.Cloud.Tasks.V2.AppEngineRouting,
     json_name: "appEngineRoutingOverride"
 
+  field :http_target, 10, type: Google.Cloud.Tasks.V2.HttpTarget, json_name: "httpTarget"
   field :rate_limits, 3, type: Google.Cloud.Tasks.V2.RateLimits, json_name: "rateLimits"
   field :retry_config, 4, type: Google.Cloud.Tasks.V2.RetryConfig, json_name: "retryConfig"
   field :state, 5, type: Google.Cloud.Tasks.V2.Queue.State, enum: true
@@ -42,7 +43,7 @@ defmodule Google.Cloud.Tasks.V2.RateLimits do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.RateLimits",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :max_dispatches_per_second, 1, type: :double, json_name: "maxDispatchesPerSecond"
@@ -55,7 +56,7 @@ defmodule Google.Cloud.Tasks.V2.RetryConfig do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.RetryConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :max_attempts, 1, type: :int32, json_name: "maxAttempts"
@@ -70,7 +71,7 @@ defmodule Google.Cloud.Tasks.V2.StackdriverLoggingConfig do
 
   use Protobuf,
     full_name: "google.cloud.tasks.v2.StackdriverLoggingConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :sampling_ratio, 1, type: :double, json_name: "samplingRatio"

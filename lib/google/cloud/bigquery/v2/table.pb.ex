@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.TableReplicationInfo.ReplicationStatus do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.TableReplicationInfo.ReplicationStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :REPLICATION_STATUS_UNSPECIFIED, 0
@@ -20,7 +20,7 @@ defmodule Google.Cloud.Bigquery.V2.GetTableRequest.TableMetadataView do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.GetTableRequest.TableMetadataView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TABLE_METADATA_VIEW_UNSPECIFIED, 0
@@ -34,7 +34,7 @@ defmodule Google.Cloud.Bigquery.V2.TableReplicationInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableReplicationInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :source_table, 1,
@@ -69,7 +69,7 @@ defmodule Google.Cloud.Bigquery.V2.ViewDefinition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ViewDefinition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query, 1, type: :string, deprecated: false
@@ -99,7 +99,7 @@ defmodule Google.Cloud.Bigquery.V2.ForeignViewDefinition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ForeignViewDefinition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query, 1, type: :string, deprecated: false
@@ -111,7 +111,7 @@ defmodule Google.Cloud.Bigquery.V2.MaterializedViewDefinition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.MaterializedViewDefinition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query, 1, type: :string, deprecated: false
@@ -138,7 +138,7 @@ defmodule Google.Cloud.Bigquery.V2.MaterializedViewStatus do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.MaterializedViewStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :refresh_watermark, 1,
@@ -157,7 +157,7 @@ defmodule Google.Cloud.Bigquery.V2.SnapshotDefinition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.SnapshotDefinition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :base_table_reference, 1,
@@ -176,7 +176,7 @@ defmodule Google.Cloud.Bigquery.V2.CloneDefinition do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.CloneDefinition",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :base_table_reference, 1,
@@ -192,7 +192,7 @@ defmodule Google.Cloud.Bigquery.V2.Streamingbuffer do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Streamingbuffer",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :estimated_bytes, 1, type: :uint64, json_name: "estimatedBytes", deprecated: false
@@ -206,7 +206,7 @@ defmodule Google.Cloud.Bigquery.V2.Table.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Table.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -219,7 +219,7 @@ defmodule Google.Cloud.Bigquery.V2.Table.ResourceTagsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Table.ResourceTagsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -231,7 +231,7 @@ defmodule Google.Cloud.Bigquery.V2.Table do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Table",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string
@@ -437,7 +437,7 @@ defmodule Google.Cloud.Bigquery.V2.GetTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -456,7 +456,7 @@ defmodule Google.Cloud.Bigquery.V2.InsertTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.InsertTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -469,7 +469,7 @@ defmodule Google.Cloud.Bigquery.V2.UpdateOrPatchTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.UpdateOrPatchTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -484,7 +484,7 @@ defmodule Google.Cloud.Bigquery.V2.DeleteTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DeleteTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -497,7 +497,7 @@ defmodule Google.Cloud.Bigquery.V2.ListTablesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListTablesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -511,7 +511,7 @@ defmodule Google.Cloud.Bigquery.V2.ListFormatView do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListFormatView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :use_legacy_sql, 1, type: Google.Protobuf.BoolValue, json_name: "useLegacySql"
@@ -527,7 +527,7 @@ defmodule Google.Cloud.Bigquery.V2.ListFormatTable.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListFormatTable.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -539,7 +539,7 @@ defmodule Google.Cloud.Bigquery.V2.ListFormatTable do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListFormatTable",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string
@@ -582,7 +582,7 @@ defmodule Google.Cloud.Bigquery.V2.TableList do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TableList",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :kind, 1, type: :string
@@ -597,7 +597,7 @@ defmodule Google.Cloud.Bigquery.V2.TableService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.v2.TableService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GetTable, Google.Cloud.Bigquery.V2.GetTableRequest, Google.Cloud.Bigquery.V2.Table
 

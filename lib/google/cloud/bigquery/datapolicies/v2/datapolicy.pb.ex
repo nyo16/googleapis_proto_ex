@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.DataPolicy.DataPolicyType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datapolicies.v2.DataPolicy.DataPolicyType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATA_POLICY_TYPE_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.DataPolicy.Version do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datapolicies.v2.DataPolicy.Version",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :VERSION_UNSPECIFIED, 0
@@ -33,7 +33,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.DataMaskingPolicy.PredefinedExpr
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.datapolicies.v2.DataMaskingPolicy.PredefinedExpression",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PREDEFINED_EXPRESSION_UNSPECIFIED, 0
@@ -52,7 +52,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.CreateDataPolicyRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.CreateDataPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -69,7 +69,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.UpdateDataPolicyRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.UpdateDataPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_policy, 1,
@@ -90,7 +90,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.AddGranteesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.AddGranteesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_policy, 1, type: :string, json_name: "dataPolicy", deprecated: false
@@ -102,7 +102,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.RemoveGranteesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.RemoveGranteesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_policy, 1, type: :string, json_name: "dataPolicy", deprecated: false
@@ -114,7 +114,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.DeleteDataPolicyRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.DeleteDataPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -125,7 +125,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.GetDataPolicyRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.GetDataPolicyRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -136,7 +136,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.ListDataPoliciesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.ListDataPoliciesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -150,7 +150,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.ListDataPoliciesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.ListDataPoliciesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_policies, 1,
@@ -166,7 +166,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.DataPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.DataPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :policy, 0
@@ -201,7 +201,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.DataMaskingPolicy do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.datapolicies.v2.DataMaskingPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :masking_expression, 0
@@ -221,7 +221,7 @@ defmodule Google.Cloud.Bigquery.Datapolicies.V2.DataPolicyService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.datapolicies.v2.DataPolicyService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateDataPolicy,
       Google.Cloud.Bigquery.Datapolicies.V2.CreateDataPolicyRequest,

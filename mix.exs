@@ -4,8 +4,8 @@ defmodule GoogleapisProtoEx.MixProject do
   def project do
     [
       app: :googleapis_proto_ex,
-      version: "0.4.0",
-      elixir: "~> 1.15",
+      version: "0.5.0",
+      elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       description: description(),
@@ -44,8 +44,8 @@ defmodule GoogleapisProtoEx.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:protobuf, "~> 0.17"},
-      {:grpc, "~> 1.0"},
+      {:protobuf, "~> 0.17 and >= 0.17.1"},
+      {:grpc, "~> 1.1"},
       {:ex_doc, "~> 0.40", only: :dev, runtime: false}
     ]
   end

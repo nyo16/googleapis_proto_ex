@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CreateCorpusRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CreateCorpusRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :corpus, 1, type: Google.Ai.Generativelanguage.V1alpha.Corpus, deprecated: false
@@ -14,7 +14,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GetCorpusRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GetCorpusRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -25,7 +25,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.UpdateCorpusRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.UpdateCorpusRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :corpus, 1, type: Google.Ai.Generativelanguage.V1alpha.Corpus, deprecated: false
@@ -41,7 +41,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.DeleteCorpusRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.DeleteCorpusRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -53,7 +53,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListCorporaRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListCorporaRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :page_size, 1, type: :int32, json_name: "pageSize", deprecated: false
@@ -65,7 +65,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListCorporaResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListCorporaResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :corpora, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.Corpus
@@ -77,7 +77,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.QueryCorpusRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.QueryCorpusRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -97,7 +97,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.QueryCorpusResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.QueryCorpusResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :relevant_chunks, 1,
@@ -111,7 +111,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.RelevantChunk do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.RelevantChunk",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :chunk_relevance_score, 1, type: :float, json_name: "chunkRelevanceScore"
@@ -123,7 +123,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CreateDocumentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CreateDocumentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -135,7 +135,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GetDocumentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GetDocumentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -146,7 +146,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.UpdateDocumentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.UpdateDocumentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :document, 1, type: Google.Ai.Generativelanguage.V1alpha.Document, deprecated: false
@@ -162,7 +162,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.DeleteDocumentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.DeleteDocumentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -174,7 +174,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListDocumentsRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListDocumentsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -187,7 +187,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListDocumentsResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListDocumentsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :documents, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.Document
@@ -199,7 +199,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.QueryDocumentRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.QueryDocumentRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -218,7 +218,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.QueryDocumentResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.QueryDocumentResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :relevant_chunks, 1,
@@ -232,7 +232,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CreateChunkRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CreateChunkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -244,7 +244,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.BatchCreateChunksRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.BatchCreateChunksRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -260,7 +260,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.BatchCreateChunksResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.BatchCreateChunksResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :chunks, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.Chunk
@@ -271,7 +271,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GetChunkRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GetChunkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -282,7 +282,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.UpdateChunkRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.UpdateChunkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :chunk, 1, type: Google.Ai.Generativelanguage.V1alpha.Chunk, deprecated: false
@@ -298,7 +298,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.BatchUpdateChunksRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.BatchUpdateChunksRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -314,7 +314,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.BatchUpdateChunksResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.BatchUpdateChunksResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :chunks, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.Chunk
@@ -325,7 +325,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.DeleteChunkRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.DeleteChunkRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -336,7 +336,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.BatchDeleteChunksRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.BatchDeleteChunksRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -352,7 +352,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListChunksRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListChunksRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -365,7 +365,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListChunksResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListChunksResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :chunks, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.Chunk
@@ -377,7 +377,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.RetrieverService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1alpha.RetrieverService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateCorpus,
       Google.Ai.Generativelanguage.V1alpha.CreateCorpusRequest,

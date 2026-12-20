@@ -3,7 +3,7 @@ defmodule Google.Iam.V1.ResourcePolicyMember do
 
   use Protobuf,
     full_name: "google.iam.v1.ResourcePolicyMember",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :iam_policy_name_principal, 1,

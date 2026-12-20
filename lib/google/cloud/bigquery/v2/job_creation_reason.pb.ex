@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.JobCreationReason.Code do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.JobCreationReason.Code",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CODE_UNSPECIFIED, 0
@@ -19,7 +19,7 @@ defmodule Google.Cloud.Bigquery.V2.JobCreationReason do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.JobCreationReason",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :code, 1,

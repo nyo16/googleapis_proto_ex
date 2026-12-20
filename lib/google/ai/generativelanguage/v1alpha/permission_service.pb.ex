@@ -3,7 +3,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.CreatePermissionRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.CreatePermissionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -15,7 +15,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.GetPermissionRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.GetPermissionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -26,7 +26,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListPermissionsRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListPermissionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -39,7 +39,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.ListPermissionsResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.ListPermissionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :permissions, 1, repeated: true, type: Google.Ai.Generativelanguage.V1alpha.Permission
@@ -51,7 +51,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.UpdatePermissionRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.UpdatePermissionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :permission, 1, type: Google.Ai.Generativelanguage.V1alpha.Permission, deprecated: false
@@ -67,7 +67,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.DeletePermissionRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.DeletePermissionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -78,7 +78,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.TransferOwnershipRequest do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.TransferOwnershipRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -90,7 +90,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.TransferOwnershipResponse do
 
   use Protobuf,
     full_name: "google.ai.generativelanguage.v1alpha.TransferOwnershipResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -99,7 +99,7 @@ defmodule Google.Ai.Generativelanguage.V1alpha.PermissionService.Service do
 
   use GRPC.Service,
     name: "google.ai.generativelanguage.v1alpha.PermissionService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreatePermission,
       Google.Ai.Generativelanguage.V1alpha.CreatePermissionRequest,

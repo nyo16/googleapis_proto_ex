@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.TableView do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.TableView",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TABLE_VIEW_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.Database.Type do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.Database.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -31,7 +31,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.Table.Type do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.Table.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -44,7 +44,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.Lock.Type do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.Lock.Type",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TYPE_UNSPECIFIED, 0
@@ -57,7 +57,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.Lock.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.Lock.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -70,7 +70,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.Catalog do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.Catalog",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -101,7 +101,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.Database do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.Database",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :options, 0
@@ -141,7 +141,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.Table do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.Table",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :options, 0
@@ -182,7 +182,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.Lock do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.Lock",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :resources, 0
@@ -208,7 +208,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.CreateCatalogRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.CreateCatalogRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -221,7 +221,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.DeleteCatalogRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.DeleteCatalogRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -232,7 +232,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.GetCatalogRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.GetCatalogRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -243,7 +243,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.ListCatalogsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.ListCatalogsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -256,7 +256,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.ListCatalogsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.ListCatalogsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :catalogs, 1, repeated: true, type: Google.Cloud.Bigquery.Biglake.V1alpha1.Catalog
@@ -268,7 +268,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.CreateDatabaseRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.CreateDatabaseRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -281,7 +281,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.DeleteDatabaseRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.DeleteDatabaseRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -292,7 +292,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.UpdateDatabaseRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.UpdateDatabaseRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :database, 1, type: Google.Cloud.Bigquery.Biglake.V1alpha1.Database, deprecated: false
@@ -304,7 +304,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.GetDatabaseRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.GetDatabaseRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -315,7 +315,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.ListDatabasesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.ListDatabasesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -328,7 +328,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.ListDatabasesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.ListDatabasesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :databases, 1, repeated: true, type: Google.Cloud.Bigquery.Biglake.V1alpha1.Database
@@ -340,7 +340,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.CreateTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.CreateTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -353,7 +353,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.DeleteTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.DeleteTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -364,7 +364,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.UpdateTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.UpdateTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :table, 1, type: Google.Cloud.Bigquery.Biglake.V1alpha1.Table, deprecated: false
@@ -376,7 +376,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.RenameTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.RenameTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -388,7 +388,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.GetTableRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.GetTableRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -399,7 +399,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.ListTablesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.ListTablesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -413,7 +413,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.ListTablesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.ListTablesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :tables, 1, repeated: true, type: Google.Cloud.Bigquery.Biglake.V1alpha1.Table
@@ -425,7 +425,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.CreateLockRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.CreateLockRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -437,7 +437,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.DeleteLockRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.DeleteLockRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -448,7 +448,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.CheckLockRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.CheckLockRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -459,7 +459,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.ListLocksRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.ListLocksRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -472,7 +472,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.ListLocksResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.ListLocksResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :locks, 1, repeated: true, type: Google.Cloud.Bigquery.Biglake.V1alpha1.Lock
@@ -485,7 +485,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.HiveDatabaseOptions.ParametersE
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.HiveDatabaseOptions.ParametersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -497,7 +497,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.HiveDatabaseOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.HiveDatabaseOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location_uri, 1, type: :string, json_name: "locationUri"
@@ -513,7 +513,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.HiveTableOptions.SerDeInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.HiveTableOptions.SerDeInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :serialization_lib, 1, type: :string, json_name: "serializationLib"
@@ -524,7 +524,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.HiveTableOptions.StorageDescrip
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.HiveTableOptions.StorageDescriptor",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location_uri, 1, type: :string, json_name: "locationUri"
@@ -542,7 +542,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.HiveTableOptions.ParametersEntr
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.HiveTableOptions.ParametersEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -554,7 +554,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.HiveTableOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.biglake.v1alpha1.HiveTableOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parameters, 1,
@@ -574,7 +574,7 @@ defmodule Google.Cloud.Bigquery.Biglake.V1alpha1.MetastoreService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.biglake.v1alpha1.MetastoreService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :CreateCatalog,
       Google.Cloud.Bigquery.Biglake.V1alpha1.CreateCatalogRequest,

@@ -3,7 +3,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ResourceErrorDetail do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ResourceErrorDetail",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource_info, 1,
@@ -25,7 +25,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ErrorDetail do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ErrorDetail",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location, 1, type: Google.Cloud.Bigquery.Migration.V2.ErrorLocation, deprecated: false
@@ -37,7 +37,7 @@ defmodule Google.Cloud.Bigquery.Migration.V2.ErrorLocation do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.migration.v2.ErrorLocation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :line, 1, type: :int32, deprecated: false

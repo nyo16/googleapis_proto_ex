@@ -4,7 +4,7 @@ defmodule Google.Cloud.Secretmanager.Logging.V1.SecretEvent.EventType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.secretmanager.logging.v1.SecretEvent.EventType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :EVENT_TYPE_UNSPECIFIED, 0
@@ -23,7 +23,7 @@ defmodule Google.Cloud.Secretmanager.Logging.V1.SecretEvent do
 
   use Protobuf,
     full_name: "google.cloud.secretmanager.logging.v1.SecretEvent",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string

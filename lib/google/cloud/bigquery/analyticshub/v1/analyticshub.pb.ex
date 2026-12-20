@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DiscoveryType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.analyticshub.v1.DiscoveryType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DISCOVERY_TYPE_UNSPECIFIED, 0
@@ -18,7 +18,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SharedResourceType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.analyticshub.v1.SharedResourceType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SHARED_RESOURCE_TYPE_UNSPECIFIED, 0
@@ -32,7 +32,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.QueryTemplate.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.analyticshub.v1.QueryTemplate.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -48,7 +48,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Routine.RoutineType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.analyticshub.v1.Routine.RoutineType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ROUTINE_TYPE_UNSPECIFIED, 0
@@ -61,7 +61,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.analyticshub.v1.Listing.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -74,7 +74,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.Category do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.analyticshub.v1.Listing.Category",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :CATEGORY_UNSPECIFIED, 0
@@ -107,7 +107,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.BigQueryDatasetSource.Re
     enum: true,
     full_name:
       "google.cloud.bigquery.analyticshub.v1.Listing.BigQueryDatasetSource.Replica.ReplicaState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :REPLICA_STATE_UNSPECIFIED, 0
@@ -122,7 +122,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.BigQueryDatasetSource.Re
     enum: true,
     full_name:
       "google.cloud.bigquery.analyticshub.v1.Listing.BigQueryDatasetSource.Replica.PrimaryState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :PRIMARY_STATE_UNSPECIFIED, 0
@@ -136,7 +136,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.CommercialInfo.GoogleClo
     enum: true,
     full_name:
       "google.cloud.bigquery.analyticshub.v1.Listing.CommercialInfo.GoogleCloudMarketplaceInfo.CommercialState",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :COMMERCIAL_STATE_UNSPECIFIED, 0
@@ -150,7 +150,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.StoredProcedureConfig.StoredProc
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.analyticshub.v1.StoredProcedureConfig.StoredProcedureType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STORED_PROCEDURE_TYPE_UNSPECIFIED, 0
@@ -163,7 +163,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Subscription.State do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.analyticshub.v1.Subscription.State",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :STATE_UNSPECIFIED, 0
@@ -177,7 +177,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DataExchange do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DataExchange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -212,7 +212,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.QueryTemplate do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.QueryTemplate",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -245,7 +245,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Routine do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Routine",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :routine_type, 1,
@@ -262,7 +262,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.CreateQueryTemplateRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.CreateQueryTemplateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -279,7 +279,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.GetQueryTemplateRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.GetQueryTemplateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -290,7 +290,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListQueryTemplatesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListQueryTemplatesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -303,7 +303,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListQueryTemplatesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListQueryTemplatesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :query_templates, 1,
@@ -319,7 +319,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.UpdateQueryTemplateRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.UpdateQueryTemplateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :update_mask, 1,
@@ -338,7 +338,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DeleteQueryTemplateRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DeleteQueryTemplateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -349,7 +349,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SubmitQueryTemplateRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.SubmitQueryTemplateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -360,7 +360,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ApproveQueryTemplateRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ApproveQueryTemplateRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -372,7 +372,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SharingEnvironmentConfig.Default
   use Protobuf,
     full_name:
       "google.cloud.bigquery.analyticshub.v1.SharingEnvironmentConfig.DefaultExchangeConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -381,7 +381,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SharingEnvironmentConfig.DcrExch
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.SharingEnvironmentConfig.DcrExchangeConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :single_selected_resource_sharing_restriction, 1,
@@ -402,7 +402,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SharingEnvironmentConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.SharingEnvironmentConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :environment, 0
@@ -423,7 +423,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DataProvider do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DataProvider",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -435,7 +435,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Publisher do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Publisher",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -447,7 +447,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DestinationDatasetReference do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DestinationDatasetReference",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset_id, 1, type: :string, json_name: "datasetId", deprecated: false
@@ -460,7 +460,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DestinationDataset.LabelsEntry d
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DestinationDataset.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -472,7 +472,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DestinationDataset do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DestinationDataset",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset_reference, 1,
@@ -507,7 +507,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DestinationPubSubSubscription do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DestinationPubSubSubscription",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :pubsub_subscription, 1,
@@ -522,7 +522,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.BigQueryDatasetSource.Se
   use Protobuf,
     full_name:
       "google.cloud.bigquery.analyticshub.v1.Listing.BigQueryDatasetSource.SelectedResource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :resource, 0
@@ -537,7 +537,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.BigQueryDatasetSource.Re
   use Protobuf,
     full_name:
       "google.cloud.bigquery.analyticshub.v1.Listing.BigQueryDatasetSource.RestrictedExportPolicy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enabled, 1, type: Google.Protobuf.BoolValue, deprecated: false
@@ -558,7 +558,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.BigQueryDatasetSource.Re
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Listing.BigQueryDatasetSource.Replica",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :location, 1, type: :string, deprecated: false
@@ -584,7 +584,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.BigQueryDatasetSource do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Listing.BigQueryDatasetSource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :dataset, 1, type: :string, deprecated: false
@@ -619,7 +619,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.PubSubTopicSource do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Listing.PubSubTopicSource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :topic, 1, type: :string, deprecated: false
@@ -636,7 +636,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.RestrictedExportConfig d
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Listing.RestrictedExportConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enabled, 3, type: :bool, deprecated: false
@@ -658,7 +658,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.CommercialInfo.GoogleClo
   use Protobuf,
     full_name:
       "google.cloud.bigquery.analyticshub.v1.Listing.CommercialInfo.GoogleCloudMarketplaceInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :service, 1, proto3_optional: true, type: :string, deprecated: false
@@ -677,7 +677,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing.CommercialInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Listing.CommercialInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cloud_marketplace, 1,
@@ -692,7 +692,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Listing do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Listing",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :source, 0
@@ -781,7 +781,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.StoredProcedureConfig do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.StoredProcedureConfig",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :enabled, 1, type: :bool, deprecated: false
@@ -799,7 +799,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Subscription.LinkedResource do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Subscription.LinkedResource",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :reference, 0
@@ -821,7 +821,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Subscription.CommercialInfo.Goog
   use Protobuf,
     full_name:
       "google.cloud.bigquery.analyticshub.v1.Subscription.CommercialInfo.GoogleCloudMarketplaceInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :order, 1, type: :string, deprecated: false
@@ -832,7 +832,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Subscription.CommercialInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Subscription.CommercialInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :cloud_marketplace, 1,
@@ -848,7 +848,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Subscription.LinkedDatasetMapEnt
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Subscription.LinkedDatasetMapEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -860,7 +860,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.Subscription do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.Subscription",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :resource_name, 0
@@ -934,7 +934,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListDataExchangesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListDataExchangesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -947,7 +947,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListDataExchangesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListDataExchangesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_exchanges, 1,
@@ -963,7 +963,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListOrgDataExchangesRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListOrgDataExchangesRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :organization, 1, type: :string, deprecated: false
@@ -976,7 +976,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListOrgDataExchangesResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListOrgDataExchangesResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :data_exchanges, 1,
@@ -992,7 +992,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.GetDataExchangeRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.GetDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1003,7 +1003,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.CreateDataExchangeRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.CreateDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -1020,7 +1020,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.UpdateDataExchangeRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.UpdateDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :update_mask, 1,
@@ -1039,7 +1039,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DeleteDataExchangeRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DeleteDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1050,7 +1050,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListListingsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListListingsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -1063,7 +1063,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListListingsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListListingsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :listings, 1, repeated: true, type: Google.Cloud.Bigquery.Analyticshub.V1.Listing
@@ -1075,7 +1075,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.GetListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.GetListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1086,7 +1086,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.CreateListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.CreateListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -1099,7 +1099,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.UpdateListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.UpdateListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :update_mask, 1,
@@ -1115,7 +1115,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DeleteListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DeleteListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1127,7 +1127,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SubscribeListingRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.SubscribeListingRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :destination, 0
@@ -1152,7 +1152,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SubscribeListingResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.SubscribeListingResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: Google.Cloud.Bigquery.Analyticshub.V1.Subscription
@@ -1163,7 +1163,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SubscribeDataExchangeRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.SubscribeDataExchangeRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1183,7 +1183,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.SubscribeDataExchangeResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.SubscribeDataExchangeResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: Google.Cloud.Bigquery.Analyticshub.V1.Subscription
@@ -1194,7 +1194,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.RefreshSubscriptionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.RefreshSubscriptionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1205,7 +1205,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.RefreshSubscriptionResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.RefreshSubscriptionResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscription, 1, type: Google.Cloud.Bigquery.Analyticshub.V1.Subscription
@@ -1216,7 +1216,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.GetSubscriptionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.GetSubscriptionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1227,7 +1227,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListSubscriptionsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListSubscriptionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :parent, 1, type: :string, deprecated: false
@@ -1241,7 +1241,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListSubscriptionsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListSubscriptionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :subscriptions, 1,
@@ -1256,7 +1256,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListSharedResourceSubscriptionsR
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListSharedResourceSubscriptionsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :resource, 1, type: :string, deprecated: false
@@ -1270,7 +1270,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.ListSharedResourceSubscriptionsR
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.ListSharedResourceSubscriptionsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :shared_resource_subscriptions, 1,
@@ -1286,7 +1286,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.RevokeSubscriptionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.RevokeSubscriptionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1298,7 +1298,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.RevokeSubscriptionResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.RevokeSubscriptionResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -1307,7 +1307,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.DeleteSubscriptionRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.DeleteSubscriptionRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -1318,7 +1318,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.OperationMetadata do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.analyticshub.v1.OperationMetadata",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :create_time, 1,
@@ -1344,7 +1344,7 @@ defmodule Google.Cloud.Bigquery.Analyticshub.V1.AnalyticsHubService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.analyticshub.v1.AnalyticsHubService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :ListDataExchanges,
       Google.Cloud.Bigquery.Analyticshub.V1.ListDataExchangesRequest,

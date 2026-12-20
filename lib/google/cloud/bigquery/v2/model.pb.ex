@@ -4,7 +4,7 @@ defmodule Google.Cloud.Bigquery.V2.RemoteModelInfo.RemoteServiceType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.RemoteModelInfo.RemoteServiceType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :REMOTE_SERVICE_TYPE_UNSPECIFIED, 0
@@ -20,7 +20,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ModelType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.ModelType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODEL_TYPE_UNSPECIFIED, 0
@@ -57,7 +57,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.LossType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.LossType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :LOSS_TYPE_UNSPECIFIED, 0
@@ -71,7 +71,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.DistanceType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.DistanceType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DISTANCE_TYPE_UNSPECIFIED, 0
@@ -85,7 +85,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.DataSplitMethod do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.DataSplitMethod",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATA_SPLIT_METHOD_UNSPECIFIED, 0
@@ -102,7 +102,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.DataFrequency do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.DataFrequency",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DATA_FREQUENCY_UNSPECIFIED, 0
@@ -122,7 +122,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.HolidayRegion do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.HolidayRegion",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :HOLIDAY_REGION_UNSPECIFIED, 0
@@ -202,7 +202,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ColorSpace do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.ColorSpace",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :COLOR_SPACE_UNSPECIFIED, 0
@@ -219,7 +219,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.LearnRateStrategy do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.LearnRateStrategy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :LEARN_RATE_STRATEGY_UNSPECIFIED, 0
@@ -233,7 +233,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.OptimizationStrategy do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.OptimizationStrategy",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :OPTIMIZATION_STRATEGY_UNSPECIFIED, 0
@@ -247,7 +247,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.FeedbackType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.FeedbackType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :FEEDBACK_TYPE_UNSPECIFIED, 0
@@ -261,7 +261,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.SeasonalPeriod.SeasonalPeriodType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.SeasonalPeriod.SeasonalPeriodType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :SEASONAL_PERIOD_TYPE_UNSPECIFIED, 0
@@ -280,7 +280,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.KmeansEnums.KmeansInitializationMethod 
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.KmeansEnums.KmeansInitializationMethod",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :KMEANS_INITIALIZATION_METHOD_UNSPECIFIED, 0
@@ -295,7 +295,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.BoostedTreeOptionEnums.BoosterType do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.BoostedTreeOptionEnums.BoosterType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :BOOSTER_TYPE_UNSPECIFIED, 0
@@ -309,7 +309,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.BoostedTreeOptionEnums.DartNormalizeTyp
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.BoostedTreeOptionEnums.DartNormalizeType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :DART_NORMALIZE_TYPE_UNSPECIFIED, 0
@@ -323,7 +323,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.BoostedTreeOptionEnums.TreeMethod do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.BoostedTreeOptionEnums.TreeMethod",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TREE_METHOD_UNSPECIFIED, 0
@@ -339,7 +339,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.HparamTuningEnums.HparamTuningObjective
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.HparamTuningEnums.HparamTuningObjective",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :HPARAM_TUNING_OBJECTIVE_UNSPECIFIED, 0
@@ -367,7 +367,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.CategoryEncodingMethod.EncodingMethod d
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.CategoryEncodingMethod.EncodingMethod",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :ENCODING_METHOD_UNSPECIFIED, 0
@@ -382,7 +382,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.PcaSolverOptionEnums.PcaSolver do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.PcaSolverOptionEnums.PcaSolver",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :UNSPECIFIED, 0
@@ -397,7 +397,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ModelRegistryOptionEnums.ModelRegistry 
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.ModelRegistryOptionEnums.ModelRegistry",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :MODEL_REGISTRY_UNSPECIFIED, 0
@@ -411,7 +411,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.TrainingOptions.Reservation
     enum: true,
     full_name:
       "google.cloud.bigquery.v2.Model.TrainingRun.TrainingOptions.ReservationAffinityType",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :RESERVATION_AFFINITY_TYPE_UNSPECIFIED, 0
@@ -426,7 +426,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.HparamTuningTrial.TrialStatus do
   use Protobuf,
     enum: true,
     full_name: "google.cloud.bigquery.v2.Model.HparamTuningTrial.TrialStatus",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :TRIAL_STATUS_UNSPECIFIED, 0
@@ -443,7 +443,7 @@ defmodule Google.Cloud.Bigquery.V2.RemoteModelInfo do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.RemoteModelInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :remote_service, 0
@@ -473,7 +473,7 @@ defmodule Google.Cloud.Bigquery.V2.TransformColumn do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.TransformColumn",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :name, 1, type: :string, deprecated: false
@@ -486,7 +486,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.SeasonalPeriod do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.SeasonalPeriod",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -495,7 +495,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.KmeansEnums do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.KmeansEnums",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -504,7 +504,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.BoostedTreeOptionEnums do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.BoostedTreeOptionEnums",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -513,7 +513,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.HparamTuningEnums do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.HparamTuningEnums",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -522,7 +522,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.RegressionMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.RegressionMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mean_absolute_error, 1, type: Google.Protobuf.DoubleValue, json_name: "meanAbsoluteError"
@@ -544,7 +544,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.AggregateClassificationMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.AggregateClassificationMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :precision, 1, type: Google.Protobuf.DoubleValue
@@ -561,7 +561,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.BinaryClassificationMetrics.BinaryConfu
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.BinaryClassificationMetrics.BinaryConfusionMatrix",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :positive_class_threshold, 1,
@@ -583,7 +583,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.BinaryClassificationMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.BinaryClassificationMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :aggregate_classification_metrics, 1,
@@ -605,7 +605,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.MultiClassClassificationMetrics.Confusi
   use Protobuf,
     full_name:
       "google.cloud.bigquery.v2.Model.MultiClassClassificationMetrics.ConfusionMatrix.Entry",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :predicted_label, 1, type: :string, json_name: "predictedLabel"
@@ -618,7 +618,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.MultiClassClassificationMetrics.Confusi
   use Protobuf,
     full_name:
       "google.cloud.bigquery.v2.Model.MultiClassClassificationMetrics.ConfusionMatrix.Row",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :actual_label, 1, type: :string, json_name: "actualLabel"
@@ -633,7 +633,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.MultiClassClassificationMetrics.Confusi
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.MultiClassClassificationMetrics.ConfusionMatrix",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :confidence_threshold, 1,
@@ -650,7 +650,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.MultiClassClassificationMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.MultiClassClassificationMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :aggregate_classification_metrics, 1,
@@ -669,7 +669,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ClusteringMetrics.Cluster.FeatureValue.
   use Protobuf,
     full_name:
       "google.cloud.bigquery.v2.Model.ClusteringMetrics.Cluster.FeatureValue.CategoricalValue.CategoryCount",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :category, 1, type: :string
@@ -682,7 +682,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ClusteringMetrics.Cluster.FeatureValue.
   use Protobuf,
     full_name:
       "google.cloud.bigquery.v2.Model.ClusteringMetrics.Cluster.FeatureValue.CategoricalValue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :category_counts, 1,
@@ -697,7 +697,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ClusteringMetrics.Cluster.FeatureValue 
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.ClusteringMetrics.Cluster.FeatureValue",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :value, 0
@@ -720,7 +720,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ClusteringMetrics.Cluster do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.ClusteringMetrics.Cluster",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :centroid_id, 1, type: :int64, json_name: "centroidId"
@@ -738,7 +738,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ClusteringMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.ClusteringMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :davies_bouldin_index, 1,
@@ -759,7 +759,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.RankingMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.RankingMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :mean_average_precision, 1,
@@ -781,7 +781,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ArimaForecastingMetrics.ArimaSingleMode
   use Protobuf,
     full_name:
       "google.cloud.bigquery.v2.Model.ArimaForecastingMetrics.ArimaSingleModelForecastingMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :non_seasonal_order, 1,
@@ -812,7 +812,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ArimaForecastingMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.ArimaForecastingMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :arima_single_model_forecasting_metrics, 6,
@@ -827,7 +827,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.DimensionalityReductionMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.DimensionalityReductionMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :total_explained_variance_ratio, 1,
@@ -840,7 +840,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.EvaluationMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.EvaluationMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :metrics, 0
@@ -886,7 +886,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.DataSplitResult do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.DataSplitResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :training_table, 1,
@@ -905,7 +905,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ArimaOrder do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.ArimaOrder",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :p, 1, type: Google.Protobuf.Int64Value
@@ -918,7 +918,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ArimaFittingMetrics do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.ArimaFittingMetrics",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :log_likelihood, 1, type: Google.Protobuf.DoubleValue, json_name: "logLikelihood"
@@ -931,7 +931,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.GlobalExplanation.Explanation do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.GlobalExplanation.Explanation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :feature_name, 1, type: :string, json_name: "featureName"
@@ -943,7 +943,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.GlobalExplanation do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.GlobalExplanation",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :explanations, 1,
@@ -958,7 +958,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.CategoryEncodingMethod do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.CategoryEncodingMethod",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -967,7 +967,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.PcaSolverOptionEnums do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.PcaSolverOptionEnums",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -976,7 +976,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.ModelRegistryOptionEnums do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.ModelRegistryOptionEnums",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 end
 
@@ -987,7 +987,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.TrainingOptions.LabelClassW
     full_name:
       "google.cloud.bigquery.v2.Model.TrainingRun.TrainingOptions.LabelClassWeightsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -999,7 +999,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.TrainingOptions do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.TrainingRun.TrainingOptions",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :external_model_id, 0
@@ -1280,7 +1280,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.IterationResult.ClusterInfo
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.TrainingRun.IterationResult.ClusterInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :centroid_id, 1, type: :int64, json_name: "centroidId"
@@ -1294,7 +1294,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.IterationResult.ArimaResult
   use Protobuf,
     full_name:
       "google.cloud.bigquery.v2.Model.TrainingRun.IterationResult.ArimaResult.ArimaCoefficients",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :auto_regressive_coefficients, 1,
@@ -1318,7 +1318,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.IterationResult.ArimaResult
   use Protobuf,
     full_name:
       "google.cloud.bigquery.v2.Model.TrainingRun.IterationResult.ArimaResult.ArimaModelInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :non_seasonal_order, 1,
@@ -1354,7 +1354,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.IterationResult.ArimaResult
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.TrainingRun.IterationResult.ArimaResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :arima_model_info, 1,
@@ -1375,7 +1375,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.IterationResult.PrincipalCo
   use Protobuf,
     full_name:
       "google.cloud.bigquery.v2.Model.TrainingRun.IterationResult.PrincipalComponentInfo",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :principal_component_id, 1,
@@ -1398,7 +1398,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun.IterationResult do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.TrainingRun.IterationResult",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :index, 1, type: Google.Protobuf.Int32Value
@@ -1427,7 +1427,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.TrainingRun do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.TrainingRun",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :training_options, 1,
@@ -1476,7 +1476,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.DoubleHparamSearchSpace.DoubleRange do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.DoubleHparamSearchSpace.DoubleRange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :min, 1, type: Google.Protobuf.DoubleValue
@@ -1488,7 +1488,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.DoubleHparamSearchSpace.DoubleCandidate
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.DoubleHparamSearchSpace.DoubleCandidates",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidates, 1, repeated: true, type: Google.Protobuf.DoubleValue
@@ -1499,7 +1499,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.DoubleHparamSearchSpace do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.DoubleHparamSearchSpace",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :search_space, 0
@@ -1518,7 +1518,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.IntHparamSearchSpace.IntRange do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.IntHparamSearchSpace.IntRange",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :min, 1, type: Google.Protobuf.Int64Value
@@ -1530,7 +1530,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.IntHparamSearchSpace.IntCandidates do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.IntHparamSearchSpace.IntCandidates",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidates, 1, repeated: true, type: Google.Protobuf.Int64Value
@@ -1541,7 +1541,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.IntHparamSearchSpace do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.IntHparamSearchSpace",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   oneof :search_space, 0
@@ -1558,7 +1558,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.StringHparamSearchSpace do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.StringHparamSearchSpace",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidates, 1, repeated: true, type: :string
@@ -1569,7 +1569,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.IntArrayHparamSearchSpace.IntArray do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.IntArrayHparamSearchSpace.IntArray",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :elements, 1, repeated: true, type: :int64
@@ -1580,7 +1580,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.IntArrayHparamSearchSpace do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.IntArrayHparamSearchSpace",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :candidates, 1,
@@ -1593,7 +1593,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.HparamSearchSpaces do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.HparamSearchSpaces",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :learn_rate, 2,
@@ -1684,7 +1684,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.HparamTuningTrial do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.HparamTuningTrial",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :trial_id, 1, type: :int64, json_name: "trialId"
@@ -1712,7 +1712,7 @@ defmodule Google.Cloud.Bigquery.V2.Model.LabelsEntry do
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model.LabelsEntry",
     map: true,
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :key, 1, type: :string
@@ -1724,7 +1724,7 @@ defmodule Google.Cloud.Bigquery.V2.Model do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.Model",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :etag, 1, type: :string, deprecated: false
@@ -1805,7 +1805,7 @@ defmodule Google.Cloud.Bigquery.V2.GetModelRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.GetModelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -1818,7 +1818,7 @@ defmodule Google.Cloud.Bigquery.V2.PatchModelRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.PatchModelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -1832,7 +1832,7 @@ defmodule Google.Cloud.Bigquery.V2.DeleteModelRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.DeleteModelRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -1845,7 +1845,7 @@ defmodule Google.Cloud.Bigquery.V2.ListModelsRequest do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListModelsRequest",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :project_id, 1, type: :string, json_name: "projectId", deprecated: false
@@ -1859,7 +1859,7 @@ defmodule Google.Cloud.Bigquery.V2.ListModelsResponse do
 
   use Protobuf,
     full_name: "google.cloud.bigquery.v2.ListModelsResponse",
-    protoc_gen_elixir_version: "0.17.0",
+    protoc_gen_elixir_version: "0.17.1",
     syntax: :proto3
 
   field :models, 1, repeated: true, type: Google.Cloud.Bigquery.V2.Model
@@ -1871,7 +1871,7 @@ defmodule Google.Cloud.Bigquery.V2.ModelService.Service do
 
   use GRPC.Service,
     name: "google.cloud.bigquery.v2.ModelService",
-    protoc_gen_elixir_version: "0.17.0"
+    protoc_gen_elixir_version: "0.17.1"
 
   rpc :GetModel, Google.Cloud.Bigquery.V2.GetModelRequest, Google.Cloud.Bigquery.V2.Model
 
